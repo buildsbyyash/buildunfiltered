@@ -1,5 +1,25 @@
 # Status
 
+## 2026-12-01 — blog: "rate" post (the prompt that fixes an AI's first answer)
+
+**Shipped:** `/blog/rate/`, the page behind the RATE reel ("comment RATE"). The page opens
+on the prompt, not the reel: a new `prompts` block (`components/PromptBox.tsx`) shows one
+prompt with a Copy button and chips for five versions (Any work, Post or email, Reel
+script, Code, Plan). Only line 3, the checklist, changes between versions. Then: how to
+use it, the reel with its short two-line version, what each line does, our test, why it
+works, the Self-Refine paper (figures checked against arXiv 2303.17651 on 2026-12-01) and
+fixes. Reel re-encoded to 720p (5.2 MB).
+
+**Tested:** each of the five prompts ran one time on Claude (Fable 5.2) through
+`claude -p`, a new chat each: scores 3, 7, 6, 6, 5 out of 10. Two of the three bugs the
+Code run named were reproduced against the first answer. Not run on ChatGPT or Gemini; the
+page says so. Copy and the chips were checked in a local preview.
+
+**Code change:** `prompts` block type in `lib/blog.ts`, its renderer in
+`app/blog/[slug]/page.tsx`, styles in `app/globals.css`. Any post can use it.
+
+**Needs the owner:** set `instagram` once the reel link is known.
+
 ## 2026-11-20 — blog: "linkedin" post (daily LinkedIn drafts with Claude)
 
 **Shipped:** `/blog/linkedin/`, the long version of the LinkedIn reel. The three steps

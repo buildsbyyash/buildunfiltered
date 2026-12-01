@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { site } from "@/site.config";
 import { type Block, clean, longDate, postBySlug, posts } from "@/lib/blog";
+import PromptBox from "@/components/PromptBox";
 
 export const dynamicParams = false;
 
@@ -96,6 +97,8 @@ function BlockView({ b }: { b: Block }) {
           ))}
         </ol>
       );
+    case "prompts":
+      return <PromptBox items={b.items} hint={b.hint} />;
     case "note":
       return (
         <aside className="post-note">

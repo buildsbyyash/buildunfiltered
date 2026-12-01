@@ -1,0 +1,274 @@
+{
+  "slug": "rate",
+  "kicker": "From the reel",
+  "title": "Rate it out of 10: the prompt that fixes an AI's first answer",
+  "dek": "The first answer an AI gives you is its first draft. Paste this prompt right after it. The AI scores its own answer, names the 3 biggest problems and rewrites it.",
+  "published": "2026-12-01",
+  "instagram": null,
+  "blocks": [
+    {
+      "type": "prompts",
+      "hint": "Pick the kind of work, press Copy, and paste it right after the AI's answer, in the same chat. It is plain text, so it goes into ChatGPT, Claude, Gemini or any other chat.",
+      "items": [
+        {
+          "label": "Any work",
+          "text": "Review your last answer before I use it.\n\n1. In one line, say what I asked for and who it is for.\n2. Rate your answer out of 10 against that. Be strict: a 10 means I can use it exactly as it is, with no edits.\n3. List the 3 biggest problems, most important first. For each one, quote the exact part, say why it is weak, and say how to fix it. Look for: parts that do not answer what I asked, lines so general they could be about anyone, anything you guessed or cannot back up, and anything important that is missing.\n4. Rewrite the full answer with those 3 problems fixed. Keep what already works. Keep my meaning, the format and about the same length. Do not invent facts, names or numbers. Where you need something only I know, write [ASK: what you need].\n5. End with one line: what still stops it from being a 10."
+        },
+        {
+          "label": "Post or email",
+          "text": "Review your last answer before I use it.\n\n1. In one line, say what this piece is for and who will read it.\n2. Rate it out of 10 as that reader. Be strict: a 10 means I can send or post it exactly as it is, with no edits.\n3. List the 3 weakest parts, most important first. For each one, quote the exact line, say why it is weak, and say how to fix it. Look for: a first line that gives no reason to read the second, lines so general they could be about anyone, no real example or detail, no clear point or next step for the reader, and words a person would not say out loud.\n4. Rewrite the full piece with those 3 problems fixed. Keep what already works. Keep my meaning, my tone and about the same length. Do not invent facts, names or numbers. Where you need something only I know, write [ASK: what you need].\n5. End with one line: what still stops it from being a 10."
+        },
+        {
+          "label": "Reel script",
+          "text": "Review your last script before I record it.\n\n1. In one line, say what the video is about and who it is for.\n2. Rate the script out of 10 as that viewer. Be strict: a 10 means I can record it exactly as it is, with no edits.\n3. List the 3 weakest parts, most important first. For each one, quote the exact line, say why it is weak, and say how to fix it. Look for: a first line that would not stop someone scrolling, more than one idea, lines that are hard to say out loud, a middle where nothing new happens, a promise in the first line that the script does not keep, and a weak or missing last line.\n4. Rewrite the full script with those 3 problems fixed. Keep what already works. Keep my meaning and the same spoken length. Do not invent facts, names or numbers. Where you need something only I know, write [ASK: what you need].\n5. End with one line: what still stops it from being a 10."
+        },
+        {
+          "label": "Code",
+          "text": "Review your last code before I run it.\n\n1. In one line, say what the code must do.\n2. Rate it out of 10, for correctness first and readability second. Be strict: a 10 means I can run it exactly as it is, with no edits.\n3. List the 3 most likely bugs, most serious first. For each one, show the exact line, give an input that breaks it, and say the fix. Look for: empty, very large or wrong-type inputs, errors that are not handled, anything you assumed about my setup or versions, and names or logic that are hard to read.\n4. Rewrite the full code with those 3 problems fixed. Do not change what it does and do not add features I did not ask for. Where you need something only I know, write a comment: ASK: what you need.\n5. End with two lines: what you changed, and one way I can test it."
+        },
+        {
+          "label": "Plan",
+          "text": "Review your last plan before I use it.\n\n1. In one line, say the goal of the plan and who will do the work.\n2. Rate the plan out of 10 against that goal. Be strict: a 10 means I can start on it exactly as it is, with no edits.\n3. List the 3 biggest problems, most important first. For each one, quote the exact step, say why it is weak, and say how to fix it. Look for: steps that are missing or in the wrong order, the biggest risk with no answer, anything you assumed about my time, money or people, and steps too vague to start tomorrow.\n4. Rewrite the full plan with those 3 problems fixed. Keep what already works. Keep about the same length. Do not invent numbers, prices or deadlines. Where you need something only I know, write [ASK: what you need].\n5. End with one line: what still stops it from being a 10."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "How to use it"
+    },
+    {
+      "type": "steps",
+      "items": [
+        "Ask the AI for anything, the way you always do.",
+        "When it answers, <b>do not copy the answer</b>. Paste the prompt in the same chat.",
+        "Read the score and the 3 problems. This takes ten seconds and tells you if the answer was safe to use.",
+        "Answer every <code>[ASK: …]</code> in the rewrite. Those are the things only you know. Then use the rewrite."
+      ]
+    },
+    {
+      "type": "prose",
+      "html": "Not sure which one to pick? Use <b>Any work</b>. The other four are the same prompt with a different checklist in line 3."
+    },
+    {
+      "type": "heading",
+      "text": "The reel"
+    },
+    {
+      "type": "video",
+      "src": "/blog/rate/reel.mp4",
+      "poster": "/blog/rate/poster.jpg"
+    },
+    {
+      "type": "prose",
+      "html": "The reel shows the short version, two lines you can type from memory:"
+    },
+    {
+      "type": "steps",
+      "items": [
+        "Right after the AI answers: <code>Rate this out of 10. What's missing?</code>",
+        "Then: <code>Now make it a 9.5.</code>"
+      ]
+    },
+    {
+      "type": "prose",
+      "html": "The prompt in the box does the same two things in one message, with more care. The next section says what each line adds."
+    },
+    {
+      "type": "heading",
+      "text": "What each line does"
+    },
+    {
+      "type": "table",
+      "head": [
+        "Line",
+        "Why it is there"
+      ],
+      "rows": [
+        [
+          "<b>1.</b> Say what I asked for and who it is for.",
+          "The AI must judge the answer against <b>your</b> request. If it gets this line wrong, you know why the answer was off before you read anything else."
+        ],
+        [
+          "<b>2.</b> A strict score, where 10 means “I can use it exactly as it is”.",
+          "A score with no meaning is only a number. This gives 10 a meaning, so anything you would still have to edit cannot be a 10."
+        ],
+        [
+          "<b>3.</b> The 3 biggest problems. For each: the exact part, why it is weak, how to fix it.",
+          "In the Self-Refine paper, feedback that named the exact problem and a fix worked better than general feedback. The quote makes the AI point at real text. The checklist is the only line that changes between the five versions."
+        ],
+        [
+          "<b>4.</b> Rewrite it. Keep what works. Same length. No invented facts. Write [ASK: …] for what only I know.",
+          "Without these limits a rewrite gets longer, changes the good parts and fills the gaps with guesses. <code>[ASK: …]</code> turns each guess into a question for you."
+        ],
+        [
+          "<b>5.</b> One line: what still stops it from being a 10.",
+          "It tells you what is left, and when to stop. If the answer is “nothing important”, you are done."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "What we tested"
+    },
+    {
+      "type": "prose",
+      "html": "On 1 December 2026 we ran each of the five prompts <b>one time</b> on Claude (Fable 5.2). Each run was a new chat: one plain request, then the prompt."
+    },
+    {
+      "type": "table",
+      "head": [
+        "First request",
+        "Score it gave itself",
+        "What it found"
+      ],
+      "rows": [
+        [
+          "Write a LinkedIn post about my new job. <small>Any work</small>",
+          "3 / 10",
+          "The post was a template with blanks, not a post. The rewrite did not make up a company or a job title. It came back with 9 <code>[ASK]</code> questions."
+        ],
+        [
+          "Write an email to my manager asking for a day off next Friday. <small>Post or email</small>",
+          "7 / 10",
+          "A line about handing off work that “could be from anyone”, and a last line with two soft asks and no date. The rewrite asks for one answer by a date."
+        ],
+        [
+          "Write a 30-second reel script about drinking water first thing in the morning. <small>Reel script</small>",
+          "6 / 10",
+          "Four benefits in one line, so none of them lands. An opening word that many reels use. A last line that could end any reel. The rewrite keeps one idea."
+        ],
+        [
+          "Write a Python function that returns the average of a named CSV column. <small>Code</small>",
+          "6 / 10",
+          "Three bugs, each with an input that breaks the code. We ran two of those inputs against the first answer: a CSV saved with a byte-order mark, and a cell with only a space. Both failed as it said."
+        ],
+        [
+          "Give me a plan to launch a weekly newsletter in 30 days. <small>Plan</small>",
+          "5 / 10",
+          "Two launch dates that did not agree, a subscriber target it had made up, and guesses about time, money and contacts. The rewrite starts with 7 questions."
+        ]
+      ]
+    },
+    {
+      "type": "note",
+      "title": "What this test does not show",
+      "html": "One run for each prompt, on one model. We did not run them on ChatGPT or Gemini. Another run can give another score. In all five runs the AI followed the five lines in order and did not give itself more than 7."
+    },
+    {
+      "type": "note",
+      "title": "The score is not a measurement",
+      "html": "The model is guessing a number, not measuring anything. Do not compare a 6 today with a 7 tomorrow. The useful parts are <b>the list</b> and <b>the questions</b>: they tell you what is weak in words you can check."
+    },
+    {
+      "type": "heading",
+      "text": "Why it works"
+    },
+    {
+      "type": "prose",
+      "html": "A chat model writes one <b>token</b> at a time, left to right. A token is a word or a piece of a word. When a token is written, the model does not go back and change it. So the first answer is written the way you would write with a pen and no eraser: whatever came out first stays."
+    },
+    {
+      "type": "prose",
+      "html": "When you ask it to rate the answer, that same draft comes back as <b>input</b>. The model now has the whole text in front of it before it writes a single word. It is a reviewer, not a writer."
+    },
+    {
+      "type": "prose",
+      "html": "Finding a mistake while you read is easier than avoiding it while you write. It is the same for people. That is why you read an email again before you send it."
+    },
+    {
+      "type": "heading",
+      "text": "This has a name: Self-Refine"
+    },
+    {
+      "type": "prose",
+      "html": "This is not only our trick. In March 2023, Aman Madaan and 15 other researchers published <a href=\"https://arxiv.org/abs/2303.17651\">Self-Refine: Iterative Refinement with Self-Feedback</a>. The loop is the same: the model writes an answer, the same model gives feedback on it, the same model rewrites it. No extra training, no second model."
+    },
+    {
+      "type": "prose",
+      "html": "They tested it on 7 tasks, from dialogue replies to maths reasoning, with GPT-3.5, ChatGPT and GPT-4. Across the tasks, the refined answers were preferred over the one-step answers from the same model, improving by <b>about 20% absolute on average</b>."
+    },
+    {
+      "type": "note",
+      "title": "What the 20% is, and is not",
+      "html": "It is the average gain the paper measured in 2023, on its 7 tasks, with those three models. It is not a number for today's models or for your task. Some tasks gained much more than 20 points and one gained almost nothing (see below)."
+    },
+    {
+      "type": "table",
+      "title": "What the paper found, and what to do with it",
+      "head": [
+        "Finding in the paper",
+        "What to do"
+      ],
+      "rows": [
+        [
+          "<b>Specific feedback works better than general feedback.</b> When the feedback named the exact problem and a fix, scores were higher than with feedback like “improve it”. On one task the score fell from 43.2 to 31.2 with general feedback.",
+          "Ask for a list of named problems, not “make it better”. Line 3 of the prompt does this."
+        ],
+        [
+          "<b>More rounds help, but less each time.</b> The paper ran up to 4 rounds of feedback and rewrite. The gain got smaller with every round.",
+          "Do one round. Do a second if line 5 still names a real problem. Then stop."
+        ],
+        [
+          "<b>It cannot fix what it cannot see.</b> On maths problems the gain was 0 to 0.2 points. For 94% of the maths answers, ChatGPT's feedback was “everything looks good”.",
+          "For facts, numbers and calculations, a self-rating is not a check. Use a source or a calculator."
+        ],
+        [
+          "<b>A weak model may not manage it.</b> A smaller model in the paper, Vicuna-13B, often repeated the same answer when asked to refine it.",
+          "Use this with the large chat models. With a small local model, test it before you trust it."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "When it does not work"
+    },
+    {
+      "type": "table",
+      "head": [
+        "Problem",
+        "What to do"
+      ],
+      "rows": [
+        [
+          "It gives itself a 9 and changes almost nothing",
+          "Tell it who the answer is for and what you will do with it, then paste the prompt again."
+        ],
+        [
+          "The rewrite is full of [ASK] questions",
+          "That is the prompt working: the first answer was built on guesses. Answer the questions in one message and ask for the rewrite again."
+        ],
+        [
+          "It changed the part you liked",
+          "Say what to keep: <em>“Do not change the first line.”</em>"
+        ],
+        [
+          "A fact was wrong before and is still wrong",
+          "The model rated its own writing. It did not check the fact. Ask for the source and open it yourself."
+        ],
+        [
+          "The second rewrite is worse than the first",
+          "Stop and go back to the version you liked. More rounds do not always mean a better answer."
+        ]
+      ]
+    },
+    {
+      "type": "prose",
+      "html": "<b>The AI's first answer is a draft. You decide when it is finished.</b> The prompt only makes the model do one more careful pass before you decide."
+    }
+  ],
+  "sources": [
+    {
+      "label": "The RATE reel, build.unfiltered",
+      "date": "December 2026"
+    },
+    {
+      "label": "Our test: five prompts, one run each, Claude (Fable 5.2)",
+      "date": "2026-12-01"
+    },
+    {
+      "label": "Madaan et al., “Self-Refine: Iterative Refinement with Self-Feedback”, arXiv:2303.17651 (first posted 30 March 2023). Figures on this page are from the abstract, Table 1, Table 2 and section 4.",
+      "date": "2026-12-01",
+      "url": "https://arxiv.org/abs/2303.17651"
+    }
+  ]
+}

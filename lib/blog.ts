@@ -14,6 +14,7 @@ export type Block =
   | { type: "table"; title?: string; head: string[]; rows: string[][] }
   | { type: "steps"; items: string[] }
   | { type: "note"; title?: string; html: string }
+  | { type: "prompts"; hint?: string; items: { label: string; text: string }[] }
   | { type: "watch"; items: WatchItem[] };
 
 // One term with the one video we would send a friend to. Links go straight to
