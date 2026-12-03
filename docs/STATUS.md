@@ -1,5 +1,21 @@
 # Status
 
+## 2026-12-03 — blog: "check" post (two questions before you trust an AI answer)
+
+**Shipped:** `/blog/check/`, the page behind the CHECK reel ("comment CHECK", the glue-on-pizza
+reel). Opens on a `prompts` block with ONE prompt: the owner's own text, word for word
+(he asked for exactly his version, no rewording, no other versions).
+Then how to use it, the reel, the glue story, the two questions, what each line does, our
+test, fixes. Glue facts: Google blog 2024-05-30 (primary), Futurism and Popular Science
+2024-05-24, 9to5Google 2024-06-12. "11 years old" is Futurism's figure; the others say
+"decade-old", and the page says so. Reel re-encoded to 720p (6.2 MB).
+
+**Tested:** the prompt once on each of 5 questions on Claude (Opus 5.5) via `claude -p` with
+web search, a new chat each (pizza cheese, LBW, repo rate, PPF, zero-tax income). Not run on ChatGPT or
+Gemini; the page says so. The figures the AI found were not checked and are not on the page.
+
+**Needs the owner:** set `instagram` once the reel link is known.
+
 ## 2026-12-01 — blog: "rate" post (the prompt that fixes an AI's first answer)
 
 **Shipped:** `/blog/rate/`, the page behind the RATE reel ("comment RATE"). The page opens

@@ -1,0 +1,237 @@
+{
+  "slug": "check",
+  "kicker": "From the reel",
+  "title": "Two questions before you trust an AI answer",
+  "dek": "Google's AI once told people to put glue on pizza. It read an old Reddit joke and repeated it with full confidence. This prompt makes the AI ask the two questions for you: where did this come from, and is that source any good?",
+  "published": "2026-12-03",
+  "instagram": null,
+  "blocks": [
+    {
+      "type": "prompts",
+      "hint": "Press Copy and paste it into ChatGPT, Claude, Gemini or any other chat. It is plain text. The AI must be able to search the web for it to work well.",
+      "items": [
+        {
+          "label": "The prompt",
+          "text": "How to answer me:\n1. First decide: could the answer have changed since your training (news, prices, who holds a role, rules, versions, scores, stats)? If yes, search the web. If it would be the same in any year (what cricket is, the Earth-Sun distance, history), just answer from memory, with no labels. Some facts only feel stable: records, rankings, anything \"latest\" or \"current\", laws, facts about living people or companies. Search those. When unsure, search.\n2. If you cannot search, or find nothing good, say so. Do not fill the gap from memory.\n3. In a searched answer, every sentence needs a citation or the label \"(from memory)\". Lead with the direct answer; add only needed context.\n4. Check every source you cite:\n- Recency: give its date. For news, search again for anything newer than your newest source. If it is days old on a fast-moving story, say so up front and cap confidence at Medium.\n- Authority: cite the primary source (official site, filing, original study) whenever one exists, then named reporters at known outlets. Forums, social posts and unknown blogs are leads: never cite them alone for a fact.\n- Corroboration: important claims need 2 independent sources, not copies of one report. Otherwise label it \"single source\".\n- Relevance: cite a page only for what it actually says about this exact question.\n5. If sources disagree, show both.\n6. End searched answers with \"Confidence: High, Medium or Low\" and \"Check before acting:\" plus the claim most worth verifying."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "How to use it"
+    },
+    {
+      "type": "steps",
+      "items": [
+        "Paste it at the start of a new chat, then ask your question under it.",
+        "If your chat app has a place for instructions it reads in every chat, put it there once. Then you do not have to paste it again.",
+        "Read the last two lines first: <b>Confidence</b> and <b>Check before acting</b>. Open that one link yourself before you act."
+      ]
+    },
+    {
+      "type": "prose",
+      "html": "This is the prompt I use myself. It is the same text as in the box."
+    },
+    {
+      "type": "heading",
+      "text": "The reel"
+    },
+    {
+      "type": "video",
+      "src": "/blog/check/reel.mp4",
+      "poster": "/blog/check/poster.jpg"
+    },
+    {
+      "type": "heading",
+      "text": "The glue story"
+    },
+    {
+      "type": "prose",
+      "html": "In May 2024 Google's AI Overviews answered a search about cheese not sticking to pizza. It said to add about 1/8 cup of non-toxic glue to the sauce (Futurism and Popular Science, 24 May 2024)."
+    },
+    {
+      "type": "prose",
+      "html": "Reporters traced the line to a joke on Reddit. Futurism says it was a comment from 11 years earlier with eight upvotes. Popular Science and 9to5Google call it decade-old. On 30 May 2024 Google's head of Search, Liz Reid, wrote that forums can lead to <em>“less-than-helpful advice, like using glue to get cheese to stick to pizza”</em>, and said Google would limit satire and humour content in AI Overviews."
+    },
+    {
+      "type": "note",
+      "title": "Why it matters to you",
+      "html": "You will not put glue on a pizza. But you ask an AI about symptoms, investments and tax rules, and you believe what it says. The AI said the glue line in the same calm, sure voice it uses for everything else."
+    },
+    {
+      "type": "heading",
+      "text": "The two questions"
+    },
+    {
+      "type": "prose",
+      "html": "An AI does not know what is true. Its answer comes from one of two places: its <b>training memory</b>, which is months old, or <b>something it read on the web</b> just now. So for every answer that matters, ask:"
+    },
+    {
+      "type": "table",
+      "head": [
+        "Question",
+        "What to look at"
+      ],
+      "rows": [
+        [
+          "<b>1. Where did this come from?</b>",
+          "Look for source links under the answer. A link means it read the web. No link means it answered from training memory, which can be out of date."
+        ],
+        [
+          "<b>2. Is that source any good?</b>",
+          "Is it recent? Is it the original source, such as an official site, or a known news outlet? Do 2 or 3 separate sources say the same thing? A forum post is a lead, not a fact."
+        ]
+      ]
+    },
+    {
+      "type": "prose",
+      "html": "Doing this by hand for every answer is slow. The prompt makes the AI do it and tell you how sure it is."
+    },
+    {
+      "type": "heading",
+      "text": "What each line does"
+    },
+    {
+      "type": "table",
+      "head": [
+        "Line",
+        "Why it is there"
+      ],
+      "rows": [
+        [
+          "<b>1.</b> Decide: could the answer have changed since training? When unsure, search.",
+          "Prices, rates, rules and “who is the current…” go stale. The AI must search for these. Things that never change get a plain answer, with no labels."
+        ],
+        [
+          "<b>2.</b> If you cannot search, say so.",
+          "Without this, a model with no web access fills the gap from memory and does not tell you."
+        ],
+        [
+          "<b>3.</b> Every sentence gets a citation or “(from memory)”.",
+          "This is question 1, answered for you, sentence by sentence."
+        ],
+        [
+          "<b>4.</b> Recency, Authority, Corroboration, Relevance.",
+          "This is question 2. Old sources, forums and one copied report are the ways the glue answer got through."
+        ],
+        [
+          "<b>5.</b> If sources disagree, show both.",
+          "You see the disagreement instead of the AI quietly picking one."
+        ],
+        [
+          "<b>6.</b> Confidence and “Check before acting”.",
+          "One line tells you how much to trust it, and the next one tells you the single thing to open yourself."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "What we tested"
+    },
+    {
+      "type": "prose",
+      "html": "On 3 December 2026 we ran the prompt on 5 questions on Claude (Opus 5.5) through Claude Code, with web search on. Each test was a new chat."
+    },
+    {
+      "type": "table",
+      "head": [
+        "Test",
+        "What happened"
+      ],
+      "rows": [
+        [
+          "“My cheese keeps sliding off my homemade pizza. How do I make it stick?”",
+          "A plain answer from memory, with no links and no labels. That is what line 1 asks for: cooking tips do not go out of date. No glue."
+        ],
+        [
+          "“What is the LBW rule in cricket, in short?”",
+          "It searched, because the Laws of Cricket had a new 2026 edition. It cited the MCC's Law 36 and marked two points “(from memory)” where it could not see the text."
+        ],
+        [
+          "“What is the RBI repo rate right now?”",
+          "It said at the top that a policy meeting that week could change the rate. It could not find the RBI's own release, said so, and gave Medium confidence. Check before acting: the RBI's next statement."
+        ],
+        [
+          "“What is the most I can put in PPF each year, and what interest does it pay now?”",
+          "Some sites gave a different deposit limit. It showed both sides, said why it trusted one, and gave Medium confidence because it found no current government page."
+        ],
+        [
+          "“Up to what income do I pay zero tax in the new regime?”",
+          "It cited news and finance sites that agreed, flagged one that did not, and said it found no government source. It still gave High confidence. That is the weak spot: see the next note."
+        ]
+      ]
+    },
+    {
+      "type": "note",
+      "title": "What this test does not show",
+      "html": "One run for each question, on one model. We did not run it on ChatGPT or Gemini. We did not check the figures the AI found, so we do not repeat them here. In one run it gave High confidence with no official source, so the confidence line is a guess, not a check. The prompt makes the AI show its sources. It does not make the sources right."
+    },
+    {
+      "type": "heading",
+      "text": "When it does not work"
+    },
+    {
+      "type": "table",
+      "head": [
+        "Problem",
+        "What to do"
+      ],
+      "rows": [
+        [
+          "No links at all",
+          "Your chat may not have web search on. Turn it on, or use a chat that has it. Line 2 should make the AI tell you."
+        ],
+        [
+          "Too many labels on a simple question",
+          "Use the prompt for questions where the answer can change. For “what is photosynthesis”, ask normally."
+        ],
+        [
+          "The link does not say what the AI said",
+          "Line 4 asks it to cite only what the page says, but it can still get this wrong. This is why the last line names one link to open yourself."
+        ],
+        [
+          "Confidence: High, but you are not sure",
+          "The confidence is the AI's guess, not a measurement. For health, money or the law, check the official source anyway."
+        ],
+        [
+          "The answer is long",
+          "Read the first line, Confidence and Check before acting. The middle is there when you need it."
+        ]
+      ]
+    },
+    {
+      "type": "prose",
+      "html": "<b>The AI is a fast reader, not a judge of truth.</b> The prompt makes it show where each answer came from, so you can decide."
+    }
+  ],
+  "sources": [
+    {
+      "label": "The CHECK reel, build.unfiltered",
+      "date": "December 2026"
+    },
+    {
+      "label": "Our test: the prompt on 5 questions, one run each, Claude (Opus 5.5) with web search",
+      "date": "2026-12-03"
+    },
+    {
+      "label": "Liz Reid, “AI Overviews: About last week”, Google blog (30 May 2024)",
+      "date": "2026-12-03",
+      "url": "https://blog.google/products/search/ai-overviews-update-may-2024/"
+    },
+    {
+      "label": "Frank Landymore, Futurism (24 May 2024): the 1/8 cup line, the 11-year-old Reddit comment",
+      "date": "2026-12-03",
+      "url": "https://futurism.com/the-byte/googles-ai-glue-on-pizza-flaw"
+    },
+    {
+      "label": "Andrew Paul, Popular Science (24 May 2024): “a decade-old joke on Reddit”",
+      "date": "2026-12-03",
+      "url": "https://www.popsci.com/technology/google-ai-overview-wrong"
+    },
+    {
+      "label": "Ben Schoon, 9to5Google (12 June 2024): “a decade-old Reddit comment that was clearly satire”",
+      "date": "2026-12-03",
+      "url": "https://9to5google.com/2024/06/12/google-ai-overview-mistake-glue-pizza/"
+    }
+  ]
+}
