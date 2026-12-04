@@ -1,5 +1,19 @@
 # Status
 
+## 2026-12-04 — blog: "wrapped" post (AI Wrapped, 7 cards from your past chats)
+
+**Shipped:** `/blog/wrapped/`, the page behind the AI Wrapped reel ("comment WRAPPED",
+https://www.instagram.com/p/Dgg0bwUz51D/, set as `instagram`). Opens on a `prompts` block with
+ONE prompt: the owner's own text, word for word. Then how to use it, the reel, the 7 cards
+(table), four of the owner's own cards (1, 2, 4, 5: the ones the reel shows; cards 6 and 7 are
+not on the page), what each step does, our test, fixes. Reel re-encoded to 720p (2.9 MB).
+
+**Tested:** the prompt once in a new chat with no history, Claude (Opus 5.5) via `claude -p`,
+no tools: it made no cards and said it had no history to draw on. The owner's own run made the
+cards on the page; which app he ran it in is not stated on the page (not known here). Not run
+on ChatGPT or Gemini; the page says so. The page makes no claim about which apps or plans can
+read past chats.
+
 ## 2026-12-03 — blog: "check" post (two questions before you trust an AI answer)
 
 **Shipped:** `/blog/check/`, the page behind the CHECK reel ("comment CHECK", the glue-on-pizza

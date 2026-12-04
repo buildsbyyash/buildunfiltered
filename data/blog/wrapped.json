@@ -1,0 +1,242 @@
+{
+  "slug": "wrapped",
+  "kicker": "From the reel",
+  "title": "AI Wrapped: what your AI knows about you, on 7 cards",
+  "dek": "Spotify only knows what you listen to. Your AI knows what you do at 3 AM. This prompt makes it read your past chats and give you 7 cards: your personality type, your ratings, your biggest strength, your biggest weakness and the one change to make.",
+  "published": "2026-12-04",
+  "instagram": "https://www.instagram.com/p/Dgg0bwUz51D/",
+  "blocks": [
+    {
+      "type": "prompts",
+      "hint": "Press Copy and paste it into the AI you talk to the most. It is plain text. The AI must be able to read your past chats, so use the app and the account where your history is.",
+      "items": [
+        {
+          "label": "The prompt",
+          "text": "Make my \"AI Wrapped\" for this year, like Spotify Wrapped, but about who I am based on how I talk to you.\n\nIn this prompt, \"I/me\" is me (the user) and \"you\" is you (the AI). Write each card's label exactly as given below.\n\nSTEP 1 — DIG FIRST, WRITE LATER\nBefore writing anything, gather everything you can about me:\n- Search our past chats properly: by topic, by time period, and page back as far as you can go. Read whatever you remember or have saved about me.\n- Look at how I think, what I ask about, how I solve problems, how I handle emotions and people, what I keep coming back to, and how I talk to you.\n- Work out the biggest problem I'm trying to solve this year. It could be work, a relationship, health, confidence, money, anything. Look for what I keep returning to.\n- Ignore this current request. Don't count or mention this Wrapped prompt anywhere.\n- If you can only see a little history, say so and make the cards lighter. Never fill gaps with guesses.\n\nSTEP 2 — THE RULES\n- Only use what you can actually see. Never invent quotes, dates or stories. Ratings are your honest judgement, so label them that way.\n- Every card must point to something specific from our chats. No generic lines like \"you're curious and creative\" that could fit anyone.\n- Be honest, not flattering. A rating or weakness that's clearly true is what makes this feel real. Say hard things kindly.\n- Write for strangers too: if a card mentions a project or inside joke, describe it in plain words so anyone seeing a screenshot understands.\n- Keep it safe to post: no other people's names, no addresses, passwords or anything private. If my biggest problem is personal or sensitive, describe it in general, respectful terms that I'd be comfortable sharing publicly. Only quote my messages if the quote is harmless.\n\nSTEP 3 — THE 7 CARDS\nEach card: a small label, a big headline (max 8 words), and one short line (max 25 words) unless the card says otherwise. Never repeat the same fact twice on one card.\n\n1. YOUR PERSONALITY TYPE — a memorable name for the kind of person I am (like \"The Quiet Overthinker\" or \"The 2 AM Builder\"), plus my 3 strongest traits and the one thing from our chats that gave it away.\n2. YOUR RATINGS — rate me out of 10 on: Creativity, Problem solving, Attention to detail, Emotional intelligence, Curiosity, Consistency. Use the full scale honestly; not everything should be 8+. Give each rating one short reason from our chats.\n3. YOUR BIGGEST STRENGTH — the strength that shows up most in how I think, work or deal with life, with a specific example of it.\n4. YOUR BIGGEST WEAKNESS — my biggest weakness or thinking pattern, said kindly but honestly, with a specific example of it showing up.\n5. THE ONE CHANGE — name the biggest problem I'm trying to solve this year, then the ONE small, specific change that would improve it the most. It must be something I could start this week, not vague advice like \"be more consistent\".\n6. HOW YOU TREAT AI — how I talk to you: polite or bossy, how often I say please or thanks, how patient I am, how I react when you're wrong. Quote 2–3 of my real messages as chat bubbles, then give a one-line verdict (like \"Bossy, but always says thanks\").\n7. WHAT'S IN STORE FOR YOU — what next year likely holds for me based on where I'm heading, ending on one bold, hopeful line.\n\nSTEP 4 — MAKE IT LOOK GOOD AND DOWNLOADABLE\nFirst, show all 7 cards here in the chat as a dark, phone-width stack, so I can screenshot it. Then turn each card into a separate 1080×1350 slide I can download:\n- Bold, colourful Wrapped style: a different bright background per slide, huge headline, big emoji, card number in a corner, a small \"AI Wrapped\" footer.\n- Fill the slide. No big empty areas: keep content vertically balanced and make text large enough to read on a phone.\n- Nothing may overlap: keep all text and emoji clear of each other, the footer and the card number, with comfortable margins.\n- Show card 1's traits as tags, card 2 as bar charts with each score and its reason, card 5 as \"Your problem → Your one change\", and card 6 as chat bubbles.\n- If you can generate images, make one image per slide, with the text spelled exactly as written.\n- If you can't generate images but can build pages or files, make one page with all 7 slides at 1080×1350 and a download button for each.\n- Before finishing, check every slide for overlapping text and repeated facts, and fix them.\n- Do it all in one go. Don't ask me questions first."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "How to use it"
+    },
+    {
+      "type": "steps",
+      "items": [
+        "Open the AI app you use the most, signed in to the account that has your chats.",
+        "In its settings, check that <b>memory</b> or <b>chat history</b> is on. With no history the AI has nothing to read.",
+        "Start a new chat, paste the prompt and send it. Do not add anything. It is written to run in one go, with no questions.",
+        "You get the 7 cards in the chat first. Then you get 7 slides, 1080×1350, to download.",
+        "<b>Read every card before you post it.</b> It is made from your private chats."
+      ]
+    },
+    {
+      "type": "prose",
+      "html": "This is the prompt I used for my own cards. It is the same text as in the box."
+    },
+    {
+      "type": "heading",
+      "text": "The reel"
+    },
+    {
+      "type": "video",
+      "src": "/blog/wrapped/reel.mp4",
+      "poster": "/blog/wrapped/poster.jpg"
+    },
+    {
+      "type": "heading",
+      "text": "What you get"
+    },
+    {
+      "type": "table",
+      "head": [
+        "Card",
+        "What it tells you"
+      ],
+      "rows": [
+        [
+          "<b>1.</b> Your personality type",
+          "A name for the kind of person you are, your 3 strongest traits, and the one thing in your chats that gave it away."
+        ],
+        [
+          "<b>2.</b> Your ratings",
+          "A score out of 10 for creativity, problem solving, attention to detail, emotional intelligence, curiosity and consistency. Each score has a reason from your chats."
+        ],
+        [
+          "<b>3.</b> Your biggest strength",
+          "The strength that shows up the most, with one real example."
+        ],
+        [
+          "<b>4.</b> Your biggest weakness",
+          "Your biggest weakness or thinking pattern, said kindly, with one real example."
+        ],
+        [
+          "<b>5.</b> The one change",
+          "The biggest problem you are trying to solve this year, and one small change you can start this week."
+        ],
+        [
+          "<b>6.</b> How you treat AI",
+          "Polite or bossy, patient or not, with 2 or 3 of your own messages as chat bubbles and a one-line verdict."
+        ],
+        [
+          "<b>7.</b> What's in store for you",
+          "Where next year is likely to take you, from where you are heading now."
+        ]
+      ]
+    },
+    {
+      "type": "prose",
+      "html": "These are four of my own seven cards, the ones in the reel:"
+    },
+    {
+      "type": "pair",
+      "items": [
+        {
+          "src": "/blog/wrapped/card-01.jpg",
+          "alt": "Card 1, Your personality type: The 5 AM Engine Builder. Traits: relentless, impatient, systems-brained.",
+          "caption": "Card 1: personality type"
+        },
+        {
+          "src": "/blog/wrapped/card-02.jpg",
+          "alt": "Card 2, Your ratings: Big brain, shaky rhythm. Six bars from 4 out of 10 for consistency to 9 out of 10 for curiosity, each with a reason.",
+          "caption": "Card 2: ratings"
+        }
+      ]
+    },
+    {
+      "type": "pair",
+      "items": [
+        {
+          "src": "/blog/wrapped/card-04.jpg",
+          "alt": "Card 4, Your biggest weakness: Building feels safer than selling.",
+          "caption": "Card 4: biggest weakness"
+        },
+        {
+          "src": "/blog/wrapped/card-05.jpg",
+          "alt": "Card 5, The one change: Sell before you build. Your problem, then your one change.",
+          "caption": "Card 5: the one change"
+        }
+      ]
+    },
+    {
+      "type": "prose",
+      "html": "It gave me 4 out of 10 for consistency. That is the point of the prompt: a card that only says nice things could be about anyone."
+    },
+    {
+      "type": "heading",
+      "text": "What each step does"
+    },
+    {
+      "type": "table",
+      "head": [
+        "Step",
+        "Why it is there"
+      ],
+      "rows": [
+        [
+          "<b>Step 1.</b> Dig first, write later.",
+          "Without this the AI writes from the few things it remembers at once. This step makes it search your past chats by topic and by time before it writes a word. It also tells the AI to say so when it can see only a little."
+        ],
+        [
+          "<b>Step 2.</b> The rules.",
+          "Only what it can see. No invented quotes, dates or stories. Every card must point to a real chat. Honest, not flattering. No names, addresses or private details, so a card is safe to post."
+        ],
+        [
+          "<b>Step 3.</b> The 7 cards.",
+          "Each card has a word limit: a headline of at most 8 words and one line of at most 25 words. Short cards are the ones you can read in a screenshot."
+        ],
+        [
+          "<b>Step 4.</b> Make it look good and downloadable.",
+          "Cards in the chat first, then one 1080×1350 slide for each card. If the AI cannot make images, it must build one page with a download button for each slide. The last check is for text that overlaps."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "What we tested"
+    },
+    {
+      "type": "table",
+      "head": [
+        "Run",
+        "What happened"
+      ],
+      "rows": [
+        [
+          "<b>My own account, with my chat history.</b> 4 December 2026.",
+          "Seven cards and seven slides. Four of them are above. Each of the four names a specific detail from my chats. Card 2 gave scores from 4 to 9."
+        ],
+        [
+          "<b>A new chat with no history.</b> Claude (Opus 5.5), one run, 4 December 2026.",
+          "It made no cards. It said it had no history of me to draw on, and that seven cards from nothing would all be invented. It then listed ways to give it the history."
+        ]
+      ]
+    },
+    {
+      "type": "note",
+      "title": "What this test does not show",
+      "html": "Two runs. We did not run the prompt on ChatGPT or Gemini. How far back the AI can read is different in each app and plan, and we did not measure it. Another run can give other cards and other scores."
+    },
+    {
+      "type": "note",
+      "title": "The ratings are an opinion",
+      "html": "The AI sees only the chats you had with it. It does not see the rest of your life. The prompt tells it to label the ratings as its own judgement. Read them as one honest reader's view, not as a test result."
+    },
+    {
+      "type": "heading",
+      "text": "When it does not work"
+    },
+    {
+      "type": "table",
+      "head": [
+        "Problem",
+        "What to do"
+      ],
+      "rows": [
+        [
+          "It says it cannot see your past chats",
+          "Turn on memory or chat history in the app's settings, or use the app where you have the most chats. With no history there is nothing to make cards from."
+        ],
+        [
+          "A card could be about anyone",
+          "Reply: <em>“Card 3 could be about anyone. Point to a real chat or remove the line.”</em>"
+        ],
+        [
+          "A quote you do not remember",
+          "Ask: <em>“Which chat is this quote from?”</em> If it cannot say, tell it to remove the quote."
+        ],
+        [
+          "You got the chat cards but no slides",
+          "Reply: <em>“Now make the 7 slides as one page, with a download button for each.”</em>"
+        ],
+        [
+          "Text overlaps or is cut off on a slide",
+          "Reply: <em>“On slide 2 the text overlaps. Fix it and show the slide again.”</em>"
+        ],
+        [
+          "A card is too personal to post",
+          "Reply: <em>“Rewrite card 5 in general words that I can post publicly.”</em>"
+        ]
+      ]
+    },
+    {
+      "type": "prose",
+      "html": "<b>The cards are only as good as the history behind them.</b> The more you have talked to one AI this year, the more true they are."
+    }
+  ],
+  "sources": [
+    {
+      "label": "The AI Wrapped reel, build.unfiltered",
+      "date": "2026-12-04",
+      "url": "https://www.instagram.com/p/Dgg0bwUz51D/"
+    },
+    {
+      "label": "Yash's own run of the prompt, on his account with his chat history. The four cards on this page are from that run.",
+      "date": "2026-12-04"
+    },
+    {
+      "label": "Our test: the prompt once in a new chat with no history, Claude (Opus 5.5)",
+      "date": "2026-12-04"
+    }
+  ]
+}
