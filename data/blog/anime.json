@@ -1,0 +1,170 @@
+{
+  "slug": "anime",
+  "kicker": "From the reel",
+  "title": "Put yourself in an anime fight: the 2-step workflow",
+  "dek": "This is how I made my anime fight reel. Step 1 makes one image of you from every side. Step 2 puts that image into a ready-made animated scene on Higgsfield. Two steps, about 10 minutes.",
+  "published": "2026-12-09",
+  "instagram": null,
+  "blocks": [
+    {
+      "type": "prose",
+      "html": "<b>You need:</b> 2 or 3 photos of yourself and a Higgsfield account."
+    },
+    {
+      "type": "heading",
+      "text": "Step 1: Make your character sheet"
+    },
+    {
+      "type": "prose",
+      "html": "A character sheet is one image that shows you from every side: your face up close, your full body from the front, and from the back. The AI uses it to keep your face, hair and outfit the same in every shot of the fight, even when the camera is behind you."
+    },
+    {
+      "type": "steps",
+      "items": [
+        "<b>Pick 2 or 3 clear photos in daylight.</b> One with your face straight to the camera, one full body.",
+        "<b>Wear the outfit you want in the anime.</b> Whatever you wear in the photos is what your anime character wears.",
+        "<b>Open an image model that takes photos.</b> I used Nano Banana Pro on Higgsfield. Any image model that lets you upload reference photos works.",
+        "<b>Upload your photos and paste this prompt.</b>"
+      ]
+    },
+    {
+      "type": "prompts",
+      "hint": "Upload your photos first. Then press Copy and paste this as the prompt. It is plain text.",
+      "items": [
+        {
+          "label": "The character sheet prompt",
+          "text": "Three-panel character reference sheet of the person in the reference photos, the same real person in all three panels. Wide 16:9 image, plain mid-grey studio background, soft even front light.\n\nLeft panel (the largest): chest-up close-up portrait, facing the camera, calm expression, mouth closed.\nMiddle panel: full body, front view, standing straight, arms relaxed at the sides, head to shoes in frame.\nRight panel: full body, back view, same stance, showing the back of the head, hair and outfit.\n\nMatch the face exactly from the photos: same face shape, eyes, nose, jaw, beard or skin, hairline and hairstyle. Same outfit in all three panels.\n\nReal skin texture, no beauty filter, natural proportions, correct hands. No text, no labels, no logos, no watermark."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/blog/anime/character-sheet.jpg",
+      "alt": "A three-panel character sheet on a grey background: a close-up of Yash's face, his full body from the front, and his full body from the back, in a black leather jacket.",
+      "caption": "My character sheet, as the reel shows it."
+    },
+    {
+      "type": "note",
+      "title": "Check it before you move on",
+      "html": "Does the face look like you? Is the outfit right in all three panels? If not, generate again. A wrong face in the sheet means a wrong face in every shot."
+    },
+    {
+      "type": "heading",
+      "text": "Step 2: Higgsfield Isekai"
+    },
+    {
+      "type": "prose",
+      "html": "Isekai is Higgsfield's new video model. It puts you into a ready-made animated scene. Open it here: <a href=\"https://higgsfield.ai/ai/video?model=isekai\">higgsfield.ai/ai/video?model=isekai</a>"
+    },
+    {
+      "type": "steps",
+      "items": [
+        "<b>Pick a template.</b> Browse the scenes in the Explore tab and open one you like. I used “Warehouse Duel”, a two-person anime fight.",
+        "<b>Press Recreate.</b>",
+        "<b>Add your characters.</b> Upload your character sheet. A friend can join too: add their sheet in the next slot.",
+        "<b>Press Generate.</b> In a few minutes, you are the hero of the scene."
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/blog/anime/fight.jpg",
+      "alt": "An anime frame in a warehouse: Yash's character in a black leather jacket on the left faces a white-haired fighter on the right.",
+      "caption": "A frame from my fight. I am on the left."
+    },
+    {
+      "type": "heading",
+      "text": "2 tips from my test"
+    },
+    {
+      "type": "table",
+      "head": [
+        "Tip",
+        "What happened in my run"
+      ],
+      "rows": [
+        [
+          "<b>In a two-person template, upload only yourself.</b>",
+          "I became the main fighter, and the other character stayed exactly as he was."
+        ],
+        [
+          "<b>The template decides the story.</b>",
+          "Mine ends with me on the floor. Pick one where your character wins."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "The reel"
+    },
+    {
+      "type": "video",
+      "src": "/blog/anime/reel.mp4",
+      "poster": "/blog/anime/poster.jpg"
+    },
+    {
+      "type": "heading",
+      "text": "What it costs"
+    },
+    {
+      "type": "table",
+      "head": [
+        "Video length",
+        "Credits"
+      ],
+      "rows": [
+        [
+          "10 seconds",
+          "27.5"
+        ],
+        [
+          "15 seconds",
+          "40"
+        ],
+        [
+          "30 seconds",
+          "77.5"
+        ]
+      ]
+    },
+    {
+      "type": "prose",
+      "html": "These figures are from Higgsfield's own post on Isekai, read on 9 December 2026. Higgsfield says it checked them on 3 December 2026. The Generate button shows the cost in credits before you press it. The post says the button shows “Free” when the <b>Use free generations</b> switch above it is on."
+    },
+    {
+      "type": "note",
+      "title": "What we did not check",
+      "html": "We did not check how many free generations a new account gets, or what the character sheet costs on Higgsfield. Look at the Generate button before you press it."
+    },
+    {
+      "type": "note",
+      "title": "How many photos a scene takes",
+      "html": "Higgsfield's post says a scene from the Explore tab loads with one photo slot for each character. With your own reference video, it takes up to 10 images in one generation, for people and places together."
+    },
+    {
+      "type": "heading",
+      "text": "What this test does not show"
+    },
+    {
+      "type": "prose",
+      "html": "This is one run: one person, one template. We did not run the character sheet prompt again for this page. We did not try another image model, a second person or another template. Another run can give you a different face, so do the check in Step 1 each time."
+    },
+    {
+      "type": "prose",
+      "html": "<b>Made it?</b> Tag me @build.unfiltered. I want to see who wins your fight."
+    }
+  ],
+  "sources": [
+    {
+      "label": "The anime fight reel, build.unfiltered",
+      "date": "2026-12-09"
+    },
+    {
+      "label": "Yash's own run: the character sheet with Nano Banana Pro on Higgsfield, the fight with Isekai's “Warehouse Duel” template. The two pictures on this page are frames from the reel."
+    },
+    {
+      "label": "Higgsfield, “How to Make a Personal Cartoon Gift With Higgsfield Isekai”: what Isekai is, Recreate, photo slots, credits. Read 9 December 2026.",
+      "date": "2026-12-09",
+      "url": "https://higgsfield.ai/blog/meet-higgsfield-isekai"
+    }
+  ]
+}

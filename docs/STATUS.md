@@ -1,5 +1,29 @@
 # Status
 
+## 2026-12-09 — blog: "anime" post (put yourself in an anime fight, 2 steps)
+
+**Shipped:** `/blog/anime/`, the page behind the anime fight reel ("comment ANIME"). The
+owner's own workflow file, in his order: Step 1 the character sheet (his prompt word for word
+in a `prompts` block), Step 2 Higgsfield Isekai (pick a scene, Recreate, add the sheet,
+Generate), his 2 tips, the reel, what it costs, what was not tested. Two pictures are frames
+from the reel (his character sheet, one fight frame). Reel re-encoded to 720p (3.7 MB).
+
+**Changed from the owner's file, on purpose:** "a free Higgsfield account" is "a Higgsfield
+account" (Higgsfield's post says Isekai uses credits: 27.5 / 40 / 77.5 for 10 / 15 / 30 s;
+free-tier allowance not checked, the page says so). "Up to 10 images" is given as Higgsfield
+states it: one photo slot per character in an Explore scene, up to 10 images only with your
+own reference video. "Anime, cartoon or storybook" is "a ready-made animated scene".
+Source for all three: https://higgsfield.ai/blog/meet-higgsfield-isekai, read 2026-12-09.
+
+**Tested:** nothing new. The page says it is one run by the owner (Nano Banana Pro for the
+sheet, the "Warehouse Duel" scene). "Warehouse Duel" is not named in Higgsfield's post; it is
+the owner's word.
+
+**Code change:** `image` block type (one full-width picture, own aspect ratio) in
+`lib/blog.ts`, its renderer in `app/blog/[slug]/page.tsx`, style in `app/globals.css`.
+
+**Needs the owner:** set `instagram` once the reel link is known.
+
 ## 2026-12-04 — blog: "wrapped" post (AI Wrapped, 7 cards from your past chats)
 
 **Shipped:** `/blog/wrapped/`, the page behind the AI Wrapped reel ("comment WRAPPED",

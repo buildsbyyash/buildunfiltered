@@ -47,6 +47,14 @@ function BlockView({ b }: { b: Block }) {
           {b.caption && <H as="figcaption" html={b.caption} />}
         </figure>
       );
+    case "image":
+      return (
+        <figure className="post-image">
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img src={b.src} alt={b.alt} loading="lazy" />
+          {b.caption && <H as="figcaption" html={b.caption} />}
+        </figure>
+      );
     case "pair":
       return (
         <div className="post-pair">

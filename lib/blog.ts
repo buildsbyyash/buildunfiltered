@@ -10,6 +10,7 @@ export type Block =
   | { type: "prose"; html: string }
   | { type: "heading"; text: string }
   | { type: "video"; src: string; poster?: string; caption?: string }
+  | { type: "image"; src: string; alt: string; caption?: string }   // one full-width picture, its own shape
   | { type: "pair"; items: { src: string; alt: string; caption?: string }[] }
   | { type: "table"; title?: string; head: string[]; rows: string[][] }
   | { type: "steps"; items: string[] }
