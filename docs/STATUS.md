@@ -1,5 +1,30 @@
 # Status
 
+## 2026-12-12 — blog: "limit" post (5 Claude Code commands for the 5-hour limit)
+
+**Shipped:** `/blog/limit/`, the page behind the Claude Code limit reel ("comment LIMIT"). The
+owner's cheat sheet file in his order: why the limit runs out, the 5 commands at a glance
+(table), the reel, then `/clear`, `/compact`, `/rewind`, `/advisor`, `/usage` one by one, the
+daily routine, 4 more habits. Reel re-encoded to 720p (5.6 MB); poster is a frame at 0.5 s.
+
+**Changed from the owner's file, on purpose (all checked 2026-12-12):**
+- `/usage` then `F` is `f` (lowercase, as the costs page writes it). Added: the breakdown is
+  for paid plans, the key needs v2.1.305+, some rows have no fix, Claude shows each change first.
+  The reel shows a capital F key.
+- `/advisor`: "only on difficult decisions" is now what the advisor page says: Claude decides
+  when; it tends to ask before it picks an approach, when an error recurs, before it says done.
+  Marked experimental.
+- "Opus costs about double": true at API prices (Opus 5.5 $4/$20, Sonnet 5.5 $2/$10 per MTok).
+  The page says so and says Anthropic does not publish the per-model weight on the 5-hour limit.
+- `/rewind`: the docs say it restores conversation and code to a checkpoint; the page says both.
+- `/compact`: added that the summary itself costs tokens once, and why "before a break"
+  (cache expires after an hour on a subscription, per Anthropic's post of 2026-08-14).
+- CLAUDE.md "under about 200 lines" is "under 200 lines" (the docs' words).
+
+**Tested:** nothing measured. The page says we did not measure what each command saves.
+
+**Needs the owner:** set `instagram` once the reel link is known.
+
 ## 2026-12-09 — blog: "anime" post (put yourself in an anime fight, 2 steps)
 
 **Shipped:** `/blog/anime/`, the page behind the anime fight reel ("comment ANIME"). The

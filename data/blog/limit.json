@@ -1,0 +1,296 @@
+{
+  "slug": "limit",
+  "kicker": "From the reel",
+  "title": "5 Claude Code commands that make your 5-hour limit last longer",
+  "dek": "Claude Code re-reads your whole chat with every message you send. The longer the chat, the more tokens every new message uses. These five commands control that one thing.",
+  "published": "2026-12-12",
+  "instagram": null,
+  "blocks": [
+    {
+      "type": "heading",
+      "text": "First, why the limit runs out"
+    },
+    {
+      "type": "prose",
+      "html": "Claude Code re-reads your whole chat with every message you send."
+    },
+    {
+      "type": "prose",
+      "html": "The useful parts get read again. So do the parts you no longer need: old tasks, wrong attempts, long logs."
+    },
+    {
+      "type": "prose",
+      "html": "The longer the chat, the more tokens every new message uses. All five commands below control that one thing."
+    },
+    {
+      "type": "table",
+      "title": "The 5 commands at a glance",
+      "head": [
+        "Command",
+        "Use it when",
+        "What it does"
+      ],
+      "rows": [
+        [
+          "<code>/clear</code>",
+          "You are starting a new task",
+          "Removes the old chat and starts a fresh session"
+        ],
+        [
+          "<code>/compact</code>",
+          "The session is long, but the task is not done",
+          "Turns the long chat into a short summary"
+        ],
+        [
+          "<code>/rewind</code>",
+          "The last change came out wrong",
+          "Takes the chat, and the code if you want, back to before that change"
+        ],
+        [
+          "<code>/advisor</code>",
+          "Most of your work is routine coding",
+          "Sonnet does the work, Opus helps at the key moments"
+        ],
+        [
+          "<code>/usage</code>",
+          "You don't know where your tokens are going",
+          "Shows what is using them, and can fix some of it"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "The reel"
+    },
+    {
+      "type": "video",
+      "src": "/blog/limit/reel.mp4",
+      "poster": "/blog/limit/poster.jpg"
+    },
+    {
+      "type": "heading",
+      "text": "1. /clear"
+    },
+    {
+      "type": "prose",
+      "html": "<b>Use it when:</b> you are starting a new task."
+    },
+    {
+      "type": "prose",
+      "html": "<b>Type:</b> <code>/clear</code>"
+    },
+    {
+      "type": "prose",
+      "html": "<b>What it does:</b> removes everything before it and starts a fresh session."
+    },
+    {
+      "type": "prose",
+      "html": "<b>Why it saves your limit:</b> the old chat stops being sent again with every message. Your new task starts from zero."
+    },
+    {
+      "type": "heading",
+      "text": "2. /compact"
+    },
+    {
+      "type": "prose",
+      "html": "<b>Use it when:</b> the session has become very long, but the task is still going."
+    },
+    {
+      "type": "prose",
+      "html": "<b>Type:</b> <code>/compact</code>"
+    },
+    {
+      "type": "prose",
+      "html": "You can also tell it what to keep: <code>/compact keep the API changes and the failing test</code>"
+    },
+    {
+      "type": "prose",
+      "html": "<b>What it does:</b> turns the long chat into a short summary. You stay in the same session."
+    },
+    {
+      "type": "prose",
+      "html": "<b>Why it saves your limit:</b> from the next prompt, Claude re-reads the short summary, not the full history. The summary itself costs tokens once, because Claude reads the whole chat to write it."
+    },
+    {
+      "type": "note",
+      "title": "Good habit",
+      "html": "Run it before you take a break, not after you come back. Anthropic's post says the saved copy of your chat expires after an hour on a subscription, and a summary is much cheaper while that copy is still there."
+    },
+    {
+      "type": "table",
+      "title": "/clear or /compact?",
+      "head": [
+        "Your case",
+        "Use"
+      ],
+      "rows": [
+        [
+          "New task",
+          "<code>/clear</code>"
+        ],
+        [
+          "Same task, long chat",
+          "<code>/compact</code>"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "3. /rewind"
+    },
+    {
+      "type": "prose",
+      "html": "<b>Use it when:</b> Claude's last change came out wrong."
+    },
+    {
+      "type": "prose",
+      "html": "<b>Type:</b> <code>/rewind</code>, or press <code>Esc</code> twice."
+    },
+    {
+      "type": "prose",
+      "html": "<b>What it does:</b> takes the chat back to before that change, as if it never happened. It can put the code back too. Then you ask again with a clearer prompt."
+    },
+    {
+      "type": "prose",
+      "html": "<b>Why it saves your limit:</b> if you type “no, fix it”, the wrong code and its fix both stay in the chat. Both get re-read with every message after that. Rewind removes the wrong turn completely."
+    },
+    {
+      "type": "heading",
+      "text": "4. /advisor"
+    },
+    {
+      "type": "prose",
+      "html": "<b>Use it when:</b> most of your work is normal coding and only a few decisions are hard."
+    },
+    {
+      "type": "prose",
+      "html": "<b>Type:</b> <code>/model sonnet</code>, then <code>/advisor opus</code>"
+    },
+    {
+      "type": "prose",
+      "html": "<b>What it does:</b> Sonnet becomes the main model and does the coding. It asks Opus at the key moments. Anthropic's page names three: before it picks an approach, when an error keeps coming back, and before it says the task is done. Claude decides when to ask. You cannot force it or cap it."
+    },
+    {
+      "type": "prose",
+      "html": "<b>Why it saves your limit:</b> not every task needs Opus. At API prices, Opus 5.5 costs twice as much as Sonnet 5.5: $4 in and $20 out per million tokens, against $2 and $10 (Anthropic's pricing page, read 12 December 2026). This way you use Opus only where it matters."
+    },
+    {
+      "type": "note",
+      "title": "Two things to know",
+      "html": "Anthropic calls the advisor experimental. And Anthropic does not publish how much each model counts against the 5-hour limit. Its plans page says only that how fast you reach a limit depends on the model you use."
+    },
+    {
+      "type": "heading",
+      "text": "5. /usage"
+    },
+    {
+      "type": "prose",
+      "html": "<b>Use it when:</b> your limit is going down fast and you don't know why."
+    },
+    {
+      "type": "prose",
+      "html": "<b>Type:</b> <code>/usage</code>, then press <code>f</code>."
+    },
+    {
+      "type": "prose",
+      "html": "<b>What it does:</b> shows what your tokens are going to, for example a large <code>CLAUDE.md</code> file or MCP servers. When the bottom line shows a hint such as <code>f to fix 2 of 3</code>, press <code>f</code>. Claude then works on the fixes it can make, and shows you each change before it makes it."
+    },
+    {
+      "type": "prose",
+      "html": "<b>Why it saves your limit:</b> you stop guessing. You see the real cause and remove it."
+    },
+    {
+      "type": "note",
+      "title": "If you do not see it",
+      "html": "The breakdown shows on a paid plan (Pro, Max, Ultra, Team or Enterprise). The <code>f</code> key needs Claude Code v2.1.305 or later. Some rows have no fix, and <code>f</code> does nothing for them."
+    },
+    {
+      "type": "heading",
+      "text": "A simple daily routine"
+    },
+    {
+      "type": "steps",
+      "items": [
+        "New task? <code>/clear</code> first.",
+        "Chat getting long in the middle of a task? <code>/compact</code>.",
+        "Wrong change? <code>/rewind</code>, don't argue with it.",
+        "Keep Sonnet as the main model, with Opus as the advisor.",
+        "Once a day, run <code>/usage</code> and press <code>f</code>."
+      ]
+    },
+    {
+      "type": "table",
+      "title": "4 more habits that help",
+      "head": [
+        "Habit",
+        "How"
+      ],
+      "rows": [
+        [
+          "Lower the effort for simple tasks",
+          "<code>/effort</code>"
+        ],
+        [
+          "Turn off MCP servers you are not using",
+          "<code>/mcp</code>"
+        ],
+        [
+          "Keep your <code>CLAUDE.md</code> file short",
+          "Under 200 lines"
+        ],
+        [
+          "Want something simpler than the advisor setup?",
+          "The <code>opusplan</code> model option: Opus while it plans, Sonnet while it writes the code"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "What this page does not show"
+    },
+    {
+      "type": "prose",
+      "html": "We did not measure how much of the limit each command saves. What each command does is taken from Anthropic's own pages, read on 12 December 2026. Commands and screens can change between Claude Code versions. If one looks different for you, type <code>/help</code> to see the current list."
+    },
+    {
+      "type": "prose",
+      "html": "<b>Saved you a limit?</b> Tag me @build.unfiltered."
+    }
+  ],
+  "sources": [
+    {
+      "label": "The Claude Code limit reel, build.unfiltered",
+      "date": "2026-12-12"
+    },
+    {
+      "label": "Claude Code docs, “Manage costs effectively”: the full chat is sent with every request, /clear, /compact, /rewind, /usage and the f key, /effort, /mcp, CLAUDE.md under 200 lines. Read 12 December 2026.",
+      "date": "2026-12-12",
+      "url": "https://code.claude.com/docs/en/costs"
+    },
+    {
+      "label": "Claude Code docs, “Advisor tool”: /advisor opus, when Sonnet asks Opus, experimental. Read 12 December 2026.",
+      "date": "2026-12-12",
+      "url": "https://code.claude.com/docs/en/advisor"
+    },
+    {
+      "label": "Claude Code docs, “Model configuration”: /model sonnet, opusplan. Read 12 December 2026.",
+      "date": "2026-12-12",
+      "url": "https://code.claude.com/docs/en/model-config"
+    },
+    {
+      "label": "Anthropic, “Maximizing the value of your Claude Code sessions”: /compact before a break. Post dated 14 August 2026, read 12 December 2026.",
+      "date": "2026-08-14",
+      "url": "https://claude.com/blog/maximizing-the-value-of-your-claude-code-sessions"
+    },
+    {
+      "label": "Anthropic API pricing: Opus 5.5 and Sonnet 5.5 per million tokens. Read 12 December 2026.",
+      "date": "2026-12-12",
+      "url": "https://platform.claude.com/docs/en/about-claude/pricing"
+    },
+    {
+      "label": "Claude plans: how fast you reach a limit depends on the model. Read 12 December 2026.",
+      "date": "2026-12-12",
+      "url": "https://claude.com/pricing"
+    }
+  ]
+}
