@@ -1,5 +1,48 @@
 # Status
 
+## 2026-12-13 — blog: "duet" post (Claude Duet: setup and 5 workflows)
+
+**Shipped:** `/blog/duet/`, the page behind the Claude Duet reel ("comment DUET"). The owner's
+file in his order: setup in 6 steps (his "what to watch" prompt word for word in a `prompts`
+block), where Duet talks to you (table), the reel, the 5 workflows (his prompts word for word,
+one copy box each), Good to know (two tables), what the page does not show. Reel re-encoded to
+720p (5.6 MB); poster is a frame at 0.5 s.
+
+**Changed from the owner's file, on purpose (all checked at Anthropic's pages 2026-12-13):**
+- Plans: added the country rule (billed in a supported country; India is on the list; not UK,
+  Switzerland, EEA) and that a Team owner turns Duet on (auto on 2026-12-17).
+- Connectors: Anthropic's Duet page names Gmail, Google Calendar, Google Drive, Slack,
+  QuickBooks, HubSpot, Docusign, Calendly. Notion, Linear, Asana are Claude connectors but the
+  Duet page does not name them: the page says so and says "not tested". Asana/Notion/Linear
+  are no longer in the "useful extras" line.
+- Credit: "Settings > Usage" is on the web. Offer is 10 Dec 2026 to 8 Jan 2027 11:59 PM PT,
+  from the Help Center (the file said "Anthropic staff have said"). "$75 a day" is "may have
+  a $75 limit in each 24-hour period". Added who does not get it, no rollover, what it does
+  not cover (full list), and that Duet uses the credit first, then plan limits.
+- "Workflow 5 can count against it" was wrong: it is workflow 3 (Claude Code). Fixed.
+- "It asks before it sends anything, unless you tell it otherwise" is now Anthropic's words:
+  designed to ask before important actions; a scheduled task, a rule, or your exact words can
+  go without a new ask. A note under the Step 5 prompt says why its last line matters.
+- "It cannot read WhatsApp, Instagram DMs or SMS": no Anthropic page says this. The page says
+  no connector is named for them and we did not test.
+- Step 6: "Mac only" is now what the Mac needs (Apple silicon, macOS 26.5+). Added:
+  Accessibility + Screen Recording, confirm every 18 hours, trusted-devices limit cannot be
+  undone, screenshots are saved, one Mac at a time.
+- Workflow 3: "Duet can see your sessions and tell you where each one stands" is now what the
+  Help Center says (it can start and message a Claude Code session, asks first unless always
+  allowed, "Change Claude's access"). The chat is labelled "an example we wrote".
+- Workflow 5: the three "ways to fill it in" are chips on the same copy box (Your own, Jobs,
+  Leads, Competitors).
+- "About 10 minutes" is gone (not timed). The `[SCREENSHOT: ...]` lines are gone (no
+  screenshots were supplied).
+- Tabs: added Channels; "Main thread" is the Chat tab.
+
+**Tested:** nothing. The page says the prompts are ours and not measured, and that the phone
+screens in the reel are illustrations.
+
+**Needs the owner:** set `instagram` once the reel link is known. Real screenshots of the
+Duet app would help Steps 2, 3, 4 and 6.
+
 ## 2026-12-12 — blog: "limit" post (5 Claude Code commands for the 5-hour limit)
 
 **Shipped:** `/blog/limit/`, the page behind the Claude Code limit reel ("comment LIMIT"). The

@@ -1,0 +1,427 @@
+{
+  "slug": "duet",
+  "kicker": "From the reel",
+  "title": "Claude Duet: the full setup and 5 workflows to copy",
+  "dek": "Claude Duet is a separate Claude app. It works on your tasks in the background and messages you first. This page sets it up step by step, then gives you 5 workflows to copy.",
+  "published": "2026-12-13",
+  "instagram": null,
+  "blocks": [
+    {
+      "type": "prose",
+      "html": "<b>You need:</b> a paid Claude plan. Until 8 January 2027, Anthropic adds $500 of Duet credit every week on Pro, Max, Ultra and paid Team seats. The limits of that offer are in <b>Good to know</b> at the end."
+    },
+    {
+      "type": "heading",
+      "text": "Part 1: Setup, step by step"
+    },
+    {
+      "type": "prose",
+      "html": "<b>Step 1. Check your plan.</b> You need a paid Claude plan: Pro, Max, Ultra or Team. The free plan does not get Duet."
+    },
+    {
+      "type": "prose",
+      "html": "The plan must be billed in a country where Duet is available. India is on Anthropic's list of 153 countries. Plans billed in the UK, Switzerland or the EEA do not have it yet. On a Team plan, an owner has to turn Duet on (Anthropic turns it on for Teams on 17 December 2026 unless the owner says no)."
+    },
+    {
+      "type": "prose",
+      "html": "<b>Step 2. Get Duet and log in.</b> Get the app for iPhone, Android or Mac from <a href=\"https://claude.com/product/claude-duet\">claude.com/product/claude-duet</a>. Or open <a href=\"https://claude.ai/duet\">claude.ai/duet</a> in any browser. Log in with the same account that has your paid plan."
+    },
+    {
+      "type": "prose",
+      "html": "<b>Step 3. Connect your apps.</b> Duet can only see what you connect. Connect at least Gmail and Google Calendar, and Slack if your team uses it. Google Drive is a useful extra. Apps you already connected in Claude carry over."
+    },
+    {
+      "type": "prose",
+      "html": "Anthropic's Duet page also names QuickBooks, HubSpot, Docusign and Calendly. Notion, Linear and Asana have Claude connectors too, but the Duet page does not name them and we did not test them. Anthropic says some connectors, such as Slack, have limited features in Duet."
+    },
+    {
+      "type": "prose",
+      "html": "You can disconnect any app at any time. What Duet already read can stay in your chats, tasks and memory."
+    },
+    {
+      "type": "prose",
+      "html": "<b>Step 4. Check that your $500 is there.</b> On the web, open Settings, then Usage (<a href=\"https://claude.ai/settings/usage\">claude.ai/settings/usage</a>). The weekly Duet credit and your balance show there. You do not have to claim it. It starts when you open Duet, and it can take a few minutes to appear."
+    },
+    {
+      "type": "prose",
+      "html": "<b>Step 5. Tell Duet what to watch.</b> In the main thread, tell it once what you care about. Copy this:"
+    },
+    {
+      "type": "prompts",
+      "hint": "Press Copy and paste it into Duet's main thread. Change the times to yours.",
+      "items": [
+        {
+          "label": "What to watch",
+          "text": "Check my Gmail, Calendar and Slack every few hours.\nTell me about: anything waiting on my reply, promises I made with a date, calendar clashes, and threads about my work where I was not tagged.\nSend me one brief every morning at 9 am. Do not message me after 10 pm unless it is urgent.\nAlways ask me before you send anything."
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "title": "Why the last line matters",
+      "html": "Anthropic says Duet is designed to ask before important actions, like sending an email. It also says Duet will not always ask first: not when it runs a task you scheduled, follows a rule you set, or sends the exact words you gave it. So say it in your own rule, as the last line does."
+    },
+    {
+      "type": "prose",
+      "html": "<b>Step 6 (optional). Let Duet use your Mac from your phone.</b> This is in beta and off by default. It needs a Mac with Apple silicon and macOS 26.5 or later."
+    },
+    {
+      "type": "steps",
+      "items": [
+        "Install the Duet app on your Mac and log in.",
+        "Open Settings, then This Mac.",
+        "Turn on “Use this Mac from your other devices” and allow computer use there.",
+        "Choose which apps it may use, or give it full control. macOS will ask you to allow Accessibility and Screen Recording in System Settings.",
+        "Leave the Mac awake, with Duet open, and unlocked if Duet has to use apps."
+      ]
+    },
+    {
+      "type": "prose",
+      "html": "Now you can give a task from your phone and Duet does it on your Mac."
+    },
+    {
+      "type": "note",
+      "title": "Before you turn Step 6 on",
+      "html": "You approve each app, not each step. With full control, Claude can see your whole screen. It takes screenshots as it works and saves them with your conversation.<br>The first time you use the Mac from your phone, Claude asks to limit the chat to your trusted devices. Anthropic says this cannot be undone.<br>You must confirm it is you on the Mac every 18 hours. One Mac at a time."
+    },
+    {
+      "type": "table",
+      "title": "Where Duet talks to you",
+      "head": [
+        "Place",
+        "What you find there"
+      ],
+      "rows": [
+        [
+          "Morning brief",
+          "A summary of your day and your top priorities. It can also start first steps, like drafts for you to review"
+        ],
+        [
+          "Main thread (the Chat tab)",
+          "One running chat. Reply by typing or with a voice message"
+        ],
+        [
+          "Notifications",
+          "A push alert when something is ready or needs you"
+        ],
+        [
+          "Tasks tab",
+          "The to-do list you share with Duet. Tasks that need you are highlighted"
+        ],
+        [
+          "Make tab",
+          "Finished work: a research brief, a financial model, a slide deck, a dashboard"
+        ],
+        [
+          "Channels",
+          "Separate threads for separate topics. They share the same memory. You do not need them to start"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "The reel"
+    },
+    {
+      "type": "video",
+      "src": "/blog/duet/reel.mp4",
+      "poster": "/blog/duet/poster.jpg"
+    },
+    {
+      "type": "heading",
+      "text": "Part 2: 5 workflows to copy"
+    },
+    {
+      "type": "heading",
+      "text": "1. Remind me of everything"
+    },
+    {
+      "type": "prose",
+      "html": "<b>For:</b> promises, deadlines and renewals you forget."
+    },
+    {
+      "type": "prompts",
+      "items": [
+        {
+          "label": "Remind me of everything",
+          "text": "Read my sent emails and Slack messages from the last 14 days.\nList every promise I made with a date (for example \"I will send it by Friday\").\nAlso list renewals and due dates you find in my inbox: insurance, subscriptions, bills.\nOn each due date, remind me in the morning with a ready draft of the reply or the file I promised.\nKeep doing this for every new promise I make."
+        }
+      ]
+    },
+    {
+      "type": "prose",
+      "html": "<b>What you get:</b> a reminder on the day, with the draft already written."
+    },
+    {
+      "type": "heading",
+      "text": "2. Chase what is stuck"
+    },
+    {
+      "type": "prose",
+      "html": "<b>For:</b> unpaid invoices and people who went quiet."
+    },
+    {
+      "type": "prompts",
+      "items": [
+        {
+          "label": "Chase what is stuck",
+          "text": "Watch my Gmail for threads where I am waiting on someone: unpaid invoices, proposals with no answer, questions nobody replied to.\nIf a thread is quiet for 5 days, tell me and draft a short, polite follow-up in my tone.\nFor invoices, include the invoice number, the amount and the original due date.\nDo not send anything until I say yes."
+        }
+      ]
+    },
+    {
+      "type": "prose",
+      "html": "<b>What you get:</b> a nudge plus a follow-up draft. You approve it with one tap."
+    },
+    {
+      "type": "heading",
+      "text": "3. Run your Claude Code from your phone"
+    },
+    {
+      "type": "prose",
+      "html": "<b>For:</b> a coding session you left running, or left half done, on your Mac. Do Step 6 first."
+    },
+    {
+      "type": "prose",
+      "html": "You do not need a special prompt for this. You talk to Duet like you would text a teammate who is sitting at your laptop. Anthropic's page says Duet can work with your Claude Code sessions: it can start one and it can message one. You can type or use voice."
+    },
+    {
+      "type": "prose",
+      "html": "Duet asks before it messages a session, unless you choose to always allow it. To choose what it can read and act on, open <b>Change Claude's access</b>: Settings on the phone, Settings &gt; General on the web, Settings &gt; Connections &gt; Other Claude apps on the Mac."
+    },
+    {
+      "type": "prose",
+      "html": "Three things you can ask at any time: what is it doing right now, give it this next task, and stop and wait for me."
+    },
+    {
+      "type": "table",
+      "title": "How a chat can go (an example we wrote, not a recording)",
+      "head": [
+        "Who",
+        "Message"
+      ],
+      "rows": [
+        [
+          "You",
+          "Hey, check my Claude Code session in the shop-app project. Is the checkout page done?"
+        ],
+        [
+          "Duet",
+          "The session stopped 40 minutes ago. The checkout page is built. 2 tests are failing, both in the coupon code part. It is waiting for your next instruction."
+        ],
+        [
+          "You",
+          "Ask it to fix the coupon tests. Don't touch the payment code."
+        ],
+        [
+          "Duet",
+          "Done, I gave it that task. I will message you when the tests pass or if it gets stuck."
+        ],
+        [
+          "Duet",
+          "(20 minutes later) All tests pass now. It changed 2 files. Want a summary of the changes, or should I ask it to start the order history page?"
+        ],
+        [
+          "You",
+          "Summary first. Then start order history."
+        ]
+      ]
+    },
+    {
+      "type": "note",
+      "title": "Tips",
+      "html": "Name the project, so Duet opens the right session.<br>Say what it must not touch.<br>Ask for a summary before you give the next task.<br>It is not only for coding. On the same Mac, Duet can open, click and type in the apps you allowed.<br>The $500 credit does not pay for Claude Code sessions that Duet starts. Those use your normal plan limit."
+    },
+    {
+      "type": "heading",
+      "text": "4. Morning brief and meeting prep"
+    },
+    {
+      "type": "prose",
+      "html": "<b>For:</b> walking into every meeting ready."
+    },
+    {
+      "type": "prompts",
+      "items": [
+        {
+          "label": "Morning brief",
+          "text": "Every morning at 9 am, send me one brief:\n1. My meetings today. For each one: who is coming, what we last discussed, and anything new in email or Slack about it.\n2. Any clash in my calendar this week, with a draft email to move one of the meetings.\n3. The 3 things that most need my decision today.\nKeep it short enough to read in 2 minutes."
+        }
+      ]
+    },
+    {
+      "type": "prose",
+      "html": "<b>What you get:</b> one message every morning instead of digging through old emails."
+    },
+    {
+      "type": "heading",
+      "text": "5. Daily scout"
+    },
+    {
+      "type": "prose",
+      "html": "<b>For:</b> anything you check on the web again and again: new jobs, freelance leads, a competitor's prices, news in your field. Duet has its own browser on a computer in the cloud, so this runs even when your phone and laptop are off."
+    },
+    {
+      "type": "prompts",
+      "hint": "Pick the one closest to you. In “Your own”, replace the part in square brackets.",
+      "items": [
+        {
+          "label": "Your own",
+          "text": "Every morning at 8 am, use your browser to check: [what to look for, and on which sites].\nSend me only what is new since yesterday, as a short list with links.\nFor each item, add one line on why it matters to me.\nIf nothing is new, send nothing."
+        },
+        {
+          "label": "Jobs",
+          "text": "Every morning at 8 am, use your browser to check: new \"frontend developer\" openings in Bangalore or remote, on LinkedIn and Naukri.\nSend me only what is new since yesterday, as a short list with links.\nFor each item, add one line on why it matters to me.\nIf nothing is new, send nothing."
+        },
+        {
+          "label": "Leads",
+          "text": "Every morning at 8 am, use your browser to check: new posts asking for a video editor, on the sites where I find freelance work: [your sites].\nSend me only what is new since yesterday, as a short list with links.\nFor each item, add one line on why it matters to me.\nIf nothing is new, send nothing."
+        },
+        {
+          "label": "Competitors",
+          "text": "Every morning at 8 am, use your browser to check: any price or plan change on these 3 pricing pages: [links].\nSend me only what is new since yesterday, as a short list with links.\nFor each item, add one line on why it matters to me.\nIf nothing is new, send nothing."
+        }
+      ]
+    },
+    {
+      "type": "prose",
+      "html": "<b>What you get:</b> a short list every morning, only when something changed."
+    },
+    {
+      "type": "heading",
+      "text": "Good to know"
+    },
+    {
+      "type": "table",
+      "title": "The $500 credit",
+      "head": [
+        "Question",
+        "Answer"
+      ],
+      "rows": [
+        [
+          "How long?",
+          "From 10 December 2026 to 8 January 2027, 11:59 PM Pacific time. In India that is 9 January, 1:29 PM. Anthropic can change or end it at any time"
+        ],
+        [
+          "Who gets it?",
+          "Pro, Max, Ultra and paid Team seats, billed in a supported country. Not Enterprise, not Team trials, not a plan that is in free months from a gift code"
+        ],
+        [
+          "Does it carry over?",
+          "No. Each week runs from your own weekly reset. Unused credit expires at the reset"
+        ],
+        [
+          "Is there a daily limit?",
+          "Maybe. Anthropic says your account may have a limit of $75 on this credit in each 24-hour period. Settings &gt; Usage shows if yours does. With that limit, a full $500 takes seven periods"
+        ],
+        [
+          "Is it separate from my normal limit?",
+          "Duet uses the credit first, before your plan limits. When the week's credit is used up, Duet uses your plan limits"
+        ],
+        [
+          "What does it not pay for?",
+          "Claude Cowork sessions, Claude Code sessions that Duet starts, Fast mode, Claude Fable on Pro and Team Standard seats, and long context that needs usage credits. So workflow 3 counts against your normal limit"
+        ],
+        [
+          "Which currency?",
+          "US dollars in every country"
+        ]
+      ]
+    },
+    {
+      "type": "table",
+      "title": "What Duet does and does not do",
+      "head": [
+        "Point",
+        "What Anthropic says"
+      ],
+      "rows": [
+        [
+          "How often it checks",
+          "Every few hours. It can miss something urgent for a while"
+        ],
+        [
+          "Calls and texts",
+          "It does not make phone calls or send text messages to other people"
+        ],
+        [
+          "WhatsApp, Instagram DMs, SMS",
+          "Anthropic's pages name no connector for these. We did not test them, so do not plan on them"
+        ],
+        [
+          "Sending and paying",
+          "It is designed to ask before important actions. A scheduled task or a rule you set can run without a new ask. It is designed to always ask before it pays"
+        ],
+        [
+          "Small changes",
+          "It may save an email draft or add a calendar event with no guests without asking"
+        ],
+        [
+          "After the offer",
+          "Duet has no extra price, but it uses your plan's limits. The morning brief and check-ins count toward your weekly limit, so you can reach it sooner"
+        ],
+        [
+          "To stop it",
+          "In Duet's settings, select “Pause all scheduled tasks”. This stops the brief, the check-ins and scheduled tasks, and keeps your data"
+        ],
+        [
+          "Mistakes",
+          "Anthropic says Duet can misread a thread or misjudge what is urgent. Read each draft before you approve it"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "What this page does not show"
+    },
+    {
+      "type": "prose",
+      "html": "The setup steps, the names of the screens and the limits are from Anthropic's own pages, read on 13 December 2026. Duet is new and these pages change often. If a screen looks different for you, trust the screen."
+    },
+    {
+      "type": "prose",
+      "html": "The five prompts are ours. We did not measure how well each one works, and Duet's answers will be different for you. The chat in workflow 3 is an example we wrote. The phone screens in the reel are illustrations, not screenshots of the app."
+    },
+    {
+      "type": "prose",
+      "html": "<b>Set it up?</b> Tag me @build.unfiltered."
+    }
+  ],
+  "sources": [
+    {
+      "label": "The Claude Duet reel, build.unfiltered",
+      "date": "2026-12-13"
+    },
+    {
+      "label": "Claude Help Center, “Get started with Claude Duet”: plans, countries, the apps, connectors, the tabs, checks every few hours, when it asks first, usage limits. Read 13 December 2026.",
+      "date": "2026-12-13",
+      "url": "https://support.claude.com/en/articles/17631495-get-started-with-claude-duet"
+    },
+    {
+      "label": "Claude Help Center, “Claude Duet promotional credit (December offer)”: $500 a week, the dates, who gets it, the $75 limit, what it does not cover. Read 13 December 2026.",
+      "date": "2026-12-13",
+      "url": "https://support.claude.com/en/articles/18709048-claude-duet-promotional-credit-december-offer"
+    },
+    {
+      "label": "Claude Help Center, “Install and use Claude Duet for Mac”: Settings > This Mac, what the Mac needs, the 18-hour check, trusted devices. Read 13 December 2026.",
+      "date": "2026-12-13",
+      "url": "https://support.claude.com/en/articles/18942477-install-and-use-claude-duet-for-mac"
+    },
+    {
+      "label": "Claude Academy, “Use Claude Duet to proactively handle your everyday tasks”: the Chat, Tasks and Make tabs, Channels, when it will not ask first. Read 13 December 2026.",
+      "date": "2026-12-13",
+      "url": "https://academy.claude.com/tutorials/use-claude-duet"
+    },
+    {
+      "label": "Anthropic, “Work has a new rhythm with Claude Duet”: out of research preview, no waitlist. Post dated 10 December 2026.",
+      "date": "2026-12-10",
+      "url": "https://claude.com/resources/articles/claude-duet-waitlist-lifted"
+    },
+    {
+      "label": "Anthropic, “Introducing Claude Duet”: its own computer in the cloud with its own browser. Post dated 21 October 2026, updated 10 December 2026.",
+      "date": "2026-10-21",
+      "url": "https://claude.com/resources/articles/claude-duet"
+    }
+  ]
+}
