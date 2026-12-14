@@ -106,7 +106,7 @@ function BlockView({ b }: { b: Block }) {
         </ol>
       );
     case "prompts":
-      return <PromptBox items={b.items} hint={b.hint} />;
+      return <PromptBox items={b.items} hint={b.hint} long={b.long} />;
     case "note":
       return (
         <aside className="post-note">

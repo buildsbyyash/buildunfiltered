@@ -31,7 +31,8 @@ async function copyText(text: string): Promise<boolean> {
   }
 }
 
-export default function PromptBox({ items, hint }: { items: PromptItem[]; hint?: string }) {
+// `long`: a prompt of many screens scrolls inside the box, so the page stays short.
+export default function PromptBox({ items, hint, long }: { items: PromptItem[]; hint?: string; long?: boolean }) {
   const [active, setActive] = useState(0);
   const [state, setState] = useState<"idle" | "copied" | "failed">("idle");
   const many = items.length > 1;
@@ -62,7 +63,8 @@ export default function PromptBox({ items, hint }: { items: PromptItem[]; hint?:
           </button>
         </div>
         {items.map((it, i) => (
-          <pre key={it.label} className="prompt-text" hidden={i !== active}>{it.text}</pre>
+          <pre key={it.label} className={long ? "prompt-text prompt-long" : "prompt-text"} hidden={i !== active}
+            tabIndex={long ? 0 : undefined}>{it.text}</pre>
         ))}
         <span className="sr-only" role="status" aria-live="polite">
           {state === "copied" ? "Prompt copied" : ""}

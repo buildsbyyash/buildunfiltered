@@ -1,5 +1,39 @@
 # Status
 
+## 2026-12-14 — blog: "doom" post (one prompt, a 45-second AI film with HappyWan)
+
+**Shipped:** `/blog/doom/`, the page behind the Doom x Claude reel ("comment DOOM"). Made BEFORE
+the reel was posted, at the owner's word; the Reply Karo automation waits for the reel. Order
+he asked for: the aim (with the reel and a HappyWan / Wan 3.0 table), what you need, the
+workflow (his 5 steps; the film prompt word for word in one copy box), what it costs, what the
+test does not show. Reel re-encoded to 720p (4.9 MB). Pictures: his Doom sheet
+(`~/Downloads/sheet-doom.jpg`) and three frames from the reel.
+
+**New:** a `prompts` block takes `long: true`. The prompt then scrolls inside its box (440 px),
+so a 15,000-character prompt does not make the page 12 screens long. Copy still takes it all.
+
+**Changed from the owner's file, on purpose (checked at Higgsfield's pages 2026-12-14):**
+- "Maybe you need a subscription" (his message): Higgsfield says HappyWan is on the Free plan,
+  with 2 free HappyWan generations and 10 credits for a new account. The page says so, and
+  says we did not check if a free generation covers 45 seconds with 7 references.
+- "Extend mode takes only the video, no images": Higgsfield's post says Extend also takes up to
+  50 images and 10 audio clips. The page keeps what he did ("I gave Extend only the video") and
+  adds a note with Higgsfield's words.
+- "Mode: reference to video" is "References (reference to video)", the name of the tab.
+- "Higgsfield's image models blocked it" is "did not make this one".
+- "A 44 second chase": the page says the prompt asks for 45 seconds and the reel shows about 43.
+- Added: the path on the site, why each shot has a time range (Higgsfield's tip), a check of
+  the @Image tags after a paste, a costs section. "Tag me if you make one" is the site's usual
+  closing line.
+
+**Tested:** nothing was generated for this page. One free cost quote on the owner's Higgsfield
+account (HappyWan, 45 s, 480p, no references: 45 credits; the post's 5-second price gives
+about 79). `npm run build` passes; the page was checked in a phone-width screenshot.
+
+**Needs the owner:** set `instagram` once the reel is posted. Confirm whether the reel's
+ending came from the first generation or from Extend (the page does not say). The real credit
+cost of the film is not on the page.
+
 ## 2026-12-13 — blog: "duet" post (Claude Duet: setup and 5 workflows)
 
 **Shipped:** `/blog/duet/`, the page behind the Claude Duet reel ("comment DUET"). The owner's

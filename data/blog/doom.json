@@ -1,0 +1,394 @@
+{
+  "slug": "doom",
+  "kicker": "From the reel",
+  "title": "One prompt, a 45-second AI film: the full HappyWan workflow",
+  "dek": "I made a 45-second action film to test HappyWan, the new video model on Higgsfield. This page gives the aim, what you need, and the full workflow, with the prompt to copy.",
+  "published": "2026-12-14",
+  "instagram": null,
+  "blocks": [
+    {
+      "type": "heading",
+      "text": "The aim"
+    },
+    {
+      "type": "prose",
+      "html": "One test: can <b>HappyWan</b>, the new video model on Higgsfield, make a full 45-second action film from <b>one prompt</b>?"
+    },
+    {
+      "type": "prose",
+      "html": "This is the film. I run from Doom and his robot army. Claude drops in and turns into a hyperbike. Then the usage limit hits at the worst moment. Everything was made with AI. No camera, no shoot."
+    },
+    {
+      "type": "video",
+      "src": "/blog/doom/reel.mp4",
+      "poster": "/blog/doom/poster.jpg"
+    },
+    {
+      "type": "prose",
+      "html": "The prompt asks for 45 seconds and 20 shots. The reel shows about 43 seconds of it."
+    },
+    {
+      "type": "table",
+      "title": "Why HappyWan: what it adds to Wan 3.0, the Wan model before it",
+      "head": [
+        "What",
+        "HappyWan",
+        "Wan 3.0"
+      ],
+      "rows": [
+        [
+          "Longest clip in one generation",
+          "45 seconds",
+          "Wan 3.0: 30 seconds"
+        ],
+        [
+          "Reference images",
+          "Up to 50",
+          "Wan 3.0: up to 10"
+        ],
+        [
+          "Sound",
+          "Made with the video",
+          "Wan 3.0: the same"
+        ],
+        [
+          "Change or continue a finished clip",
+          "Edit and Extend modes",
+          "Wan 3.0: no"
+        ],
+        [
+          "Ultra-wide 21:9",
+          "Yes",
+          "Wan 3.0: no"
+        ],
+        [
+          "5 seconds at 720p",
+          "17.5 credits",
+          "Wan 3.0: 12.5 credits"
+        ]
+      ]
+    },
+    {
+      "type": "prose",
+      "html": "These are the settings on Higgsfield, from Higgsfield's own post, read on 14 December 2026. The 45 seconds is the point of this test: one generation can hold a story with a start, a middle and an end."
+    },
+    {
+      "type": "heading",
+      "text": "What you need"
+    },
+    {
+      "type": "table",
+      "head": [
+        "What",
+        "Why"
+      ],
+      "rows": [
+        [
+          "<b>A Higgsfield account</b>",
+          "For HappyWan, the reference sheets and the upscale. You do not need a paid plan to try it: Higgsfield says HappyWan is on the Free plan, and every new account gets 2 free HappyWan generations and 10 credits. After that, each video uses credits"
+        ],
+        [
+          "<b>2 or 3 clear photos of yourself</b>",
+          "For your character sheet"
+        ],
+        [
+          "A fal.ai account (optional)",
+          "For one audio step in Step 4. I also made one sheet there"
+        ],
+        [
+          "ElevenLabs (optional)",
+          "For your own music in Step 4"
+        ],
+        [
+          "Any video editor",
+          "For Step 5"
+        ]
+      ]
+    },
+    {
+      "type": "note",
+      "title": "What we did not check",
+      "html": "We did not check if a free generation covers a 45-second clip with 7 reference images. The full film will probably need credits. The prices are in <b>What it costs</b> below."
+    },
+    {
+      "type": "heading",
+      "text": "The workflow: what I did"
+    },
+    {
+      "type": "table",
+      "title": "The tools",
+      "head": [
+        "Tool",
+        "What it did"
+      ],
+      "rows": [
+        [
+          "HappyWan on Higgsfield",
+          "The film, with its sound"
+        ],
+        [
+          "Nano Banana Pro on Higgsfield",
+          "The reference sheets"
+        ],
+        [
+          "Seedream 4 on fal.ai",
+          "The Doom sheet. Higgsfield's image models did not make this one"
+        ],
+        [
+          "SAM Audio on fal.ai",
+          "Took out the music that HappyWan added"
+        ],
+        [
+          "ElevenLabs Music",
+          "The score"
+        ],
+        [
+          "ByteDance Upscale on Higgsfield",
+          "480p to 1080p"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Step 1: Make your reference sheets"
+    },
+    {
+      "type": "prose",
+      "html": "The film looks consistent because every character has a clean reference sheet: a plain grey background, soft even light, and several views of the same thing. Make all sheets 16:9."
+    },
+    {
+      "type": "steps",
+      "items": [
+        "<b>You.</b> A character sheet with your face close-up, your side profile, and your full body from the front and the back, in the outfit you want in the film. Also crop the face close-up and the side profile out as two separate images. Three images of your face keep it much more like you.",
+        "<b>Claude.</b> A small coral-orange robot from 4 sides: front, three-quarter, side, back.",
+        "<b>The bike.</b> A high-tech hyperbike in Claude's coral orange, with a black glass dashboard that shows yellow LED eyes. Ask for real materials (carbon fibre, machined metal), or it will look like a toy.",
+        "<b>The giant robot.</b> Front, side, and a scale view next to a building. The small robot soldiers use the same design.",
+        "<b>Doom.</b> Front, side and back: iron mask, green hooded cloak, steel armour."
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/blog/doom/sheet.jpg",
+      "alt": "A reference sheet on a plain grey background: an armoured figure in an iron mask and a dark green hooded cloak, shown from the side, the front and the back.",
+      "caption": "One of my sheets: the same character from the side, the front and the back, on plain grey."
+    },
+    {
+      "type": "prose",
+      "html": "That gives 7 images: your sheet, your face, your profile, Claude, the bike, the giant robot, Doom."
+    },
+    {
+      "type": "heading",
+      "text": "Step 2: Generate the film"
+    },
+    {
+      "type": "table",
+      "title": "The settings",
+      "head": [
+        "Setting",
+        "What I used"
+      ],
+      "rows": [
+        [
+          "Model",
+          "HappyWan on Higgsfield"
+        ],
+        [
+          "Mode",
+          "References (reference to video)"
+        ],
+        [
+          "Reference images",
+          "All 7, <b>in this order</b>: your sheet, your face, your profile, Claude, the bike, the giant robot, Doom"
+        ],
+        [
+          "Aspect ratio",
+          "16:9"
+        ],
+        [
+          "Duration",
+          "45 seconds"
+        ],
+        [
+          "Sound",
+          "On"
+        ],
+        [
+          "Resolution",
+          "480p for the draft. It is cheap, and it lets you check the story. Upscale the one you like in Step 5"
+        ]
+      ]
+    },
+    {
+      "type": "prose",
+      "html": "On the site, Higgsfield's post gives this path: <b>Video</b>, then <b>Create video</b>, pick <b>HappyWan</b> in the model list, then the <b>References</b> tab."
+    },
+    {
+      "type": "prose",
+      "html": "Change <b>THE HERO</b> paragraph to describe yourself. The rest works as it is."
+    },
+    {
+      "type": "prompts",
+      "long": true,
+      "hint": "Add the 7 images first, in the order above. Then press Copy and paste this as the prompt. The box scrolls: Copy takes the whole prompt. Change THE HERO paragraph to describe yourself.",
+      "items": [
+        {
+          "label": "The film prompt",
+          "text": "A 45-second live-action action film in 20 shots joined by HARD CUTS on movement, widescreen 16:9, shot on ARRI Alexa 35 with anamorphic lenses and a real handheld operator: raw, kinetic, imperfect, like a real night shoot, not CGI. Mumbai at night in heavy rain: narrow wet streets of old four-storey buildings with balconies and rolled-down metal shutters, yellow sodium street lights, parked black-and-yellow taxis, puddles everywhere, then a tall concrete flyover above the city lights. No crowds.\n\nREFERENCES: @Image 1, @Image 2 and @Image 3 are all the same man, the hero: @Image 1 his character sheet, @Image 2 his face close-up, @Image 3 his side profile. @Image 4 is the small robot. @Image 5 is the high-tech motorbike the robot becomes, and the ray gun in its last panel. @Image 6 is the giant war robot; the robot soldiers are the same design at human size. @Image 7 is the tyrant. Use the references only for identity and design; ignore their studio backgrounds and studio light.\n\nTHE HERO is exactly the man in @Image 1, @Image 2 and @Image 3 in every shot: the same lean face with defined cheekbones, the same skin tone, the same dark eyes and eyebrows, the same short thick black beard neatly shaped on the cheeks, the same black hair neatly swept up and back with volume, smooth and groomed, never curly or messy; black leather biker jacket with silver zips over a plain black T-shirt, black slim jeans, black boots. Fit, athletic build: broad shoulders, firm chest, flat stomach. Face fresh and wide awake, no eye bags, no dark circles. His acting is real and contained: tight jaw, fast breath, sharp eyes, small honest reactions, never hammy, never posing, never smiling. He never speaks and never looks into the lens.\n\nTHE ROBOT is exactly @Image 4: a small glossy coral-orange plastic robot about 40 cm tall, black visor face with yellow dot-matrix LED eyes, big fluffy white earmuffs, round light-grey chest button, dark-grey jointed hands. THE BIKE is exactly @Image 5: a high-tech prototype hyperbike with carbon-fibre fairings in deep metallic coral-orange, exposed carbon weave, gold forks, a machined aluminium single-sided swingarm, white LED light lines, round headlights with white LED halo rings in a white nose, and a black glass dashboard showing yellow dot-matrix LED eyes. The ray gun from @Image 5 docks in its side fairing: a chunky coral-orange and carbon body, three glowing white-blue ring coils at the front, a glass plasma cell on top; it fires white-hot energy bolts.\n\nTHE ENEMIES: THE TYRANT is exactly @Image 7: a tall armoured ruler, his face fully covered by the riveted iron mask, the dark forest-green hooded cloak with the hood up, the green tunic with the brown belt and round buckle over worn steel plate armour, steel gauntlets that throw green energy; he commands the robots. THE ROBOT SOLDIERS: about ten human-sized war robots, each about 2.1 m tall, exactly the design of @Image 6 at human size: battered gunmetal armour with dark-green panels, exposed pistons and cables, green glowing eye slits and a green glowing chest core. THE GIANT: one colossal war robot about 25 m tall, exactly @Image 6, its green eyes and chest core glowing through the rain.\n\nWEIGHT AND PHYSICS: the hero weighs 80 kg, the bike 220 kg, each robot soldier 400 kg of steel, the giant 3,000 tonnes. The giant moves slowly with huge inertia: one step takes about three seconds; its foot comes down heel first, puddles shiver and shutters rattle a moment before it lands, and a beat after the impact the cars further down the street jump and the lens shakes. Robot soldiers land with bent knees absorbing the weight, the asphalt cracks in a ring and water jumps off the ground around their feet. On every heavy impact the camera kicks hard for 3 to 4 frames and the focus slips, then recovers. The bike has real mass: it leans into every turn, the rear tyre spins and throws a rooster tail of water, the back end twitches on the wet asphalt, the suspension compresses on landings and the hero's body absorbs every bump. Nothing stops instantly: everything keeps its momentum. Water, sparks and debris fly in true gravity arcs. Natural motion blur from a 180-degree shutter at real speed.\n\nSLOW MOTION: only in the three shots marked SLOW MOTION (Shot 9, Shot 12 and Shot 15). Each is its own shot, filmed in camera at 120 frames per second, with a hard cut into it and a hard cut back to real speed. In slow motion the raindrops hang as short glittering streaks, water sheets and sparks drift in slow arcs, cloth and hair ripple slowly, everything stays sharp; the sound drops to a deep muffled low rumble with the rain almost gone. Every other shot runs at real speed.\n\nCAMERA RULES: the camera is always where a real person could stand: on the street, low on the asphalt, on the flyover, on the bike. Something is always close to the lens: rain, a lamp post, a taxi door, the handlebars. Enemies are always shot from below so they tower. No two shots in a row share the same size or angle. When the camera moves fast the hero is wide or side-on; close shots of the hero use a calm camera.\n\nCOLOUR: a cold low-saturation teal-blue night with warm sodium-yellow street lights, wet reflections and crushed blacks; the only saturated colours are the enemy's green (energy, robot eyes and cores), the bike's coral orange and the ray gun's white-hot bolts. Green light falls on faces and wet surfaces near the enemies. 35mm grain, anamorphic flares from the street lights, rain on the lens after big impacts.\n\nThe video starts mid-run, already at full speed.\n\n[0-2.5s] Shot 1. LOW ANGLE, the camera at knee height running backward in front of the hero down the middle of the wet street, 24mm. He sprints straight toward us, full body, jacket flapping, boots splashing through puddles close to the lens, arms pumping. Far behind him a line of robot soldiers marches out of the rain and steam, green eye slits glowing, every heavy step throwing up water.\n\n[2.5-4.5s] Shot 2. Hard cut. GROUND LEVEL wide, lens just above a puddle: the puddle shivers, then the giant robot's huge metal foot comes down slowly from above the frame onto a parked taxi; the roof folds flat, glass bursts outward, the tyres explode, water sprays at the lens; a beat later two taxis further down the street jump and the lens shakes. The giant's leg rises out of frame between the buildings.\n\n[4.5-6.5s] Shot 3. Hard cut. EXTREME LOW ANGLE looking up at a rooftop edge in the rain: the tyrant stands on the edge of the roof, cloak whipping in the wind, rain bouncing off his iron mask, the giant robot's green eyes glowing in the sky behind him. He raises one gauntlet slowly; green energy crackles around it.\n\n[6.5-8.5s] Shot 4. Hard cut. OVER THE SHOULDER from behind the hero, his shoulder and the back of his head soft in the left foreground: he skids to a stop, one boot sliding on the wet asphalt. Ahead of him three robot soldiers drop from the balconies and land in a crouch, knees bending under their weight, the asphalt cracking in rings, then their green eyes rise to look at him. He is trapped between them and the army behind.\n\n[8.5-10.5s] Shot 5. Hard cut. MEDIUM SHOT of the hero at a three-quarter angle, framed from the waist up, about 1.5 metres away, 50mm, f/2.0, calm camera with only a small human movement. Rain on his hair and jacket; green light on his face from the robots' eyes. He looks one way, then the other, breathing hard, jaw tight, eyes sharp; he swallows.\n\n[10.5-12.5s] Shot 6. Hard cut. GROUND MACRO, the lens a few centimetres above the wet asphalt: the small robot from @Image 4 drops from above and lands in a puddle right in front of the lens; its knees bend, a crown of water splashes up around it and settles. The soldiers stand huge, dark and out of focus behind it. At 11.8s its yellow LED eyes switch from a happy curve to a determined narrow shape.\n\n[12.5-17s] Shot 7. Hard cut. The camera circles low around the small robot at its height as it transforms with real mechanical weight, step by step. At 12.8s its glossy orange plastic panels split along their seams and flip outward, revealing more folded panels inside, like a machine unpacking itself. At 13.8s its body stretches long and grows, the new panels sliding out and locking with heavy clunks, re-forming into metallic coral-orange carbon-fibre fairings; the puddle under it is pushed aside in a ring. At 14.8s gold forks and a machined swingarm extend and two black wheels swing out and slam down onto the asphalt, splashing water. At 15.8s white LED lines light up along its body and the visor becomes the black glass dashboard. At 16.4s it settles onto its suspension as exactly the hyperbike from @Image 5, halo headlights blazing on, engine roaring.\n\n[17-19s] Shot 8. Hard cut. LOW SIDE TRACKING shot at wheel height, real speed: the hero vaults onto the bike, the suspension dips under his weight, the rear tyre spins and throws a sheet of water at the lens, the back end twitches, and the bike launches away.\n\n[19-20.5s] Shot 9. Hard cut. SLOW MOTION for the whole shot. Low side angle at the hero's shoulder height, the bike moving left to right: a robot soldier leaps at him from the right, its steel hand reaching; the hand passes a few centimetres behind the hero's head as he ducks low over the tank; raindrops hang in the air, the sheet of water from the rear tyre curls slowly, the hero's eyes stay sharp and focused.\n\n[20.5-25s] Shot 10. Hard cut. Real speed. RIDER VIEW from just behind the hero, his shoulders and the handlebars and the black glass dashboard with its yellow LED eyes in the foreground: the wet street rushes at us; ahead, the giant robot's two huge legs stand across the road like a gate; one giant foot lifts slowly and slams down, the road jumps, the bike leans hard and swerves around it and races between the giant's legs, then up the on-ramp of a tall concrete flyover above the city lights, rain streaking past.\n\n[25-27.5s] Shot 11. Hard cut. SIDE-ON TRACKING shot alongside the bike on the flyover: the hero twists in the seat, pulls the ray gun from the side fairing and fires back one-handed; the gun kicks in his hand, white-hot bolts flash and light his face; a chasing robot soldier is hit in the chest core.\n\n[27.5-29s] Shot 12. Hard cut. SLOW MOTION for the whole shot. LOW ANGLE on the hit robot soldier: its chest core bursts open, armour plates, sparks and green light spread outward in slow arcs through the hanging rain, its body still moving forward with its own momentum as it comes apart.\n\n[29-31s] Shot 13. Hard cut. Real speed. LOW ANGLE on the tyrant hovering just above the flyover behind them, backlit, cloak billowing: he raises one gauntlet and a round green energy shield; a white-hot bolt smashes into it in a burst of sparks; he does not move at all.\n\n[31-33s] Shot 14. Hard cut. RIDER VIEW over the handlebars: far ahead on the flyover the giant robot's fist comes down slowly onto the road; the concrete deck cracks across, steel bars snap, and a whole section of the flyover breaks away and drops into the dark, leaving a gap. The bike does not slow down; it accelerates toward the broken edge.\n\n[33-36s] Shot 15. Hard cut. SLOW MOTION for the whole shot. WIDE from far below, under the gap between the two broken flyover sections: the bike flies off the broken edge across the gap against the night sky and the city lights, the hero tucked low over the tank, the front wheel slightly high; falling concrete chunks and raindrops hang around it; the giant robot's huge hand sweeps slowly through the air just behind the rear wheel.\n\n[36-37.5s] Shot 16. Hard cut. Real speed. LOW ANGLE at road level on the far side: the bike lands rear wheel first, the suspension compresses fully, sparks spray from under the belly pan, the rear slides sideways, the hero catches it with his body and it straightens.\n\n[37.5-39.5s] Shot 17. Hard cut. CLOSE-UP of the black glass dashboard, rain on the glass: the yellow LED eyes blink, droop half closed and sleepy, flicker and fade out. The engine coughs twice and dies. At this moment every green light in the world disappears; only the dull yellow street light remains, and the sound drops to rain.\n\n[39.5-41.5s] Shot 18. Hard cut. WIDE SIDE SHOT at road level, static camera: the dead bike coasts in silence along the wet flyover, still carried by its momentum, slowing down, its headlights dark; it wobbles, the hero puts one boot down and drags it on the asphalt, and the bike rolls to a stop and tips slightly.\n\n[41.5-43s] Shot 19. Hard cut. HIGH OVERHEAD shot looking straight down on the wet flyover road: the hyperbike folds back down into the small robot, panels sliding inward. The hero sits on the wet road holding the small robot in both hands, looking down at it. Only rain.\n\n[43-45s] Shot 20. Hard cut. LOW ANGLE from just behind the small robot's head, the robot soft in the foreground in the hero's hands: the hero slowly looks up. The green light floods back as robot soldiers land in a ring around him one after another, each landing cracking the road, the tyrant descends onto the road in front of him, and behind the flyover the giant robot rises, its green eyes level with the road. The small robot turns its head to the hero and gives a tiny awkward shrug. At 44.8s cut to black.\n\nSOUND: no music. Heavy rain, splashing footsteps, the hero's breathing, heavy metal robot footsteps, the deep boom and crunch of the giant foot crushing the taxi at 3.4s, the crackle of green energy, robots landing and cracking asphalt at 7.3s, a small splash and a cute electronic chirp when the small robot lands at 10.9s, heavy mechanical clicks, whirs and metal locking clunks on each step of the transformation, a roaring high-revving superbike engine from 16.4s, tyres hissing on wet road, in every SLOW MOTION shot a deep muffled low rumble with the rain almost gone, the giant foot slamming at 22.5s, the sharp zap of energy bolts at 25.8s, the slow muffled burst of the robot exploding, an impact on the green shield at 30s, concrete cracking and a deep crash at 31.8s, a huge slow whoosh of the giant hand at 35s, a hard landing and scraping metal at 36.3s, the engine coughing twice and dying at 38.5s, then only rain and the soft hiss of tyres rolling to a stop, then heavy thuds as the robots land from 43.3s. No voices, no dialogue.\n\nALWAYS TRUE: the hero is exactly @Image 1, @Image 2 and @Image 3 in every shot; the small robot is exactly @Image 4; the bike and ray gun are exactly @Image 5; the giant and the soldiers are exactly the design of @Image 6; the tyrant is exactly @Image 7. One hero, one small robot, one tyrant, one giant. The hero never speaks. Damage stays: the crushed taxi stays crushed, the flyover stays broken. Real-world physics with weight and momentum. Slow motion only in Shots 9, 12 and 15.\n\nNEGATIVE: no subtitles, no captions, no text, no letters on signs or taxis or the dashboard, no logos, no watermark, no morphing faces, no face change between shots, no extra fingers, no extra people, no studio backgrounds, no posing, no looking into the lens, no smiling hero, no toy look on the bike, no cartoon look, no video-game render, no floaty weightless motion, no gore."
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "title": "Two things to check after you paste",
+      "html": "<b>The image tags.</b> The prompt names the images as @Image 1 to @Image 7. The order of your uploads must match. Higgsfield says you tag references with @. We did not test a paste on the site, so check that each tag points to the right picture.<br><b>The times.</b> Each shot has a time range, and the last shot ends at 45 seconds. Higgsfield's post says to do this: when the shots end too early, the action can stretch; when they run past the duration, actions can blend together."
+    },
+    {
+      "type": "pair",
+      "items": [
+        {
+          "src": "/blog/doom/robot.jpg",
+          "alt": "A small glossy coral-orange robot with white earmuffs and yellow LED eyes stands on a wet street at night, with large dark robots behind it.",
+          "caption": "Shot 6: Claude lands."
+        },
+        {
+          "src": "/blog/doom/bike.jpg",
+          "alt": "A coral-orange hyperbike with gold forks and a round halo headlight on a wet street at night, with robot soldiers behind it.",
+          "caption": "Shot 7: Claude is now the bike."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Step 3: Fix only what broke"
+    },
+    {
+      "type": "prose",
+      "html": "If the ending goes wrong, do not make the whole film again. Cut the video just before the mistake. Then use HappyWan's <b>Extend</b> mode with that video as the source."
+    },
+    {
+      "type": "prose",
+      "html": "I gave Extend only the video, no images. So in the prompt, point to moments in the video, for example: “the small orange robot seen at 11 seconds”."
+    },
+    {
+      "type": "note",
+      "title": "What Higgsfield says about Extend",
+      "html": "Higgsfield's post says Extend takes one source video, and can also take up to 50 images and 10 audio clips. I did not use images there. A source video in Extend raises the cost."
+    },
+    {
+      "type": "heading",
+      "text": "Step 4: Sound and music"
+    },
+    {
+      "type": "steps",
+      "items": [
+        "<b>Take out the model's music.</b> HappyWan adds its own background music under the sound effects. To keep the real sounds (footsteps, breathing, gunshots) and lose that music, run the soundtrack through an audio separation model. I used SAM Audio on fal.ai with the prompt <code>background music</code>, and kept the part that is not music.",
+        "<b>Add your own score on top.</b> Start the beat at 0 seconds. Add a layer when Claude lands. Drop into the hero music the moment the transformation starts.",
+        "<b>Cut the music dead when the limit hits.</b>"
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Step 5: Upscale and edit"
+    },
+    {
+      "type": "steps",
+      "items": [
+        "<b>Upscale the 480p film to 1080p on Higgsfield.</b> I used ByteDance Upscale with the AI video preset.",
+        "<b>Put it in a 9:16 frame</b> as a band in the middle, on black.",
+        "<b>Add the “Usage limit reached” notice</b> in the bottom black band when the dashboard lights die."
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/blog/doom/limit.jpg",
+      "alt": "A frame from the film seen from above: the hero on the stopped bike on a wet road. Below the picture, a notice says: Usage limit reached. Your limit resets at 5:00 AM.",
+      "caption": "The notice sits in the black band under the film."
+    },
+    {
+      "type": "prose",
+      "html": "That is the whole workflow."
+    },
+    {
+      "type": "heading",
+      "text": "What it costs"
+    },
+    {
+      "type": "table",
+      "title": "HappyWan on Higgsfield, 16:9, sound on, no references",
+      "head": [
+        "Clip",
+        "Credits",
+        "About"
+      ],
+      "rows": [
+        [
+          "5 seconds, 480p",
+          "8.75",
+          "$0.43"
+        ],
+        [
+          "45 seconds, 720p",
+          "157.5",
+          "$7.74"
+        ],
+        [
+          "45 seconds, 1080p",
+          "303.75",
+          "$14.93"
+        ]
+      ]
+    },
+    {
+      "type": "prose",
+      "html": "These figures are from Higgsfield's own post, read on 14 December 2026. Higgsfield says it checked them on 7 December 2026, and that the dollar figures use $59 for 1,200 credits. The post gives no price for 45 seconds at 480p."
+    },
+    {
+      "type": "prose",
+      "html": "On 14 December 2026 we asked Higgsfield for a quote on our account: a 45-second 480p clip with sound and no references showed <b>45 credits</b>. By the post's 5-second price, the same clip is about 79 credits. So the price can change, or it can depend on the account. The Generate button shows your cost before you press it."
+    },
+    {
+      "type": "note",
+      "title": "What we did not check",
+      "html": "We do not have the credit cost of the film itself, with its 7 reference images. We also do not have the cost of the upscale, the sheets, the fal.ai steps or the music."
+    },
+    {
+      "type": "heading",
+      "text": "What this test does not show"
+    },
+    {
+      "type": "prose",
+      "html": "This is one film from one prompt. We did not run the prompt again for this page. Another run gives a different film: a shot can go wrong, and a face can change. That is why Step 3 exists."
+    },
+    {
+      "type": "prose",
+      "html": "We did not compare HappyWan with another video model on the same prompt. So this page does not say it is the best model. It shows what one 45-second generation looked like."
+    },
+    {
+      "type": "prose",
+      "html": "<b>Made one?</b> Tag me @build.unfiltered."
+    }
+  ],
+  "sources": [
+    {
+      "label": "The Doom x Claude reel, build.unfiltered",
+      "date": "2026-12-14"
+    },
+    {
+      "label": "Yash's own run: the sheets, the HappyWan generation, the sound and the edit. The pictures on this page are one of his sheets and frames from the reel."
+    },
+    {
+      "label": "Higgsfield, “Meet HappyWan on Higgsfield: How It Works and What You Get”: 2 to 45 seconds, the four modes, the reference limits, Wan 3.0 next to HappyWan, the path on the site, the time-range tip, credits, ByteDance Upscale. Post dated 7 December 2026, read 14 December 2026.",
+      "date": "2026-12-07",
+      "url": "https://higgsfield.ai/blog/happy-wan-on-higgsfield"
+    },
+    {
+      "label": "Higgsfield, the HappyWan page: an Alibaba model, on the Free plan, 2 free HappyWan generations and 10 credits for a new account. Read 14 December 2026.",
+      "date": "2026-12-14",
+      "url": "https://higgsfield.ai/happy-wan"
+    },
+    {
+      "label": "A cost quote from Higgsfield on our own account: HappyWan, 45 seconds, 480p, 16:9, sound on, no references, 45 credits. 14 December 2026.",
+      "date": "2026-12-14"
+    }
+  ]
+}

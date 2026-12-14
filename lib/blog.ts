@@ -15,7 +15,7 @@ export type Block =
   | { type: "table"; title?: string; head: string[]; rows: string[][] }
   | { type: "steps"; items: string[] }
   | { type: "note"; title?: string; html: string }
-  | { type: "prompts"; hint?: string; items: { label: string; text: string }[] }
+  | { type: "prompts"; hint?: string; long?: boolean; items: { label: string; text: string }[] }   // long: a tall prompt scrolls inside its box
   | { type: "watch"; items: WatchItem[] };
 
 // One term with the one video we would send a friend to. Links go straight to
