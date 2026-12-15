@@ -16,7 +16,8 @@ export type Block =
   | { type: "steps"; items: string[] }
   | { type: "note"; title?: string; html: string }
   | { type: "prompts"; hint?: string; long?: boolean; items: { label: string; text: string }[] }   // long: a tall prompt scrolls inside its box
-  | { type: "watch"; items: WatchItem[] };
+  | { type: "watch"; items: WatchItem[] }
+  | { type: "projects"; items: ProjectItem[] };
 
 // One term with the one video we would send a friend to. Links go straight to
 // YouTube (these are not on /watch/, which only carries the official channels).
@@ -30,6 +31,19 @@ export interface WatchItem {
   start?: number;   // seconds, when only part of the video is about this term
   from?: string;    // label for that part, e.g. "12:27 to 20:22"
   why?: string;     // why this video, one line (plain text)
+}
+
+// One thing somebody built, as a card: what it is, the money (when there is
+// proof), who made it, and where to look. Text fields take inline HTML.
+export interface ProjectItem {
+  n?: string;       // "01"
+  name: string;
+  tag?: string;     // short figure beside the name, e.g. "$1.3M in week 1"
+  what: string;
+  image?: { src: string; alt: string };
+  rows: [string, string][];   // label, text
+  links: { label: string; url: string }[];
+  copy?: string;    // "Your version": the project this suggests
 }
 
 export interface Post {

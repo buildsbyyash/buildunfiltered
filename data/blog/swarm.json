@@ -1,0 +1,1048 @@
+{
+  "slug": "swarm",
+  "kicker": "From the reel",
+  "title": "10 ambitious projects built with AI, with revenue proof",
+  "dek": "Ten products that people built with AI, what each one earned, and the page that proves it. Then 12 projects you may not have thought of, many of them from India.",
+  "published": "2026-12-15",
+  "instagram": null,
+  "blocks": [
+    {
+      "type": "prose",
+      "html": "In the reel, I said: stop asking AI for small tasks. Ask for the whole product. This is the list I promised, for the next question: <b>which product?</b>"
+    },
+    {
+      "type": "prose",
+      "html": "<b>Part A</b> is 10 projects with revenue proof. <b>Part B</b> is 12 projects to make you think bigger. After that: what most projects really earn, 8 ideas for you, and how to start."
+    },
+    {
+      "type": "note",
+      "title": "How we checked",
+      "html": "We read every revenue page on 15 December 2026. \"Revenue proof\" opens the page. TrustMRR is a site that reads revenue directly from the maker's payment company. That AI wrote the code is the maker's own word: nobody checked the code. For Glossa, Stateshift, Screen Charm, Lovelee, FootballGPT and ColorCraft, we read the maker's words on Shipped &amp; Paid, a site that collects these stories. We could not open posts on X ourselves, so those links are there for you to check."
+    },
+    {
+      "type": "heading",
+      "text": "Part A: 10 projects with revenue proof"
+    },
+    {
+      "type": "projects",
+      "items": [
+        {
+          "n": "01",
+          "name": "Slotbound",
+          "tag": "$1.3M in week 1",
+          "what": "A pixel-art game on Steam. A slot machine gives you soldiers, and you use them to fight waves of enemies.",
+          "image": {
+            "src": "/blog/swarm/proof-slotbound.jpg",
+            "alt": "Inven Global headline: Slotbound sold 200,000 copies, made solo by first-time developer, with the line on $1,332,409 gross revenue"
+          },
+          "rows": [
+            [
+              "Who",
+              "Min Kim, 28, from South Korea. Solo, and his first game. He started a computer science degree and left it."
+            ],
+            [
+              "Built with",
+              "GitHub Copilot first, then OpenAI Codex. He told Inven Global that \"virtually all of the code was written by AI\". He chose what to build, played every version and caught the mistakes. It took about one year."
+            ],
+            [
+              "Money",
+              "<b>$1,332,409 in the first week</b>, more than 200,000 copies. This is gross: before Steam's cut, refunds and tax."
+            ],
+            [
+              "Proof",
+              "Steam numbers that the maker shared, reported by Inven Global and GamesRadar. No payment company checked them."
+            ]
+          ],
+          "links": [
+            {
+              "label": "Steam page",
+              "url": "https://store.steampowered.com/app/4459590/Slotbound/"
+            },
+            {
+              "label": "Interview: Inven Global",
+              "url": "https://www.invenglobal.com/articles/29038/slotbound-sold-200000-copies-made-solo-by-first-time-developer"
+            },
+            {
+              "label": "News: GamesRadar",
+              "url": "https://www.gamesradar.com/games/roguelike/a-solo-developers-first-game-made-usd1-3-million-on-steam-in-a-week-despite-gen-ai-use/"
+            }
+          ],
+          "copy": "Take one simple thing people already enjoy (a slot machine, Ludo, carrom) and put a full game around it."
+        },
+        {
+          "n": "02",
+          "name": "Glossa",
+          "tag": "$196,539 all-time",
+          "what": "Live translation for church services. The speaker talks, and people read or hear it on their phones in 100+ languages.",
+          "image": {
+            "src": "/blog/swarm/proof-glossa.jpg",
+            "alt": "TrustMRR page for Glossa.live showing all-time revenue of $196,539"
+          },
+          "rows": [
+            [
+              "Who",
+              "Anton Karbanovich. He built it for his own international church."
+            ],
+            [
+              "Built with",
+              "Claude Code, and some help from a developer. He calls it \"my vibe-coded startup for churches\"."
+            ],
+            [
+              "Money",
+              "<b>$196,539 all-time</b> and $14,404 a month from 100 subscriptions, as of 19 October 2026."
+            ],
+            [
+              "Proof",
+              "Stripe, through TrustMRR. The Stripe link has expired, so the number stops on that date."
+            ],
+            [
+              "The catch",
+              "His secret keys were visible in the app. Somebody used them to charge 175 customers $500 each. Get security checked before you take payments."
+            ]
+          ],
+          "links": [
+            {
+              "label": "Website",
+              "url": "https://glossa.live"
+            },
+            {
+              "label": "Revenue proof",
+              "url": "https://trustmrr.com/startup/glossa-live"
+            },
+            {
+              "label": "The full story",
+              "url": "https://shippedandpaid.com/cases/glossa-ai-church-translation-14k-mrr-vibe-coded-claude-code/"
+            }
+          ],
+          "copy": "Live translation for a temple talk, a wedding, a housing society meeting or a coaching class."
+        },
+        {
+          "n": "03",
+          "name": "Stateshift",
+          "tag": "$134,828 all-time",
+          "what": "A phone app with a 15-day programme of short breathing and body exercises for anxiety.",
+          "image": {
+            "src": "/blog/swarm/proof-stateshift.jpg",
+            "alt": "TrustMRR page for Stateshift showing all-time revenue of $134,828"
+          },
+          "rows": [
+            [
+              "Who",
+              "Jonny Miller, a breathwork coach. He says: \"I'd never written a line of code in my life\"."
+            ],
+            [
+              "Built with",
+              "Claude Code and Codex. Friends made the first version. He then rebuilt the app himself with AI."
+            ],
+            [
+              "Money",
+              "<b>$134,828 all-time</b>, $15,750 in the last 30 days."
+            ],
+            [
+              "Proof",
+              "RevenueCat, through TrustMRR. Read on 15 December 2026."
+            ],
+            [
+              "The catch",
+              "He already had a newsletter with thousands of readers. That helped a lot."
+            ]
+          ],
+          "links": [
+            {
+              "label": "App Store",
+              "url": "https://apps.apple.com/us/app/stateshift-overcome-anxiety/id6639612800"
+            },
+            {
+              "label": "Google Play",
+              "url": "https://play.google.com/store/apps/details?id=com.stateshift.app"
+            },
+            {
+              "label": "Revenue proof",
+              "url": "https://trustmrr.com/startup/stateshift-mobile"
+            },
+            {
+              "label": "Interview: Starter Story",
+              "url": "https://www.starterstory.com/stories/i-can-t-code-my-app-makes-15k-month"
+            }
+          ],
+          "copy": "Turn something you already teach (yoga, a diet plan, spoken English) into a daily app."
+        },
+        {
+          "n": "04",
+          "name": "Screen Charm",
+          "tag": "$58,980 all-time",
+          "what": "A screen recorder for Mac. It zooms in on your clicks by itself, so a plain recording looks edited.",
+          "image": {
+            "src": "/blog/swarm/proof-screencharm.jpg",
+            "alt": "TrustMRR page for Screen Charm showing all-time revenue of $58,980"
+          },
+          "rows": [
+            [
+              "Who",
+              "Sergey Nazarov, solo, in Germany. He has worked in tech for ten years and kept his day job."
+            ],
+            [
+              "Built with",
+              "Cursor. In April 2026 he posted that he was \"vibe coding\" it."
+            ],
+            [
+              "Money",
+              "<b>$58,980 all-time</b>. Most people pay once. The last 30 days were slow: $855."
+            ],
+            [
+              "Proof",
+              "Stripe, through TrustMRR. Read on 15 December 2026."
+            ]
+          ],
+          "links": [
+            {
+              "label": "Website",
+              "url": "https://screencharm.com"
+            },
+            {
+              "label": "Revenue proof",
+              "url": "https://trustmrr.com/startup/screen-charm"
+            },
+            {
+              "label": "Post on X",
+              "url": "https://x.com/sergeynazarovx/status/2045877146065723445"
+            },
+            {
+              "label": "The full story",
+              "url": "https://shippedandpaid.com/cases/screen-charm-mac-screen-recorder-58k-total-vibe-coded-cursor/"
+            }
+          ],
+          "copy": "Find one slow step in your own work and build a desktop app that removes it."
+        },
+        {
+          "n": "05",
+          "name": "Lovelee",
+          "tag": "$56,365 all-time",
+          "what": "An app for couples. You share a pet pig, daily questions, drawings and love letters.",
+          "image": {
+            "src": "/blog/swarm/proof-lovelee.jpg",
+            "alt": "TrustMRR page for Lovelee showing all-time revenue of $56,365"
+          },
+          "rows": [
+            [
+              "Who",
+              "Jack Friks, an app maker in Canada."
+            ],
+            [
+              "Built with",
+              "He wrote: \"i made this app by only typing english\". He did not name the AI tool."
+            ],
+            [
+              "Money",
+              "<b>$56,365 all-time</b>, as of 10 November 2026. It made $9,745 in its best month and $2,017 in October 2026."
+            ],
+            [
+              "Proof",
+              "Superwall (it runs the app's payment screen), through TrustMRR. The link has expired, so the number stops on that date."
+            ],
+            [
+              "The catch",
+              "He had about 184,000 followers on X to launch to."
+            ]
+          ],
+          "links": [
+            {
+              "label": "App Store",
+              "url": "https://apps.apple.com/app/lovelee-couples-love-note-app/id6754182711"
+            },
+            {
+              "label": "Google Play",
+              "url": "https://play.google.com/store/apps/details?id=com.lovelee_app"
+            },
+            {
+              "label": "Revenue proof",
+              "url": "https://trustmrr.com/startup/lovelee"
+            },
+            {
+              "label": "Post on X",
+              "url": "https://x.com/jackfriks/status/2008705152015101966"
+            }
+          ],
+          "copy": "A small shared world for two people: long-distance friends, siblings, or you and your parents."
+        },
+        {
+          "n": "06",
+          "name": "Frontrun",
+          "tag": "$55,557 all-time",
+          "what": "A tool for startup investors. It watches who 5,000+ X accounts start to follow, and flags a new company early.",
+          "image": {
+            "src": "/blog/swarm/proof-frontrun.jpg",
+            "alt": "TrustMRR page for Frontrun showing all-time revenue of $55,557"
+          },
+          "rows": [
+            [
+              "Who",
+              "Jon Gall. He worked in venture capital and did this search by hand."
+            ],
+            [
+              "Built with",
+              "Claude Code. He said the code \"has been mostly through Claude Code\"."
+            ],
+            [
+              "Money",
+              "<b>$55,557 all-time</b> since February 2026, and $13,093 a month from 113 subscriptions."
+            ],
+            [
+              "Proof",
+              "Stripe, through TrustMRR. Read on 15 December 2026."
+            ]
+          ],
+          "links": [
+            {
+              "label": "Website",
+              "url": "https://frontrun.vc"
+            },
+            {
+              "label": "Revenue proof",
+              "url": "https://trustmrr.com/startup/frontrun"
+            },
+            {
+              "label": "Interview: Mixergy",
+              "url": "https://mixergy.com/interviews/claude-built-him-a-business-grok-bot-runs-it/"
+            }
+          ],
+          "copy": "Which public signal do you check by hand at work? Tenders, job posts, new shops? Build the thing that watches it."
+        },
+        {
+          "n": "07",
+          "name": "FootballGPT",
+          "tag": "$38,751 all-time",
+          "what": "A helper for football coaches. It plans training sessions, draws moving drill diagrams and writes match reports.",
+          "image": {
+            "src": "/blog/swarm/proof-footballgpt.jpg",
+            "alt": "TrustMRR page for FootballGPT showing all-time revenue of $38,751"
+          },
+          "rows": [
+            [
+              "Who",
+              "Kevin Middleton, a licensed football coach in Scotland."
+            ],
+            [
+              "Built with",
+              "He calls it \"a tool that I vibe-coded\". He did not name the AI tool."
+            ],
+            [
+              "Money",
+              "<b>$38,751 all-time</b> since December 2025, and $4,234 a month from 464 subscriptions."
+            ],
+            [
+              "Proof",
+              "Stripe, through TrustMRR. Read on 15 December 2026."
+            ],
+            [
+              "The catch",
+              "He says he has trained more than 10,000 coaches since 2010. He knew his customers before he built."
+            ]
+          ],
+          "links": [
+            {
+              "label": "Website",
+              "url": "https://footballgpt.co"
+            },
+            {
+              "label": "Revenue proof",
+              "url": "https://trustmrr.com/startup/footballgpt"
+            },
+            {
+              "label": "Post on X",
+              "url": "https://x.com/coach_kevin_m/status/2110634902261793066"
+            },
+            {
+              "label": "The full story",
+              "url": "https://shippedandpaid.com/cases/footballgpt-ai-football-coaching-app-5-2k-mrr-vibe-coded/"
+            }
+          ],
+          "copy": "The same idea for cricket coaches, dance teachers, gym trainers or tuition teachers."
+        },
+        {
+          "n": "08",
+          "name": "GainFrame",
+          "tag": "$23,648 all-time",
+          "what": "An iPhone app for gym progress. It reads your photos, estimates body fat and muscle, and shows the change over time.",
+          "image": {
+            "src": "/blog/swarm/proof-gainframe.jpg",
+            "alt": "TrustMRR page for GainFrame showing all-time revenue of $23,648"
+          },
+          "rows": [
+            [
+              "Who",
+              "Michael Rode, a developer with 15 years of experience, a full-time job and a new baby."
+            ],
+            [
+              "Built with",
+              "Claude Code. He writes: \"Claude Code writes most of the code\"."
+            ],
+            [
+              "Money",
+              "<b>$23,648 all-time</b>, $2,826 in the last 30 days, 526 subscriptions."
+            ],
+            [
+              "Proof",
+              "RevenueCat, through TrustMRR. Read on 15 December 2026."
+            ],
+            [
+              "The catch",
+              "He spent $5,674 on ads, lost money on them and stopped. Free articles and tools on his site worked better."
+            ]
+          ],
+          "links": [
+            {
+              "label": "App Store",
+              "url": "https://apps.apple.com/us/app/gainframe-progress-photos/id6759252082"
+            },
+            {
+              "label": "Revenue proof",
+              "url": "https://trustmrr.com/startup/gainframe"
+            },
+            {
+              "label": "How he built it",
+              "url": "https://gainframe.app/blog/ios-app-playbook-2026/"
+            }
+          ],
+          "copy": "Any slow change that a photo can show: plants, a house under construction, handwriting."
+        },
+        {
+          "n": "09",
+          "name": "ColorCraft",
+          "tag": "$12,979 all-time",
+          "what": "A book maker. You type an idea, and it makes a full colouring book, storybook or comic that is ready to print.",
+          "image": {
+            "src": "/blog/swarm/proof-colorcraft.jpg",
+            "alt": "TrustMRR page for ColorCraft showing all-time revenue of $12,979"
+          },
+          "rows": [
+            [
+              "Who",
+              "John Kirby, solo, in the US. He also runs holiday rentals."
+            ],
+            [
+              "Built with",
+              "Cursor. He wrote: \"I barely wrote any code for ColorCraft.ai\"."
+            ],
+            [
+              "Money",
+              "<b>$12,979 all-time</b>, and $4,980 a month from 231 subscriptions. For most of the first year it made a few hundred dollars a month."
+            ],
+            [
+              "Proof",
+              "Stripe, through TrustMRR. Read on 15 December 2026."
+            ]
+          ],
+          "links": [
+            {
+              "label": "Website",
+              "url": "https://colorcraft.ai"
+            },
+            {
+              "label": "Revenue proof",
+              "url": "https://trustmrr.com/startup/colorcraft"
+            },
+            {
+              "label": "Post on X",
+              "url": "https://x.com/JKirbyyy/status/1935796400966557881"
+            },
+            {
+              "label": "The full story",
+              "url": "https://shippedandpaid.com/cases/colorcraft-ai-coloring-book-maker-kdp-1-6k-mrr-vibe-coded-cursor/"
+            }
+          ],
+          "copy": "Storybooks in Hindi, Tamil or Marathi, with the child's own name in them."
+        },
+        {
+          "n": "10",
+          "name": "20-0",
+          "tag": "$7,885 all-time",
+          "what": "A free browser game for American football fans. Spin, draft an all-time team, and see if it can win all 20 games.",
+          "image": {
+            "src": "/blog/swarm/proof-20-0.jpg",
+            "alt": "TrustMRR page for 20-0 showing all-time revenue of $7,885"
+          },
+          "rows": [
+            [
+              "Who",
+              "Nick Baumeyer, 27, a software engineer. Solo, next to his day job."
+            ],
+            [
+              "Built with",
+              "Claude and Kimi. He told Sportico he built it \"in essentially one sitting\"."
+            ],
+            [
+              "Money",
+              "<b>$7,885 all-time</b> from its paid Supporter Pass. Sportico also reports just over $250,000 in total revenue, mostly from ads. Only the first number is checked."
+            ],
+            [
+              "Proof",
+              "Stripe, through TrustMRR, for the pass. Read on 15 December 2026."
+            ]
+          ],
+          "links": [
+            {
+              "label": "Play it",
+              "url": "https://20-0.com"
+            },
+            {
+              "label": "App Store",
+              "url": "https://apps.apple.com/us/app/20-0/id6778259127"
+            },
+            {
+              "label": "Revenue proof",
+              "url": "https://trustmrr.com/startup/20-0"
+            },
+            {
+              "label": "News: Sportico",
+              "url": "https://www.sportico.com/business/tech/2026/nfl-game-20-0-vibe-code-lottery-1234942924/"
+            }
+          ],
+          "copy": "Build an all-time IPL team and see if it can win every match."
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "title": "Where is India?",
+      "html": "We looked for a project made in India that has both: proof of revenue, and the maker's word that AI wrote the code. We did not find one that passed both checks. That place is open."
+    },
+    {
+      "type": "heading",
+      "text": "Part B: 7 from India"
+    },
+    {
+      "type": "prose",
+      "html": "These are here for the idea, not the money. The numbers come from the makers or from the source we link."
+    },
+    {
+      "type": "projects",
+      "items": [
+        {
+          "name": "Walk around Mumbai on a tiny planet",
+          "tag": "Cities",
+          "what": "Gulmohar Local turns Indian cities into small planets. You walk the streets, board the local, hail an auto and change the weather. It started with Mumbai and Bengaluru and now has seven cities.",
+          "rows": [
+            [
+              "Who",
+              "Shardul Nandedkar, 21, a design student in Bengaluru."
+            ],
+            [
+              "Built with",
+              "Claude Code. He says he gave one line, \"build me two Indian cities I can walk around\", and left it running overnight. No photos, no maps, no 3D models."
+            ]
+          ],
+          "links": [
+            {
+              "label": "Walk in it",
+              "url": "https://gulmohar-local.pages.dev/"
+            },
+            {
+              "label": "News: AI FrontPage",
+              "url": "https://aifront-page.com/claude-walkable-mumbai-bengaluru-one-prompt/"
+            },
+            {
+              "label": "Post on X",
+              "url": "https://x.com/pracosm/status/2103387804281745459"
+            }
+          ],
+          "image": {
+            "src": "/blog/swarm/gulmohar.jpg",
+            "alt": "Gulmohar Local start screen: Mumbai, Delhi, Kolkata and Bengaluru as small planets"
+          }
+        },
+        {
+          "name": "A whole IIT campus, with 3,000 people living in it",
+          "tag": "Worlds",
+          "what": "The IIT Guwahati campus as a 3D game. Queue in the mess, sit in a lecture, ride the campus bus, fly a drone over the Brahmaputra. About 3,000 simulated people follow a daily routine.",
+          "rows": [
+            [
+              "Who",
+              "Gaurav Vyas. A fan project, not an official one."
+            ],
+            [
+              "Built with",
+              "Claude Opus 5.5 and Sonnet 5.5, with open map and satellite data. The code is public."
+            ]
+          ],
+          "links": [
+            {
+              "label": "GitHub, with the play link",
+              "url": "https://github.com/realgauravvyas/iitg-3d-campus"
+            },
+            {
+              "label": "Post on X",
+              "url": "https://x.com/realGauravVyas/status/2106439912438559150"
+            }
+          ],
+          "image": {
+            "src": "/blog/swarm/iitg.jpg",
+            "alt": "The IIT Guwahati campus from above, in the 3D game"
+          }
+        },
+        {
+          "name": "Pen fight, online",
+          "tag": "Games",
+          "what": "The game you played on a school desk, now with strangers. The team reports about 726,000 users in the first weeks and 2.5 million matches in 30 days.",
+          "rows": [
+            [
+              "Who",
+              "Amarjeet Sarma and a small team of developers in Bengaluru."
+            ],
+            [
+              "Built with",
+              "Cursor, Claude Code and ChatGPT. 30 hours and Rs 35,000."
+            ]
+          ],
+          "links": [
+            {
+              "label": "Play it",
+              "url": "https://penfight.xyz"
+            },
+            {
+              "label": "App Store",
+              "url": "https://apps.apple.com/in/app/pen-fight-game-penfight-xyz/id6811384893"
+            },
+            {
+              "label": "Google Play",
+              "url": "https://play.google.com/store/apps/details?id=lastbench.penfight.app"
+            },
+            {
+              "label": "Source: YourStory report, page 30",
+              "url": "https://yourstory.com/cs/uploads/Vibecode30-Report-2026-1791951345453.pdf"
+            }
+          ]
+        },
+        {
+          "name": "A car camera that reports potholes",
+          "tag": "Your city",
+          "what": "The phone app spots potholes while you drive, marks the place and drafts the complaint email. It also looks for the road contract that probably covers that road.",
+          "rows": [
+            [
+              "Who",
+              "Gaurav Sen, an engineer in Bengaluru. He was tired of potholes damaging his car."
+            ],
+            [
+              "Built with",
+              "Codex, as Business Today reports. The app is free and the code is public."
+            ],
+            [
+              "The catch",
+              "For now, its page lists city roads in Karnataka. The contract it finds is a \"probable\" match, so check the email before you send it."
+            ]
+          ],
+          "links": [
+            {
+              "label": "GitHub",
+              "url": "https://github.com/coding-parrot/pothole-reporter"
+            },
+            {
+              "label": "News: Business Today",
+              "url": "https://www.businesstoday.in/technology/artificial-intelligence/story/bengaluru-engineer-builds-ai-system-that-detects-potholes-and-prepares-complaints-549579-2026-08-17"
+            }
+          ]
+        },
+        {
+          "name": "A map of what everyone really pays in rent",
+          "tag": "Your city",
+          "what": "Tenants pin their rent without a name, so you know the real price of a street before you talk to a broker. It has made more than 30,000 introductions between owners and tenants. It charges nothing.",
+          "rows": [
+            [
+              "Who",
+              "Harshit Anand, a product manager in Bengaluru with little coding experience. An AI agent runs the daily work."
+            ],
+            [
+              "Built with",
+              "Claude Code. 300 hours and Rs 50,000."
+            ]
+          ],
+          "links": [
+            {
+              "label": "Open the map",
+              "url": "https://bengaluru.rent"
+            },
+            {
+              "label": "Source: YourStory report, page 15",
+              "url": "https://yourstory.com/cs/uploads/Vibecode30-Report-2026-1791951345453.pdf"
+            }
+          ]
+        },
+        {
+          "name": "A jewellery shop's gold scheme, on WhatsApp",
+          "tag": "Local shops",
+          "what": "A shop in Tiruvannamalai kept its savings scheme on paper. Now customers save and pay on WhatsApp. It has handled Rs 16.8 lakh in payments from 230 customers. This is the customers' money, not the makers' income.",
+          "rows": [
+            [
+              "Who",
+              "Hari Prasad and Vinod Kannan, with the shop's owner, Jagan."
+            ],
+            [
+              "Built with",
+              "Claude Code. 100 hours and Rs 20,000."
+            ]
+          ],
+          "links": [
+            {
+              "label": "Website",
+              "url": "https://chezhiyan.com"
+            },
+            {
+              "label": "Source: YourStory report, page 18",
+              "url": "https://yourstory.com/cs/uploads/Vibecode30-Report-2026-1791951345453.pdf"
+            }
+          ]
+        },
+        {
+          "name": "A petrol pump owner who built his own software",
+          "tag": "Local shops",
+          "what": "HisabX closes the accounts at the end of each shift. Emergent says the job went from about 45 minutes on paper to about 8, and that the app works without internet on a cheap Android phone.",
+          "rows": [
+            [
+              "Who",
+              "Deependra Singh Tomar, a petrol pump dealer. He won first place in a contest with more than 2,100 entries."
+            ],
+            [
+              "Built with",
+              "Emergent, with no coding background. Emergent makes the tool and ran the contest."
+            ],
+            [
+              "The catch",
+              "The app link in that article did not open when we tried it."
+            ]
+          ],
+          "links": [
+            {
+              "label": "Source: Emergent",
+              "url": "https://emergent.sh/news/meet-the-winners-of-the-raj-shamani-builders-contest"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Part B: 5 from the rest of the world"
+    },
+    {
+      "type": "projects",
+      "items": [
+        {
+          "name": "A 3D heart, by a doctor",
+          "tag": "Health",
+          "what": "Young heart doctors must read flat X-ray videos and picture the heart in 3D. In AngioView, the X-ray and a 3D heart move together. It is free.",
+          "rows": [
+            [
+              "Who",
+              "Dr Annas Rahman, in the first year of his heart training in the US. He could not find a good free tool, so he made one."
+            ],
+            [
+              "Built with",
+              "Claude. It is for learning, not for treating patients."
+            ]
+          ],
+          "links": [
+            {
+              "label": "Try it",
+              "url": "https://angioview.com"
+            },
+            {
+              "label": "Post on X",
+              "url": "https://x.com/AnnasRahmanMD/status/2107153860271706177"
+            }
+          ],
+          "image": {
+            "src": "/blog/swarm/angioview.jpg",
+            "alt": "AngioView: a simulated heart X-ray with a small 3D heart beside the controls"
+          }
+        },
+        {
+          "name": "A full operating system",
+          "tag": "Computers",
+          "what": "VibeOS starts on a real Raspberry Pi, a tiny computer. It has windows, files, music and a terminal, and it runs the game Doom.",
+          "rows": [
+            [
+              "Who",
+              "A developer who uses the name kaansenol5. It was their first operating system."
+            ],
+            [
+              "Built with",
+              "Claude Code. \"I did not write any of VibeOS's code myself.\" About one month, with breaks."
+            ],
+            [
+              "The catch",
+              "Doom and some other parts are existing code. The web browser works only in an emulator. The maker has stopped work on it."
+            ]
+          ],
+          "links": [
+            {
+              "label": "GitHub",
+              "url": "https://github.com/kaansenol5/VibeOS"
+            },
+            {
+              "label": "How it was built",
+              "url": "https://kaanse-com.pages.dev/blog/vibeos"
+            }
+          ],
+          "image": {
+            "src": "/blog/swarm/vibeos.jpg",
+            "alt": "The VibeOS desktop with a file window, a terminal and a browser"
+          }
+        },
+        {
+          "name": "New life for a gadget with no source code",
+          "tag": "Hardware",
+          "what": "A multimeter measures electricity, and a small program runs inside it. Claude Code took the finished program from the chip and wrote it again as readable code, overnight. The new version runs on the real meter.",
+          "rows": [
+            [
+              "Who",
+              "Dave Jones of EEVblog, an experienced engineer. It is his own product."
+            ],
+            [
+              "Built with",
+              "Claude Code, with one prompt. An earlier try with other tools had failed."
+            ]
+          ],
+          "links": [
+            {
+              "label": "GitHub",
+              "url": "https://github.com/EEVblog/121GW-Multimeter-Firmware-RE"
+            },
+            {
+              "label": "Video",
+              "url": "https://www.youtube.com/watch?v=2tUC0DuPjaM"
+            },
+            {
+              "label": "News: Circuit Digest",
+              "url": "https://circuitdigest.com/news/eevblog-had-claude-code-rebuild-his-121gw-multimeter-firmware-in-c-overnight-and-it-works"
+            }
+          ]
+        },
+        {
+          "name": "All of New York as one pixel-art map",
+          "tag": "Cities",
+          "what": "A giant map of New York that looks like an old city-building game. You can zoom in to single buildings.",
+          "rows": [
+            [
+              "Who",
+              "An engineer who uses the name cannoneyed, during leave and holidays."
+            ],
+            [
+              "Built with",
+              "An image model for the pictures, and Cursor and other AI tools for the code. \"I wound up writing almost no code.\""
+            ],
+            [
+              "The catch",
+              "It took more than 200 hours, mostly checking pictures, and a lot of money for rented computers."
+            ]
+          ],
+          "links": [
+            {
+              "label": "Open the map",
+              "url": "https://cannoneyed.com/isometric-nyc/"
+            },
+            {
+              "label": "How it was built",
+              "url": "https://cannoneyed.com/projects/isometric-nyc"
+            }
+          ],
+          "image": {
+            "src": "/blog/swarm/isometric.jpg",
+            "alt": "Pixel-art view of New York buildings from above"
+          }
+        },
+        {
+          "name": "A city where every coder is a building",
+          "tag": "Cities",
+          "what": "Git City turns each GitHub profile into a building. More work means a taller tower. You can fly through it.",
+          "rows": [
+            [
+              "Who",
+              "Samuel Rizzon, a developer in Brazil."
+            ],
+            [
+              "Built with",
+              "Claude Code. The first version was live in a day."
+            ],
+            [
+              "The catch",
+              "It had 180,000 visitors in two months. Its checked revenue is $1,606 in total. Famous is not the same as paid."
+            ]
+          ],
+          "links": [
+            {
+              "label": "Fly through it",
+              "url": "https://thegitcity.com"
+            },
+            {
+              "label": "GitHub",
+              "url": "https://github.com/srizzon/git-city"
+            },
+            {
+              "label": "News: The Next Web",
+              "url": "https://thenextweb.com/news/inside-the-mind-of-a-viral-indie-hacker"
+            },
+            {
+              "label": "Revenue proof",
+              "url": "https://trustmrr.com/startup/git-city"
+            }
+          ],
+          "image": {
+            "src": "/blog/swarm/gitcity.jpg",
+            "alt": "Git City: a night city of pixel-art buildings, one for each GitHub user"
+          }
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "8 ideas for you"
+    },
+    {
+      "type": "prose",
+      "html": "These are our own ideas, made from the projects above. We did not check if somebody has already built them."
+    },
+    {
+      "type": "steps",
+      "items": [
+        "<b>Your grandparents' house, in 3D.</b> Build it from old photos and what the family remembers. Walk through it together on a video call.",
+        "<b>Your gully, as a cricket game.</b> The real lane, the real walls, and your own rules. One-tip-one-hand is out.",
+        "<b>A flood map of your city.</b> People mark the streets that fill with water. Next monsoon, the map warns you before you leave.",
+        "<b>Your village's money, on one page.</b> Take the public records of the panchayat and show what was approved and what was built.",
+        "<b>Dadi's recipes, in her voice.</b> She talks in her own language. The app writes the steps and keeps the recording.",
+        "<b>A crowd simulator for your local mela or temple.</b> Move a gate or a food stall and see where people get stuck.",
+        "<b>A udhaar book that listens.</b> The shopkeeper says \"Ramesh, two hundred rupees\" and the account is updated.",
+        "<b>A second life for a dead gadget.</b> Take an old printer, remote or smart band from a drawer. Ask AI what it can still do."
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "What most projects really earn"
+    },
+    {
+      "type": "prose",
+      "html": "The ten in Part A are the exceptions. These are the normal numbers:"
+    },
+    {
+      "type": "table",
+      "head": [
+        "Where",
+        "Typical money",
+        "What it means"
+      ],
+      "rows": [
+        [
+          "Subscription apps",
+          "$72 a month",
+          "The middle app, one year after launch. Only 17.3% of new apps reach $1,000 a month in two years. From RevenueCat, 2026."
+        ],
+        [
+          "Steam games",
+          "$1,728",
+          "The middle game released in 2026, up to 1 September. Half of all Steam games ever released made less than $3,558."
+        ],
+        [
+          "Roblox",
+          "$1,500 a year",
+          "The middle creator in Roblox's payout programme, for the year to 30 June 2026."
+        ],
+        [
+          "Indian startups on TrustMRR",
+          "$9,600 or less",
+          "About 92% of the 1,240 listed have made this much or less in total. Read on 15 December 2026."
+        ]
+      ]
+    },
+    {
+      "type": "prose",
+      "html": "So pick a project that you will enjoy even if it earns nothing. These ten show how far AI can go when you ask for a whole product. They are not a promise of income."
+    },
+    {
+      "type": "heading",
+      "text": "How to start yours"
+    },
+    {
+      "type": "steps",
+      "items": [
+        "<b>Pick a side project, not office work.</b> Ask for the whole product, not one feature.",
+        "<b>Speak your brief.</b> Do not type it. In a Stanford study, speaking was almost 3x faster than typing on a phone. You give more detail, so the AI guesses less.",
+        "<b>Say \"use sub-agents\" in Claude Code.</b> It splits the work into parts that run at the same time. The default limit is at least 20 at once. They use your plan faster.",
+        "<b>Use it yourself after every build.</b> Say what is wrong in plain words: \"way too big\". Then build again.",
+        "<b>Before you take money or personal data, get the security checked.</b> Remember the $500 charges at Glossa."
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "The reel"
+    },
+    {
+      "type": "video",
+      "src": "/blog/swarm/reel.mp4",
+      "poster": "/blog/swarm/poster.jpg"
+    },
+    {
+      "type": "prose",
+      "html": "xQc's game is called Rot Run in his Claude workspace. On 11 December 2026, Dexerto reported that it had no public Roblox link and no release date."
+    },
+    {
+      "type": "prose",
+      "html": "If you start one of these, tag me at <b>@build.unfiltered</b>. I want to see it."
+    }
+  ],
+  "sources": [
+    {
+      "label": "TrustMRR: the revenue page of each project (linked on its card)",
+      "date": "2026-12-15",
+      "url": "https://trustmrr.com/"
+    },
+    {
+      "label": "Shipped & Paid: AI-built apps with their makers' quotes",
+      "date": "2026-12",
+      "url": "https://shippedandpaid.com/"
+    },
+    {
+      "label": "Inven Global: Slotbound sold 200,000 copies",
+      "date": "2026-11-23",
+      "url": "https://www.invenglobal.com/articles/29038/slotbound-sold-200000-copies-made-solo-by-first-time-developer"
+    },
+    {
+      "label": "YourStory: Vibecode30 report, 30 AI-built products from India (PDF)",
+      "date": "2026",
+      "url": "https://yourstory.com/cs/uploads/Vibecode30-Report-2026-1791951345453.pdf"
+    },
+    {
+      "label": "RevenueCat: State of Subscription Apps 2026",
+      "date": "2026",
+      "url": "https://www.revenuecat.com/state-of-subscription-apps/"
+    },
+    {
+      "label": "Game World Observer: median revenue of Steam games",
+      "date": "2026-09-01",
+      "url": "https://gameworldobserver.com/2026/09/01/the-median-revenue-of-games-on-steam-has-been-declining-for-12-consecutive-years"
+    },
+    {
+      "label": "Dexerto: what Roblox creators earn",
+      "date": "2026-09",
+      "url": "https://www.dexerto.com/roblox/robloxs-top-creators-average-65-7-million-a-year-but-most-make-far-less-3408675/"
+    },
+    {
+      "label": "TrustMRR: startups based in India",
+      "date": "2026-12-15",
+      "url": "https://trustmrr.com/country/in"
+    },
+    {
+      "label": "Dexerto: xQc is building a Roblox game with Claude",
+      "date": "2026-12-11",
+      "url": "https://www.dexerto.com/twitch/xqc-is-building-a-roblox-game-with-claude-and-his-ai-workers-already-took-a-break-to-play-it-3436077/"
+    },
+    {
+      "label": "Ruan et al., Stanford: speech is 2.93x faster than typing on a phone (English)",
+      "date": "2016",
+      "url": "https://arxiv.org/abs/1608.07323"
+    },
+    {
+      "label": "Claude Code docs: sub-agents",
+      "date": "2026-12-15",
+      "url": "https://code.claude.com/docs/en/sub-agents"
+    }
+  ]
+}

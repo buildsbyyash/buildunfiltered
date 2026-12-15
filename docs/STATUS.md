@@ -1,5 +1,30 @@
 # Status
 
+## 2026-12-15 — blog: "swarm" post (10 ambitious projects with revenue proof, plus 12 ideas)
+
+**Published at the owner's word:** `/blog/swarm/`, the page behind the xQc reel ("comment SWARM").
+The Reply Karo automation is not set up yet; it comes at his word. Part A: the 10 the
+reel promises, Slotbound at 01 with "$1.3M in week 1". Part B (his idea): 12 projects for the idea,
+7 from India. Then 8 ideas of our own, what most projects earn, how to start, the reel.
+
+**New:** a `projects` block (`lib/blog.ts`, the blog page, `.post-proj` in globals.css): a card with
+number, figure, proof picture, rows, links and "Your version".
+
+**Part A, read on 2026-12-15:** Slotbound $1,332,409 gross in week 1 (reported only: Steam numbers
+the maker shared with Inven Global). Verified on TrustMRR: Glossa $196,539 (key expired, as of 19 Oct),
+Stateshift $134,828, Screen Charm $58,980, Lovelee $56,365 (key expired, as of 10 Nov), Frontrun
+$55,557, FootballGPT $38,751, GainFrame $23,648, ColorCraft $12,979, 20-0 $7,885 (pass only).
+That AI wrote the code is the maker's word in every case. X posts could not be opened by the tools.
+
+**Dropped from the brief, and why:** Yadaphone ($292,383 verified, but no proof that AI wrote most of
+it); Underpriced AI (its Indie Hackers proof page blocks the tools). Looked at and left out: Plinq,
+GeoSports, fly.pieter.com (no checked revenue), PeptIQ and Stackr (apps for peptide dosing), ReelDrop
+(maker listed in Canada, small), the Bengaluru AI helmet (no source names the coding tool).
+No project made in India passed both checks; the page says so.
+
+**Needs the owner:** his word for the automation. Set `instagram` when the reel is live. The TrustMRR numbers move every
+day; each card carries its date.
+
 ## 2026-12-14 — blog: "doom" post (one prompt, a 45-second AI film with HappyWan)
 
 **Shipped:** `/blog/doom/`, the page behind the Doom x Claude reel ("comment DOOM"). Made BEFORE

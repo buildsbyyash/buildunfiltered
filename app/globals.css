@@ -421,6 +421,28 @@ body:has(.watch) .head-inner { max-width:1680px; }
 .post-watch-meta { color:var(--muted); font-size:.82rem; }
 @media (max-width:560px) { .post-watch-thumb { width:120px; } .post-watch a { gap:12px; } }
 
+/* Projects somebody built: a numbered card each, the figure beside the name. */
+.post-proj { list-style:none; margin:0 0 8px; padding:0; display:grid; gap:18px; }
+.post-proj > li { background:var(--surface); border:1px solid var(--rule); padding:18px 20px; }
+.post-proj-head { display:flex; flex-wrap:wrap; align-items:baseline; gap:6px 12px; margin:0 0 8px; }
+.post-proj-n { font-family:var(--display); font-weight:800; font-size:1.6rem; line-height:1; color:var(--ox-hi); }
+.post-proj h3 { margin:0; font-family:var(--display); font-weight:700; text-transform:uppercase; font-size:1.6rem; line-height:1; letter-spacing:.02em; }
+.post-proj-n ~ .post-proj-tag { margin-left:auto; }
+.post-proj-tag { padding:3px 9px; font-family:var(--mono); font-size:12px; color:var(--ink); border:1px solid var(--ok); box-shadow:inset 0 0 0 99px rgba(95,122,78,.22); }
+.post-proj p { margin:0 0 12px; color:var(--ink-2); line-height:1.6; }
+.post-proj img { display:block; width:100%; height:auto; margin:0 0 12px; border:1px solid var(--rule); }
+.post-proj dl { margin:0; }
+.post-proj dl > div { display:grid; grid-template-columns:104px 1fr; gap:12px; padding:8px 0; border-top:1px solid var(--rule-soft); }
+.post-proj dt { padding-top:3px; font-family:var(--mono); font-size:10.5px; letter-spacing:.1em; text-transform:uppercase; color:var(--muted); }
+.post-proj dd { margin:0; color:var(--ink-2); font-size:.95rem; line-height:1.55; }
+.post-proj dd a { color:var(--ink); text-underline-offset:3px; }
+.post-proj .post-proj-copy { margin:10px 0 0; padding:10px 14px; background:var(--ox-soft); box-shadow:inset 3px 0 0 var(--ox); color:var(--ink); font-size:.95rem; }
+.post-proj-copy b { display:block; margin-bottom:2px; font-family:var(--mono); font-size:10.5px; font-weight:500; letter-spacing:.12em; text-transform:uppercase; color:var(--muted); }
+.post-proj .post-proj-links { display:flex; flex-wrap:wrap; gap:8px; margin:14px 0 0; }
+.post-proj-links a { padding:8px 12px; font-family:var(--mono); font-size:11.5px; color:var(--ink); text-decoration:none; border:1px solid var(--rule); }
+.post-proj-links a:hover { border-color:var(--ox-hi); }
+@media (max-width:560px) { .post-proj > li { padding:16px 14px; } .post-proj dl > div { grid-template-columns:1fr; gap:2px; } }
+
 /* A prompt to copy: the one thing on a post that is used, not read. */
 .prompt-box { margin:0 0 30px; }
 .prompt-chips { display:flex; flex-wrap:wrap; gap:8px; margin:0 0 10px; }

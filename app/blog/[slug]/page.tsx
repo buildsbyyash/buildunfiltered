@@ -105,6 +105,32 @@ function BlockView({ b }: { b: Block }) {
           ))}
         </ol>
       );
+    case "projects":
+      return (
+        <ol className="post-proj">
+          {b.items.map((it) => (
+            <li key={it.name}>
+              <div className="post-proj-head">
+                {it.n && <span className="post-proj-n">{it.n}</span>}
+                <h3>{it.name}</h3>
+                {it.tag && <span className="post-proj-tag">{it.tag}</span>}
+              </div>
+              <H as="p" html={it.what} />
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              {it.image && <img src={it.image.src} alt={it.image.alt} loading="lazy" />}
+              <dl>
+                {it.rows.map(([k, v]) => (
+                  <div key={k}><dt>{k}</dt><dd dangerouslySetInnerHTML={{ __html: clean(v) }} /></div>
+                ))}
+              </dl>
+              {it.copy && <p className="post-proj-copy"><b>Your version</b> <H html={it.copy} /></p>}
+              <p className="post-proj-links">
+                {it.links.map((l) => <a key={l.url} href={l.url} target="_blank" rel="noopener">{l.label} ↗</a>)}
+              </p>
+            </li>
+          ))}
+        </ol>
+      );
     case "prompts":
       return <PromptBox items={b.items} hint={b.hint} long={b.long} />;
     case "note":
