@@ -1,5 +1,17 @@
 # Status
 
+## 2026-12-19 — blog: "dice" post (the dice prompt, and a temperature slider to try)
+
+**Published at the owner's word, before the reel was posted:** `/blog/dice/`, the page behind the
+temperature reel ("comment DICE"). Two prompts (business idea, client pitch), the 3-chat check,
+a Google AI Studio demo with screenshots, and our tests. The Reply Karo automation waits for the reel.
+
+**Tested:** on Claude only (Haiku 5.5, Sonnet 5.5), 10 new chats per result. Raw answers are in the
+owner's `stan` folder, `resouces/build-unfiltered/dice/tests/`. The owner's studio guide gave the
+3-chat check. Its prompt was not used: it lets the AI pick the criteria, and verdicts flipped more.
+
+**Needs the owner:** the reel file (the page has no video yet) and the `instagram` link.
+
 ## 2026-12-15 — blog: "swarm" post (10 ambitious projects with revenue proof, plus 12 ideas)
 
 **Published at the owner's word:** `/blog/swarm/`, the page behind the xQc reel ("comment SWARM").

@@ -1,0 +1,263 @@
+{
+  "slug": "dice",
+  "kicker": "From the reel",
+  "title": "The dice prompt: stop getting a yes today and a risky tomorrow",
+  "dek": "You cannot turn temperature down inside ChatGPT, and no prompt can do it for you. But you can leave less to the dice. This prompt makes the AI ask for the missing facts first, then score your idea with fixed checks.",
+  "published": "2026-12-19",
+  "instagram": null,
+  "blocks": [
+    {
+      "type": "prompts",
+      "hint": "Pick one, press Copy, and paste it into a new chat. Put your own question or pitch in the [brackets]. It is plain text, so it goes into ChatGPT, Claude, Gemini or any other chat.",
+      "items": [
+        {
+          "label": "Business idea or plan",
+          "text": "I will make a real decision with your answer. I want the answer you would give every time I ask, not only this time.\n\nMy question: [PASTE YOUR QUESTION HERE]\n\nDo not answer it yet. First, ask me the 5 questions whose answers would change your verdict the most. Put them in one message and stop. Wait for my reply.\n\nAfter I reply, work in this order. Do not give an opinion before step 3.\n\n1. Facts. List only what I told you. If something important is still missing, write [MISSING] next to it. Do not guess it.\n\n2. Score. Give points for these 5 checks, 20 points each. Next to each score, write the one fact it comes from.\n- Need: do real people have this problem?\n- Price: will they pay this much?\n- Money: is there profit after all costs?\n- Ability: can I do this with my time, money and skills?\n- Edge: why would they pick me and not the other options?\nUse only these points: 0 = the facts say no. 5 = no evidence. 10 = weak evidence, for example people who said they would buy. 15 = good evidence, for example a few people who paid. 20 = proven.\n\n3. Verdict. Add the points. The total decides, not your feeling. 60 or more: GO. 30 to 59: TEST FIRST. Below 30: NO. If the total is within 5 points of a line, say it is a close call.\n\n4. What would change it. Name the one fact that could flip the verdict, and the cheapest way to find it out this week.\n\nEnd with one line: VERDICT: <GO, TEST FIRST or NO>, <total> out of 100."
+        },
+        {
+          "label": "Client pitch",
+          "text": "I will send this pitch to a real client. I want the answer you would give every time I ask, not only this time.\n\nMy pitch: [PASTE YOUR PITCH HERE]\n\nDo not judge it yet. First, ask me the 5 questions whose answers would make this pitch stronger. Put them in one message and stop. Wait for my reply.\n\nAfter I reply, work in this order. Do not give an opinion before step 3.\n\n1. Facts. List only what I told you and what the pitch says. If something important is still missing, write [MISSING] next to it. Do not guess it.\n\n2. Score. Give points for these 5 checks, 20 points each. Next to each score, quote the exact line it comes from.\n- Problem: does it name this client's problem, in their words?\n- Result: does it say what the client gets, with a number or a date?\n- Proof: does it show I have done this before?\n- Price: is the price clear, and does the client see why it is worth it?\n- Next step: does it ask for one small, clear thing?\nUse only these points: 0 = not there. 5 = there, but it could be about anyone. 10 = clear, but no detail. 15 = clear, with one real detail. 20 = nothing to fix.\n\n3. Verdict. Add the points. The total decides, not your feeling. 70 or more: SEND. 40 to 69: FIX FIRST. Below 40: REWRITE. If the total is within 5 points of a line, say it is a close call.\n\n4. Fix. Take the check with the lowest score. Rewrite only that part. Use only my facts.\n\nEnd with one line: VERDICT: <SEND, FIX FIRST or REWRITE>, <total> out of 100."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "How to use it"
+    },
+    {
+      "type": "steps",
+      "items": [
+        "Open a <b>new chat</b>. Paste the prompt with your question or pitch in it.",
+        "The AI asks you 5 questions. Answer with real facts and numbers. If you do not know, write “I don't know”.",
+        "Read the verdict, then read <b>step 4</b>. It tells you what to find out, or what to fix."
+      ]
+    },
+    {
+      "type": "prose",
+      "html": "<b>Is it a different kind of decision?</b> Use the business prompt and change the 5 checks to your own. Write them yourself. Do not let the AI pick them: the test below shows why."
+    },
+    {
+      "type": "heading",
+      "text": "For a big decision: the 3-chat check"
+    },
+    {
+      "type": "steps",
+      "items": [
+        "Run the prompt in <b>3 new chats</b>. In ChatGPT, use a Temporary Chat and choose “Unpersonalized”, so your saved memory does not change the answer.",
+        "Give all 3 the <b>same facts</b>. Copy your answers from the first chat.",
+        "Compare the 3 verdicts."
+      ]
+    },
+    {
+      "type": "table",
+      "head": [
+        "What you get",
+        "What it means"
+      ],
+      "rows": [
+        [
+          "Same verdict, 3 out of 3",
+          "It was not one lucky roll. It can still be wrong if your facts are wrong."
+        ],
+        [
+          "The verdict changes",
+          "That is your real answer: it is a close call. Find the one missing fact from step 4 before you decide."
+        ]
+      ]
+    },
+    {
+      "type": "prose",
+      "html": "Researchers do this too. They ask several times and keep the answer that comes back most. It is called self-consistency."
+    },
+    {
+      "type": "heading",
+      "text": "See the dice yourself, free"
+    },
+    {
+      "type": "prose",
+      "html": "Google AI Studio has a temperature slider. You need a Google account and no code. We did this on a laptop."
+    },
+    {
+      "type": "steps",
+      "items": [
+        "Open <a href=\"https://aistudio.google.com/prompts/new_chat?model=gemma-4-31b-it\">AI Studio with the Gemma 4 31B model</a> and sign in. Use this link: the slider does not show for every model.",
+        "In <b>Run settings</b> on the right, set <b>Thinking level</b> to <b>Minimal</b>.",
+        "Set <b>Temperature</b> to <b>2</b>.",
+        "Paste this and press Run: <code>Write the first line of a story about a tea stall in Mumbai. One sentence only.</code>",
+        "Press the star under the answer (<b>Rerun this turn</b>) 4 more times. Read how each line changes.",
+        "Set <b>Temperature</b> to <b>0</b>. Press the star 5 times again."
+      ]
+    },
+    {
+      "type": "pair",
+      "items": [
+        {
+          "src": "/blog/dice/temperature-2.jpg",
+          "alt": "Run settings in Google AI Studio: Gemma 4 31B IT, temperature slider at 2, thinking level Minimal",
+          "caption": "Temperature 2: more dice"
+        },
+        {
+          "src": "/blog/dice/temperature-0.jpg",
+          "alt": "Run settings in Google AI Studio: Gemma 4 31B IT, temperature slider at 0, thinking level Minimal",
+          "caption": "Temperature 0: less dice"
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/blog/dice/rerun.jpg",
+      "alt": "The star button under an answer in Google AI Studio, with the label Rerun this turn",
+      "caption": "The star runs the same prompt again"
+    },
+    {
+      "type": "table",
+      "title": "What we got, 5 runs each, 19 December 2026",
+      "head": [
+        "Run",
+        "At 2",
+        "At 0"
+      ],
+      "rows": [
+        [
+          "Run 1",
+          "At 2: Under the rusted corrugated roof of a roadside stall…",
+          "At 0: …created a small, steaming sanctuary on the edge of the pavement."
+        ],
+        [
+          "Run 2",
+          "At 2: Under the relentless hum of the Local train…",
+          "At 0: …served as the city's true heartbeat."
+        ],
+        [
+          "Run 3",
+          "At 2: Under the rhythmic roar of the Local train…",
+          "At 0: …served as the city's true heartbeat."
+        ],
+        [
+          "Run 4",
+          "At 2: Amidst the relentless roar of Mumbai's traffic…",
+          "At 0: …served as the city's true heartbeat."
+        ],
+        [
+          "Run 5",
+          "At 2: Under the humid haze of a Mumbai dawn…",
+          "At 0: …served as the city's true heartbeat."
+        ]
+      ]
+    },
+    {
+      "type": "prose",
+      "html": "At 2 we got five different lines. At 0 all five started with the same words, “Amidst the relentless roar of Mumbai's traffic, the rhythmic clinking of glass tumblers”, and four were the same word for word."
+    },
+    {
+      "type": "note",
+      "title": "Why not Gemini?",
+      "html": "Google's docs say its newer Gemini models ignore the temperature setting. Also, 0 does not promise the same answer every time. Thinking Machines ran one prompt 1,000 times at 0 and got 80 different answers, because many people's requests share the same servers."
+    },
+    {
+      "type": "heading",
+      "text": "Why the prompt works"
+    },
+    {
+      "type": "prose",
+      "html": "<b>A short question leaves gaps.</b> “Is my idea good?” does not say the price, the cost or who will buy. The AI fills the gaps with a guess, and the guess can change."
+    },
+    {
+      "type": "prose",
+      "html": "<b>Your facts fill the gaps.</b> In our test this stopped the flips, with or without the prompt. So the 5 questions are the most important part."
+    },
+    {
+      "type": "prose",
+      "html": "<b>The checks are fixed.</b> When the AI picks its own checks, it can pick different ones in the next chat."
+    },
+    {
+      "type": "heading",
+      "text": "What we tested"
+    },
+    {
+      "type": "prose",
+      "html": "On 19 December 2026, on Claude (Haiku 5.5 and Sonnet 5.5). Each result is 10 new chats. Where we sent facts, they were the same in every chat."
+    },
+    {
+      "type": "table",
+      "head": [
+        "What we asked",
+        "Haiku 5.5",
+        "Sonnet 5.5"
+      ],
+      "rows": [
+        [
+          "“I want to start a tiffin service from home. Is it a good idea?”",
+          "Haiku: <b>6 good, 4 risky</b>",
+          "Sonnet: <b>9 good, 1 risky</b>"
+        ],
+        [
+          "Same question plus the facts, no special prompt",
+          "Haiku: 10 risky",
+          "Sonnet: 10 risky"
+        ],
+        [
+          "Same question, same facts, with the prompt",
+          "Haiku: 10 test first",
+          "Sonnet: 10 test first"
+        ],
+        [
+          "A tiffin business with 85 paying customers, with the prompt",
+          "Haiku: 10 go",
+          "Sonnet: 10 go"
+        ],
+        [
+          "The same business, but the AI picks its own 5 checks",
+          "Haiku: 4 strong, 6 mixed",
+          "Sonnet: 1 strong, 9 mixed"
+        ],
+        [
+          "An idea nobody wanted to pay for, with the prompt",
+          "Haiku: 10 no",
+          "Sonnet: 10 no"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "What this page does not show"
+    },
+    {
+      "type": "prose",
+      "html": "We did not test the prompt on ChatGPT or Gemini. The dice do not show on every question either: we asked 7 short questions with no special prompt, and only the tiffin one changed its verdict. We tested the pitch prompt on one pitch, and we did not compare it with a plain question."
+    },
+    {
+      "type": "prose",
+      "html": "A steady answer is not always a right answer. If your facts are wrong, you can get the same wrong verdict every time."
+    },
+    {
+      "type": "prose",
+      "html": "<b>Did your verdict flip?</b> Tag me @build.unfiltered."
+    }
+  ],
+  "sources": [
+    {
+      "label": "The temperature reel, build.unfiltered",
+      "date": "2026-12-19"
+    },
+    {
+      "label": "Google AI Studio docs, “Prompting strategies”: what temperature does, and which Gemini models ignore it. Read 19 December 2026.",
+      "date": "2026-12-19",
+      "url": "https://aistudio.google.com/docs/prompting-strategies"
+    },
+    {
+      "label": "Thinking Machines, “Defeating Nondeterminism in LLM Inference”: 80 different answers in 1,000 runs at temperature 0. Read 19 December 2026.",
+      "date": "2026-12-19",
+      "url": "https://thinkingmachines.ai/blog/defeating-nondeterminism-in-llm-inference/"
+    },
+    {
+      "label": "OpenAI Help, “What is Memory?”: saved memory, Temporary Chat and the Unpersonalized option. Read 19 December 2026.",
+      "date": "2026-12-19",
+      "url": "https://help.openai.com/en/articles/8983136-what-is-memory"
+    },
+    {
+      "label": "Wang et al., “Self-Consistency Improves Chain of Thought Reasoning in Language Models”, 2022.",
+      "url": "https://arxiv.org/abs/2203.11171"
+    }
+  ]
+}
