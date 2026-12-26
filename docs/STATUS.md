@@ -1,5 +1,42 @@
 # Status
 
+## 2026-12-26 — blog: "safe" post (3 ways to do Instagram research with AI without your real login)
+
+**Published at the owner's word, before the reel was posted:** `/blog/safe/`, the page behind the
+ban reel ("comment SAFE"). Order from the owner's studio guide (`SAFE-guide.md`): the 3 ways as a
+table, the ready prompt in a copy box, then burner account, Apify, Muse, each with its setup and
+his screenshots; then why Instagram bans for this, the one rule, the reel. The three prompts are
+word for word from the guide. The Reply Karo automation waits for the reel.
+
+**Checked on 2026-12-26:** Apify's prices at its own pages and API ($2.70 per 1,000 results on Free,
+the only charged event is "Result"; Free plan $5 a month, no card, no pay as you go). One real
+Apify run (2 public creator profiles, Reels, limit 30, 1 month: 60 rows, 59 results charged, about
+$0.16). The file prompt run once with Claude Sonnet 5.6 on that file. Four reels from his Muse
+screenshot compared with the Apify rows: every number the same or higher six days later. Raw files
+are in the owner's `stan` folder, `resouces/build-unfiltered/safe/tests/`.
+
+**Changed from the guide, on purpose:**
+- Muse: Meta's India post (15 Dec 2026) names iPhone and WhatsApp, Android "coming soon", age 18.
+  It does not say Muse is inside Instagram in India. The page keeps Digit's Instagram steps and
+  says to use the Muse app if "Add your Muse" is not there. "Free" is now "Free for basic use"
+  (Meta: "free for most of what people need", paid plans above).
+- Apify: added that Instagram's Terms forbid automated collection with or without a login, so this
+  way is not approved by Instagram either; the point is that no account of the reader takes part.
+  Added two catches from the run: pinned reels pass the date filter, and some rows have -1 likes.
+- Muse check: ranking by likes missed a reel with 2.9 million plays (no like count shown), so the
+  page says to ask for a ranking by views too.
+- "Telling it to leave those out fixes that" is now "The rules tell it to leave those out": the
+  longer prompt was not run on Muse by us.
+- Added, with sources: Instagram's Terms wording, The Next Web on the 17 Oct 2026 suspension that
+  Meta linked to a Claude tool, Anthropic's "separate browser profile" and "you remain responsible"
+  lines, and what Instagram's help pages say when a page is already restricted.
+
+**Not tested:** no AI agent was run on Instagram (way 1 is a setup only). Muse was not tried inside
+Instagram or WhatsApp. The 180-day appeal window is not on the Instagram help page we could read,
+so the page does not state it.
+
+**Needs the owner:** his word for the automation, and the reel link for `instagram`.
+
 ## 2026-12-19 — blog: "dice" post (the dice prompt, and a temperature slider to try)
 
 **Published at the owner's word, before the reel was posted:** `/blog/dice/`, the page behind the

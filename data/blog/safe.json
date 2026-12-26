@@ -1,0 +1,374 @@
+{
+  "slug": "safe",
+  "kicker": "From the reel",
+  "title": "SAFE: 3 ways to do Instagram research with AI without risking your page",
+  "dek": "My friend gave Claude his logged-in browser and asked it to find the top posts in his niche. Instagram read that as a bot and banned his page. It had 36,000 followers. Here are 3 ways to get the same research without your real login, with the setup for each and a ready prompt.",
+  "published": "2026-12-26",
+  "instagram": null,
+  "blocks": [
+    {
+      "type": "table",
+      "title": "The 3 ways",
+      "head": [
+        "Way",
+        "Cost",
+        "Your real account",
+        "Setup time",
+        "Pick it when"
+      ],
+      "rows": [
+        [
+          "<b>1. Burner account</b>",
+          "Free",
+          "Your real account is not used. Only the burner is at risk",
+          "Setup: about 15 minutes",
+          "For when you want your own AI agent to browse Instagram"
+        ],
+        [
+          "<b>2. Apify</b>",
+          "Free up to $5 of usage a month",
+          "Your real account is not used. No Instagram login at all",
+          "Setup: about 10 minutes",
+          "For when you want the raw data inside your own ChatGPT or Claude"
+        ],
+        [
+          "<b>3. Muse</b>",
+          "Free for basic use",
+          "It is Meta's own AI",
+          "Setup: about 2 minutes",
+          "For when you want an answer right now"
+        ]
+      ]
+    },
+    {
+      "type": "prose",
+      "html": "The research itself is a good idea. The mistake was doing it from his real login. If you only try one, start with way 3."
+    },
+    {
+      "type": "heading",
+      "text": "The ready prompt"
+    },
+    {
+      "type": "prompts",
+      "hint": "Fill in the brackets, then paste it into Muse (way 3). It also works with an AI agent on a burner account (way 1).",
+      "items": [
+        {
+          "label": "Top posts in my niche",
+          "text": "Find the top 10 posts in my niche from the last 30 days, with links, likes and comments.\n\nMy niche: [for example: personal finance for salaried people in India]\nOnly creators from: [India]\nFollower range: [20,000 to 200,000]\n\nRules:\n- Only posts that are clearly about my niche. Leave out off-topic posts, brands and news pages.\n- For each post give: the account, the link, the date, likes, comments and views.\n- If you can't see a number, say so. Don't guess.\n- After the list, tell me in 3 lines what the top posts have in common: the topic, the format and the hook."
+        }
+      ]
+    },
+    {
+      "type": "prose",
+      "html": "<b>Why the rules are there:</b> when I ran a shorter prompt, Muse let in a few reels that were not about my niche. The rules tell it to leave those out."
+    },
+    {
+      "type": "heading",
+      "text": "Way 1. Burner account (free, some risk)"
+    },
+    {
+      "type": "prose",
+      "html": "<b>The idea:</b> your AI agent browses Instagram from a second account that has nothing to do with your real page. If Instagram bans it, you lose the burner and nothing else."
+    },
+    {
+      "type": "note",
+      "title": "Read this first",
+      "html": "Letting a bot browse Instagram is against Instagram's rules, on any account. This way does not make it allowed. It moves the risk from your real page to an account you don't care about."
+    },
+    {
+      "type": "steps",
+      "items": [
+        "<b>Make a new Instagram account.</b> Use a different phone number and a different email from your real account.",
+        "<b>Make a separate Chrome profile.</b> Open Chrome. At the top right, click the Profile icon, then <b>Add Chrome profile</b>. Name it Burner.",
+        "<b>Log in to the burner only inside the Burner profile.</b> Never log your real account in there. Never log the burner in to your normal profile.",
+        "<b>Give your AI agent the Burner profile only.</b> Each Chrome profile has its own extensions. Install your agent's extension inside Burner and nowhere else.",
+        "<b>Paste the slow prompt below before any task.</b>"
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/blog/safe/chrome-profiles-illustration.jpg",
+      "alt": "Chrome's Who's using Chrome screen with two profiles side by side: Asli account and Burner, and an Add button below.",
+      "caption": "Illustration from the reel. Your Chrome profile screen looks like this once Burner is added."
+    },
+    {
+      "type": "prompts",
+      "hint": "Paste this first. Put the ready prompt from the top of this page in the last line.",
+      "items": [
+        {
+          "label": "The slow prompt",
+          "text": "You are using Instagram for me in this browser. Act like a careful person, not a script.\n\n- Open at most 1 profile every 60 to 90 seconds. Vary the gap.\n- Scroll each profile slowly before you read it.\n- Stop after 15 profiles in one session. Tell me where you stopped.\n- Do not like, follow, comment, message or save anything.\n- If Instagram shows a warning, a login check or a \"try again later\" message, stop at once and tell me.\n\nTask: [paste the ready prompt from the top of this page]"
+        }
+      ]
+    },
+    {
+      "type": "prose",
+      "html": "The numbers in this prompt are my own cautious choice. Instagram does not publish its limits."
+    },
+    {
+      "type": "note",
+      "title": "What this does and doesn't protect",
+      "html": "A separate Chrome profile keeps the two logins apart. Google says a profile keeps your Chrome info separate, “like bookmarks, history, passwords, and other settings”. On our Mac, each profile folder also has its own cookies file and its own extensions folder.<br>It does not hide your laptop or your Wi-Fi. So I can't promise Instagram will never connect the two accounts.<br>This lowers the risk to your real page a lot. It does not make it zero. In ways 2 and 3, no outside bot uses your account at all."
+    },
+    {
+      "type": "prose",
+      "html": "Anthropic gives the same advice for Claude in Chrome. Its safety page says: “Use a separate browser profile without access to sensitive accounts”."
+    },
+    {
+      "type": "heading",
+      "text": "Way 2. Apify (no Instagram login at all)"
+    },
+    {
+      "type": "prose",
+      "html": "<b>The idea:</b> Apify reads public Instagram data from its own servers and hands you a file. You never type your Instagram login anywhere, so there is nothing of yours to ban."
+    },
+    {
+      "type": "prose",
+      "html": "Instagram's rules don't allow automated collection, with or without a login. So Instagram does not approve of this way either. The difference is that Apify does the collecting. No account of yours takes part."
+    },
+    {
+      "type": "prose",
+      "html": "<b>Cost:</b> the Free plan gives $5 of usage every month, with no credit card. Instagram Scraper costs $2.70 per 1,000 results on the Free plan. So $5 is about 1,850 posts a month. Ten creators with 30 posts each is 300 results, about $0.81. These are Apify's own listed prices. The Free plan can't add pay as you go: when the $5 is used, you wait for the next month. There is no surprise bill."
+    },
+    {
+      "type": "image",
+      "src": "/blog/safe/apify-2-free-plan.jpg",
+      "alt": "Apify's pricing page, the Free and Starter plans. Free is $0 with $5 free usage that renews monthly, and the words No credit card required.",
+      "caption": "Apify's plans. The Free plan gives $5 of usage a month."
+    },
+    {
+      "type": "steps",
+      "items": [
+        "Go to <a href=\"https://apify.com\">apify.com</a> and click <b>Start for free</b>. Make an account.",
+        "Open <b>Instagram Scraper</b>, the one made by Apify itself: <a href=\"https://apify.com/apify/instagram-scraper\">apify.com/apify/instagram-scraper</a>. Click <b>Try for free</b>.",
+        "Fill in the form. The table below says what to put in each field.",
+        "Click <b>Save &amp; Start</b> and wait for the run to finish. Our test run took under 20 seconds.",
+        "Open the run's results (the <b>Storage</b> tab) and export them as <b>Excel</b> or <b>CSV</b>.",
+        "Upload that file to ChatGPT or Claude with the prompt below."
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Step 3: the form",
+      "head": [
+        "Field",
+        "What to put"
+      ],
+      "rows": [
+        [
+          "Instagram URLs",
+          "The profile links of the creators you want, one per line. Example: https://www.instagram.com/username/"
+        ],
+        [
+          "Content to scrape",
+          "Reels (or Posts)"
+        ],
+        [
+          "Results limit",
+          "30. This is per profile"
+        ],
+        [
+          "Filter by date",
+          "1 month"
+        ]
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/blog/safe/apify-1-instagram-scraper.jpg",
+      "alt": "The top of the Instagram Scraper page on Apify, with a Try for free button and the line: Pricing from $1.50 / 1,000 results.",
+      "caption": "Instagram Scraper by Apify. The “from $1.50” is the price on Apify's biggest plan. On the Free plan it is $2.70 per 1,000 results."
+    },
+    {
+      "type": "prose",
+      "html": "Don't know which creators to put in? Ask Muse (way 3) for a list of names first, then pull their posts here. Menu names change sometimes. If a button has a different name, look for the nearest match."
+    },
+    {
+      "type": "prompts",
+      "hint": "Upload your Excel or CSV file, then paste this. Change the niche in the first line.",
+      "items": [
+        {
+          "label": "The prompt for your file",
+          "text": "This file has Instagram posts from creators in my niche: [your niche].\nThe columns include ownerUsername, caption, likesCount, commentsCount, videoPlayCount, timestamp and url.\n\n1. Rank the top 10 posts by likes. For each: the account, the link, the date, likes, comments and plays.\n2. Find the posts that did far better than that account's own average. List them.\n3. What do the winners have in common? Topic, format, the first line of the caption, and length.\n4. Give me 5 post ideas for my page from this, each with a hook line.\n\nUse only the numbers in the file. If something is missing, say so."
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "title": "What we saw in a test run (26 December 2026)",
+      "html": "We ran it once: 2 creators, Reels, limit 30, 1 month. 60 rows came back. Apify charged 59 results, about $0.16.<br><b>Pinned reels come through even when they are old.</b> 4 of one creator's 30 rows were pinned reels from before the month. Look at the timestamp column.<br><b>Some rows have -1 for likes.</b> One creator had no like count on 25 of 30 rows. Rank those by plays.<br>We gave the file and this prompt to Claude (Sonnet 5.6). It ranked the posts, and it pointed out the -1 rows and the pinned reels without being asked."
+    },
+    {
+      "type": "prose",
+      "html": "<b>Why pick this over Muse:</b> the data lands in your own AI. You can put it next to your own post numbers, run your own prompts on it, and repeat it every week."
+    },
+    {
+      "type": "heading",
+      "text": "Way 3. Muse (the easiest)"
+    },
+    {
+      "type": "prose",
+      "html": "<b>The idea:</b> Muse is Meta's own AI. When Meta's own assistant looks up public posts, no outside bot is clicking around on your account."
+    },
+    {
+      "type": "prose",
+      "html": "<b>In India:</b> Meta's post of 15 December 2026 says Muse is on iPhone and in WhatsApp, with Android “coming soon”. You must be 18 or older. Meta says it is “free for most of what people need”, with paid plans above that."
+    },
+    {
+      "type": "prose",
+      "html": "<b>Setup, inside Instagram:</b>"
+    },
+    {
+      "type": "steps",
+      "items": [
+        "Open the Instagram app and go to your profile.",
+        "Under your profile, tap <b>+ Add your Muse</b>.",
+        "When the banner appears, tap <b>Add</b> next to <b>Your Muse</b>.",
+        "Go back to your profile. Muse should now show under your bio.",
+        "Tap Muse and pick <b>Main chat</b>.",
+        "Paste the ready prompt from the top of this page."
+      ]
+    },
+    {
+      "type": "note",
+      "title": "Don't see “Add your Muse”?",
+      "html": "Use the Muse app. It has the same assistant, and my screenshots below are from it. Open a chat there and paste the ready prompt.<br>Meta is rolling Muse out in stages. Its India post does not say Muse is inside Instagram here yet. In November, TechCrunch listed the US, Canada, Mexico, Japan and Singapore for Muse in Instagram DMs."
+    },
+    {
+      "type": "prose",
+      "html": "<b>What I got.</b> I asked for 5 Indian AI creators with 20,000 to 200,000 followers, and each one's 3 best reels from the last 30 days."
+    },
+    {
+      "type": "image",
+      "src": "/blog/safe/muse-1-prompt-and-answer.jpg",
+      "alt": "A chat in the Muse app. The prompt asks for 5 Indian AI creators with 20,000 to 200,000 followers and each one's 3 best reels from the last 30 days. The answer starts a numbered list with a creator, a follower count, and reels with likes, comments and views.",
+      "caption": "My prompt and the start of the answer"
+    },
+    {
+      "type": "image",
+      "src": "/blog/safe/muse-2-pattern.jpg",
+      "alt": "The end of the Muse answer: creators 4 and 5 with three reels each, then a paragraph that starts The standout pattern.",
+      "caption": "The end of the list and the pattern Muse spotted"
+    },
+    {
+      "type": "prose",
+      "html": "It gave me each creator's follower count and their top reels with likes, comments and views. Then it added its own read of what was working."
+    },
+    {
+      "type": "prose",
+      "html": "<b>Two useful follow-ups.</b> Tap <b>Export this as a spreadsheet</b> to get the whole list as a sheet. Or ask it to email the sheet to you. Muse asks you to connect Gmail first."
+    },
+    {
+      "type": "image",
+      "src": "/blog/safe/muse-3-spreadsheet.jpg",
+      "alt": "Muse offers Export this as a spreadsheet. Asked to email it, Muse says Gmail is not connected yet, shows a Gmail connector, then says the spreadsheet is ready with all 10 reels ranked by likes.",
+      "caption": "Muse turning the list into a spreadsheet"
+    },
+    {
+      "type": "note",
+      "title": "Check before you trust it",
+      "html": "<b>The numbers were real.</b> Six days later we pulled 4 of the same reels with Apify (way 2). Every number had only gone up, as live posts do. One reel: 153,385 likes in Muse on 20 December, 155,736 in Apify on 26 December.<br><b>Likes can hide a winner.</b> Muse ranked by likes. One creator in my list shows no like count on most reels. A reel of theirs from 19 December had 2.9 million plays in Apify, and it is not in Muse's top 3. So ask Muse to rank by views too.<br><b>Open 3 links</b> from your list and compare the numbers yourself.<br>It can't see private numbers like saves. If it ever gives you saves, treat the whole list with care.<br>I ran two searches and did not hit a usage limit. I have not tested how far it goes."
+    },
+    {
+      "type": "prose",
+      "html": "<b>The one limit:</b> the answer stays inside Muse. If you want the data in your own ChatGPT or Claude, export the spreadsheet and upload it, or use way 2."
+    },
+    {
+      "type": "heading",
+      "text": "Why Instagram bans for this"
+    },
+    {
+      "type": "prose",
+      "html": "Instagram's Terms of Use say: “You can't attempt to create accounts or access or collect information in unauthorised ways. This includes creating accounts or accessing or collecting information in an automated way without our express permission”. An AI agent that opens profile after profile is automated access, and Instagram sees your login doing it."
+    },
+    {
+      "type": "prose",
+      "html": "It is not only my friend. On 17 October 2026, Instagram suspended the No Kings Coalition's account for about 90 minutes. The Next Web reported what Meta's engineers said: a Claude tool had read profiles, posts and hashtags “at about four times the speed of a normal person, in brief, intense bursts”. Meta apologised and said the account should not have been removed. It did not say which Claude tool it was or who ran it."
+    },
+    {
+      "type": "prose",
+      "html": "Anthropic puts the responsibility on you. Its safety page for Claude in Chrome says: “You remain responsible for all browser actions taken by Claude performed on your behalf.” Its list of your duties includes a website's limits on automated access."
+    },
+    {
+      "type": "heading",
+      "text": "The one rule to remember"
+    },
+    {
+      "type": "prose",
+      "html": "Never give an AI agent a browser where your real social media account is logged in. For the platform, it doesn't matter that an AI did the clicking. The login is yours, so the ban is yours."
+    },
+    {
+      "type": "note",
+      "title": "If your page is already restricted",
+      "html": "Instagram's help page says you may be able to ask for a review of the decision by logging in to Instagram. Its page on data scraping adds: “Be careful before giving third-party apps or websites access to your Instagram account.” We have no tested way to get a banned page back."
+    },
+    {
+      "type": "heading",
+      "text": "The reel"
+    },
+    {
+      "type": "video",
+      "src": "/blog/safe/reel.mp4",
+      "poster": "/blog/safe/poster.jpg"
+    },
+    {
+      "type": "note",
+      "title": "What we did not test",
+      "html": "We did not run an AI agent on Instagram for this page. Way 1 is a setup, not a test result.<br>Muse: two searches in the Muse app. Not inside Instagram, and not in WhatsApp.<br>Apify: one run, in Reels mode. Prices can change, so check the Pricing tab on its page."
+    }
+  ],
+  "sources": [
+    {
+      "label": "The SAFE reel, build.unfiltered",
+      "date": "2026-12-26"
+    },
+    {
+      "label": "Instagram, Terms of Use (effective 1 January 2025): no automated access or collection without permission. Read 26 December 2026.",
+      "url": "https://help.instagram.com/581066165581870"
+    },
+    {
+      "label": "Instagram Help, “Why your account has been restricted for data scraping and what can you do”. Read 26 December 2026.",
+      "url": "https://help.instagram.com/740480200552298"
+    },
+    {
+      "label": "Instagram Help, “About disabled Instagram accounts”. Read 26 December 2026.",
+      "url": "https://help.instagram.com/366993040048856"
+    },
+    {
+      "label": "The Next Web, “Meta says a Claude AI tool triggered the No Kings Instagram suspension”, 19 October 2026. Read 26 December 2026.",
+      "url": "https://thenextweb.com/news/meta-claude-no-kings-instagram-suspension"
+    },
+    {
+      "label": "Anthropic, “Using Claude in Chrome safely”: separate browser profile, your responsibility. Read 26 December 2026.",
+      "url": "https://support.claude.com/en/articles/12902428-using-claude-in-chrome-safely"
+    },
+    {
+      "label": "Google Chrome Help, “Manage Chrome with multiple profiles”. Read 26 December 2026.",
+      "url": "https://support.google.com/chrome/answer/2364824"
+    },
+    {
+      "label": "Apify, Instagram Scraper: price per 1,000 results on each plan, the form, what it returns. Read 26 December 2026.",
+      "url": "https://apify.com/apify/instagram-scraper"
+    },
+    {
+      "label": "Apify pricing: Free plan, $5 of usage a month, no credit card, no pay as you go. Read 26 December 2026.",
+      "url": "https://apify.com/pricing"
+    },
+    {
+      "label": "Our own Apify run: 2 public creator profiles, Reels, limit 30, 1 month. 60 rows, 59 results charged.",
+      "date": "2026-12-26"
+    },
+    {
+      "label": "Meta, “Muse Is Now Available in India”, 15 December 2026: iPhone and WhatsApp, Android coming soon, free for most uses. Read 26 December 2026.",
+      "url": "https://about.fb.com/news/2026/12/muse-is-now-available-in-india-the-worlds-first-personal-ai-agent-built-for-everyone/"
+    },
+    {
+      "label": "Digit, how to add Muse on Instagram (updated 28 September 2026). Read 26 December 2026.",
+      "url": "https://www.digit.in/news/general/meta-muse-ai-agent-now-available-on-instagram-here-is-how-to-set-it-up.html"
+    },
+    {
+      "label": "TechCrunch, Muse in Instagram DMs and its first countries, 24 November 2026. Read 26 December 2026.",
+      "url": "https://techcrunch.com/2026/11/24/meta-brings-its-muse-ai-assistant-directly-into-instagram-dms/"
+    }
+  ]
+}
