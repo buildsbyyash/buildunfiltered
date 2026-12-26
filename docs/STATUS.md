@@ -35,7 +35,9 @@ are in the owner's `stan` folder, `resouces/build-unfiltered/safe/tests/`.
 Instagram or WhatsApp. The 180-day appeal window is not on the Instagram help page we could read,
 so the page does not state it.
 
-**Needs the owner:** his word for the automation, and the reel link for `instagram`.
+**Done later on 2026-12-26:** the reel went live; the Reply Karo automation was launched (any word,
+public reply on, follow first, final message with Open Link to this page) and `instagram` was set.
+Old comments were not caught up; that is the owner's call.
 
 ## 2026-12-19 — blog: "dice" post (the dice prompt, and a temperature slider to try)
 
