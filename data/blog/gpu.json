@@ -1,0 +1,518 @@
+{
+  "slug": "gpu",
+  "kicker": "From the reel",
+  "title": "GPU: the 96 GB GPU inside your Google AI plan, and how to let Claude Code use it",
+  "dek": "If you pay for Google AI Plus, Pro or Ultra, your plan now includes Google Colab compute units. With them you can ask Colab for a G4: an NVIDIA card with 96 GB of memory that sells for about ₹25 lakh in India. Here are the steps from the reel, what we measured on our own Google AI Pro account, and the catch: the G4 is not always there. It did not start for us.",
+  "published": "2026-12-28",
+  "instagram": null,
+  "blocks": [
+    {
+      "type": "table",
+      "title": "The short version",
+      "head": [
+        "What",
+        "The answer"
+      ],
+      "rows": [
+        [
+          "<b>The GPU</b>",
+          "NVIDIA RTX PRO 6000 Blackwell Server Edition, with 96 GB of memory. In Colab its name is <b>G4 GPU</b>"
+        ],
+        [
+          "<b>The price of that card</b>",
+          "₹24.5 to ₹25 lakh with tax, at two Indian shops on 28 December 2026"
+        ],
+        [
+          "<b>What your plan gives</b>",
+          "Colab compute units every month: Plus 50, Pro 200, Ultra 1,000 or 2,000"
+        ],
+        [
+          "<b>How long that lasts</b>",
+          "About 20 hours of a G4 a month on Pro. The rate (about 10 units an hour) is from two users' tests. We could not measure it"
+        ],
+        [
+          "<b>The no-code way</b>",
+          "Colab MCP links Claude Code to a Colab notebook. The setup is in part 03"
+        ],
+        [
+          "<b>The catch</b>",
+          "A start is not promised. On 28 December 2026 the G4 did not start for us in 3 tries"
+        ]
+      ]
+    },
+    {
+      "type": "note",
+      "title": "Read this before you plan a project on it",
+      "html": "<b>The G4 did not start for us.</b> We tried 3 times on the morning of 28 December 2026 (India time), on a Google AI Pro account. Each time Colab gave error 503 after about 3 minutes. One try for an A100 GPU failed the same way. An L4 GPU (22.5 GB) started on the same account the day before.<br>Google's small print says: “Compute units do not guarantee availability.”<br>The reel says “if G4 is available” for this reason. Try G4 first. If it does not start, use L4 and try G4 again later."
+    },
+    {
+      "type": "heading",
+      "text": "01. Memory: what the GPU is"
+    },
+    {
+      "type": "prose",
+      "html": "Colab calls it <b>G4</b>. Google Cloud says its G4 machines run on NVIDIA's RTX PRO 6000 Blackwell Server Edition, with “up to 96 GB per GPU”. NVIDIA lists the card with 96 GB of GDDR7 memory."
+    },
+    {
+      "type": "prose",
+      "html": "<b>Why memory matters:</b> an AI model must fit in the GPU's memory to run on the GPU. More memory means a bigger model, a bigger picture or a longer video."
+    },
+    {
+      "type": "prose",
+      "html": "<b>3 × RTX 5090:</b> NVIDIA lists the RTX 5090 with 32 GB. Three of them make 96 GB. This compares memory only, as the reel says. It does not say that the G4 is as fast as three 5090s."
+    },
+    {
+      "type": "prose",
+      "html": "<b>What people who got one measured:</b> Flavio Copes started a G4 in Colab on 24 November 2026. He measured 97,887 MiB of GPU memory, 48 CPU cores, 176 GiB of RAM and a 253 GB disk. Aliteq quotes a second test (ai-muninn, 9 November 2026) with the same memory figure on a Google AI Pro account."
+    },
+    {
+      "type": "prose",
+      "html": "<b>The price of the card:</b> on 28 December 2026, Moglix listed it at ₹24,99,999 with tax (₹21,18,643 + GST), “available on request”. PC Studio listed it at ₹24,50,000 with tax. Without 18% GST, that is about ₹20.8 to ₹21.2 lakh (our sum). The reel shows ₹19,50,000 before GST from another shop. We could not find that listing again, so this page uses the two prices we could read."
+    },
+    {
+      "type": "heading",
+      "text": "02. Access: what your plan gives you"
+    },
+    {
+      "type": "prose",
+      "html": "Since 22 September 2026, Google AI plans include Google Colab. Colab is Google's website that lends you a computer in its data centre. You use it from your browser. You pay for machine time with <b>compute units</b>, and your plan gives you some every month."
+    },
+    {
+      "type": "table",
+      "title": "Units in each plan",
+      "head": [
+        "Plan",
+        "Price in India",
+        "Colab units a month",
+        "G4 hours, at about 10 units an hour"
+      ],
+      "rows": [
+        [
+          "Google AI Plus",
+          "₹399 a month",
+          "50",
+          "About 5"
+        ],
+        [
+          "<b>Google AI Pro</b>",
+          "₹1,950 a month",
+          "200",
+          "About 20"
+        ],
+        [
+          "Google AI Ultra (5x)",
+          "₹6,500 a month",
+          "1,000",
+          "About 100"
+        ],
+        [
+          "Google AI Ultra (20x)",
+          "₹19,500 a month",
+          "2,000",
+          "About 200"
+        ]
+      ]
+    },
+    {
+      "type": "prose",
+      "html": "The units are from Google's plan page. The prices are from Google's India page. The hours are our sum. The rate of about 10 units an hour (10.05) is from two users' tests. It is not from Google, and it is not from us."
+    },
+    {
+      "type": "prose",
+      "html": "<b>So it is not a free GPU.</b> It is part of a plan you already pay for. Google also says Colab is “not available to Google One trial memberships”, and you must be 18 or older."
+    },
+    {
+      "type": "image",
+      "src": "/blog/gpu/colab-3-units.jpg",
+      "alt": "Colab's Resources panel. It says: You are subscribed to Google AI Pro. Available: 200 compute units. Usage rate: approximately 0 per hour. You have 0 active sessions.",
+      "caption": "Our Google AI Pro account on 27 December 2026: 200 compute units."
+    },
+    {
+      "type": "table",
+      "title": "What we measured on our Pro account (27 December 2026)",
+      "head": [
+        "Machine",
+        "What you get",
+        "Units an hour",
+        "Hours on 200 units"
+      ],
+      "rows": [
+        [
+          "CPU",
+          "2 cores",
+          "0.08",
+          "About 2,500"
+        ],
+        [
+          "CPU, High RAM",
+          "8 cores, 51 GB of RAM",
+          "0.26",
+          "About 770"
+        ],
+        [
+          "T4 GPU",
+          "15 GB of GPU memory, 2 cores",
+          "1.32",
+          "About 150"
+        ],
+        [
+          "<b>L4 GPU</b>",
+          "22.5 GB of GPU memory, 12 cores, 53 GB of RAM",
+          "2.73",
+          "About 73"
+        ],
+        [
+          "<b>G4 GPU</b>",
+          "96 GB of GPU memory",
+          "Not measured. About 10, from two users",
+          "About 20"
+        ]
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/blog/gpu/colab-4-l4-rate.jpg",
+      "alt": "Colab's Resources panel with an L4 machine connected. Usage rate: approximately 2.73 per hour. System RAM 53.0 GB, GPU RAM 22.5 GB, Disk 235.7 GB.",
+      "caption": "Our L4 machine: 2.73 units an hour, 22.5 GB of GPU memory."
+    },
+    {
+      "type": "heading",
+      "text": "Get it in Colab, step by step"
+    },
+    {
+      "type": "steps",
+      "items": [
+        "Open <a href=\"https://colab.research.google.com\">colab.research.google.com</a>.",
+        "<b>Sign in with the Google account that has your plan.</b> You should see <b>PRO</b> under the Colab logo. To be sure, click the gear icon, then <b>Subscription</b>.",
+        "Click <b>New notebook</b>.",
+        "In the menu, click <b>Runtime</b>, then <b>Change runtime type</b>.",
+        "Pick <b>G4 GPU</b> and click <b>Save</b>.",
+        "Click <b>Connect</b> at the top right, and wait. Our L4 took about 1.5 minutes.",
+        "Check what you got. Type <code>!nvidia-smi</code> in the first cell and click the play button. It prints the GPU's name and memory.",
+        "When you finish, click <b>Runtime</b>, then <b>Disconnect and delete runtime</b>."
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/blog/gpu/colab-1-runtime-menu.jpg",
+      "alt": "A Colab notebook with the Runtime menu open. The menu has Change runtime type, Manage sessions, View resources and Disconnect and delete runtime.",
+      "caption": "Step 4: Runtime, then Change runtime type."
+    },
+    {
+      "type": "image",
+      "src": "/blog/gpu/colab-2-runtime-types.jpg",
+      "alt": "Colab's Change runtime type box. Hardware accelerator choices: CPU, G4 GPU, A100 GPU, L4 GPU, T4 GPU, H100 GPU (grey), v6e-1 TPU, v5e-1 TPU. A blue line says: Want access to premium GPUs? Upgrade to Google AI Ultra.",
+      "caption": "Step 5 on our Google AI Pro account, 27 December 2026. We could pick G4, A100, L4 and T4. H100 is grey. The blue line says: “Want access to premium GPUs? Upgrade to Google AI Ultra”."
+    },
+    {
+      "type": "prose",
+      "html": "We did not find a Google page that says which GPUs are “premium”. Google's post of 22 September 2026 says Ultra members “also unlock uninterrupted background execution and Premium GPU access”."
+    },
+    {
+      "type": "note",
+      "title": "Three catches we hit",
+      "html": "<b>More than one Google account?</b> Colab opens in your browser's first account. Our plan was on the second one. Click your picture at the top right and switch, then look for the PRO mark.<br><b>Check the GPU you really got.</b> After one failed start, our runtime type went back to T4 without a message. The name is at the bottom right of the notebook, for example “L4 (Python 3)”.<br><b>Units count while the machine is connected.</b> Colab showed “Usage rate: approximately 2.73 per hour” for the whole time our L4 was connected. Two users report that an idle machine uses units too. Delete the runtime when you finish."
+    },
+    {
+      "type": "heading",
+      "text": "03. Setup: let Claude Code do it with Colab MCP"
+    },
+    {
+      "type": "prose",
+      "html": "<b>What it is:</b> Colab MCP is a small open-source program from Google, released on 17 March 2026. It runs on your computer. It links a coding agent on your computer to a Colab notebook in your browser. Google's post says the agent can then add cells, write and run code, move cells and install packages in that notebook."
+    },
+    {
+      "type": "prose",
+      "html": "<b>What you need:</b> an agent that runs on your own computer. Google's list is Gemini CLI, Claude Code and Windsurf. The Claude chat app and claude.ai are not on that list. You also need Chrome signed in to the Google account with your plan."
+    },
+    {
+      "type": "prompts",
+      "hint": "Paste this into Claude Code. It is the line from the reel.",
+      "items": [
+        {
+          "label": "From the reel",
+          "text": "github.com/googlecolab/colab-mcp\n\nHelp me set this up."
+        }
+      ]
+    },
+    {
+      "type": "prose",
+      "html": "Claude reads that page and does the setup. These are the steps, if you want to do them by hand or check what Claude did."
+    },
+    {
+      "type": "steps",
+      "items": [
+        "Install <b>uv</b>. Google's README says: <code>pip install uv</code>.",
+        "Add the server to Claude Code. In a terminal, in your project folder: <code>claude mcp add --transport stdio colab-mcp -- uvx git+https://github.com/googlecolab/colab-mcp</code>",
+        "Start Claude Code again and type <code>/mcp</code>. You should see <b>colab-mcp</b> in the list.",
+        "Ask Claude: <b>Connect to Colab.</b> A new Colab notebook named <b>scratchpad</b> opens in your browser, with a box: “Connect to a local Colab MCP server”. Click <b>Connect</b>.",
+        "<b>Chrome now asks for its own permission</b> (to let the Colab page access other apps and services on this device). Click <b>Allow</b>. Be quick: in our test the link gave up after 10 seconds.",
+        "In that notebook, click <b>Runtime</b>, then <b>Change runtime type</b>, and pick your GPU, as in part 02.",
+        "Tell Claude what to run."
+      ]
+    },
+    {
+      "type": "prose",
+      "html": "The line in step 2 is ours. Google's README gives the same setup as a JSON block. We ran the line with Claude Code 2.1.358, and it wrote that same setup into the project's <code>.mcp.json</code> file."
+    },
+    {
+      "type": "image",
+      "src": "/blog/gpu/mcp-connect-dialog.jpg",
+      "alt": "A Colab box with the title Connect to a local Colab MCP server. Text: Accept this dialogue to connect this notebook to a local Colab MCP server. Only one notebook session can be connected to the local Colab MCP server at a time. Buttons: Cancel and Connect.",
+      "caption": "The box from step 4, in our test."
+    },
+    {
+      "type": "note",
+      "title": "What happened in our test (28 December 2026)",
+      "html": "<b>What worked:</b> the server (version 1.0.1) started with the <code>uvx</code> command from step 2. It gave one tool, <code>open_colab_browser_connection</code>. That tool opened the scratchpad notebook and the Connect box.<br><b>Where it stopped:</b> after Connect, Chrome's own box needs an Allow. Our clicks were made by a program, and nobody was looking at the Chrome window, so the box timed out. After a few misses Chrome blocked the Colab page without asking again, and each new try failed at once. <b>So we did not see Claude run code through Colab MCP.</b><br><b>If Chrome blocks it for you:</b> on the Colab tab, click the icon at the left end of the address bar, switch <b>Apps on device</b> to Allow, and reload. We did not capture Chrome's box or this switch. Their words are from Okta's help page.<br><b>After a failed try, start again:</b> our server took no new connection after one timed-out try, until we started it again. Two open reports on Google's GitHub page describe this (numbers 121 and 122, December 2026). In Claude Code, reconnect the server in <code>/mcp</code>."
+    },
+    {
+      "type": "prose",
+      "html": "<b>It opens a new notebook.</b> Google's post says to open any notebook. In the code and in our test, the server opens its own scratchpad notebook. A request to connect to a notebook you already have is still open (number 75, April 2026). The toolbar has <b>Copy to Drive</b> if you want to keep the notebook."
+    },
+    {
+      "type": "prose",
+      "html": "<b>It opens in your first Google account.</b> Our plan is on our second account. We had to add <code>?authuser=1</code> before the <code>#</code> in the address to open the notebook there."
+    },
+    {
+      "type": "prose",
+      "html": "<b>Is it kept up?</b> The README says Google takes no outside code changes for now. One open report from April 2026 has the title “claude code cannot connect to colab mcp”. One from September 2026 asks “is this project dead?”. In our test the server started and its box opened, so it runs. Expect rough edges."
+    },
+    {
+      "type": "heading",
+      "text": "The way that worked for us: Colab's command-line tool"
+    },
+    {
+      "type": "prose",
+      "html": "Google also has an official command-line tool, <code>colab</code> (the package google-colab-cli). Claude Code types the commands itself. There is no notebook tab and no Chrome box. This is the one we use."
+    },
+    {
+      "type": "prompts",
+      "hint": "Paste this into Claude Code. This prompt is ours. It lists the steps Claude Code did on our Mac.",
+      "items": [
+        {
+          "label": "Set up the colab tool",
+          "text": "Install Google's Colab command-line tool (the package google-colab-cli) with uv.\nThen help me sign in with the Google account that has my Google AI plan. I will do the sign-in myself in the browser.\n\nThen test it:\n1. Show my compute units with \"colab usage\".\n2. Start an L4 GPU machine.\n3. Run nvidia-smi on it and show me the GPU's name and memory.\n4. Stop the machine.\n5. Show \"colab sessions\" and \"colab usage\" again, so I can see that nothing is still running."
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "The commands Claude uses",
+      "head": [
+        "Command",
+        "What it does"
+      ],
+      "rows": [
+        [
+          "<code>colab usage</code>",
+          "Units left, the rate now, and the machines that run"
+        ],
+        [
+          "<code>colab new -s work --gpu G4</code>",
+          "Starts a machine with the name work. Other choices: L4, T4, A100"
+        ],
+        [
+          "<code>colab exec -s work -f job.py</code>",
+          "Runs a file from your computer on that machine"
+        ],
+        [
+          "<code>colab upload</code> and <code>colab download</code>",
+          "Send a file to the machine, and bring results back"
+        ],
+        [
+          "<code>colab stop -s work</code>",
+          "Stops the machine. Always do this at the end"
+        ]
+      ]
+    },
+    {
+      "type": "note",
+      "title": "What we measured with it (28 December 2026, version 0.8.1)",
+      "html": "A CPU machine was ready in 5 seconds. A 57.5 MB file went up in 27 seconds and arrived complete. Stop worked. The units were the same before and after (198.97).<br>G4: 3 tries, 3 times error 503. A100: 1 try, error 503. An L4 GPU (22.5 GB) started on the same account the day before.<br>The sign-in is one time. The tool opens a Google page. You approve, and you paste a code back. It asks for your name and email, Colab, Google Cloud, and the Drive files it makes."
+    },
+    {
+      "type": "prose",
+      "html": "<b>A third way:</b> Colab now has a hosted MCP endpoint too (<code>https://colaboratory.googleapis.com/mcp</code>). Colab's release notes of 7 December 2026 say it lets agents “create runtimes and run code in Colab without a browser”. Google's reference lists 10 tools, such as <code>create_runtime</code>, <code>execute_code</code> and <code>delete_runtime</code>. We have not set it up."
+    },
+    {
+      "type": "heading",
+      "text": "04. Use cases: what it is good for"
+    },
+    {
+      "type": "prose",
+      "html": "<b>Good fit: work that needs GPU memory.</b> The reel names two: a very big AI model, and a heavy 3D animation render. Flavio Copes, who got a G4, writes that 96 GB fits a 27B to 32B open model at full precision, or a 70B model in a compressed form. We did not run a model or a render on a G4."
+    },
+    {
+      "type": "prose",
+      "html": "<b>Bad fit: a normal video edit.</b> We ran one real edit of a 77-second reel (speech-to-text, a preview and an export) on our MacBook and on Colab's L4 machine. The MacBook (M2 Pro) took 77 seconds. The L4 machine took 190 seconds. That job draws its frames on the CPU, so the GPU was at 0% for most of it. A cloud GPU helps only when the job uses the GPU."
+    },
+    {
+      "type": "prompts",
+      "hint": "A careful way to give Claude a job. This prompt is ours. Change the first line.",
+      "items": [
+        {
+          "label": "Run a job on Colab",
+          "text": "Run this job on my Google Colab machine: [describe the job].\n\nBefore you start anything long:\n- Show me the GPU's name and memory (nvidia-smi) and my compute units left.\n- Tell me the units per hour and your estimate of the total units.\n- If the GPU I asked for did not start, stop and tell me. Do not use a smaller one without asking.\n\nWhile it runs: save the results to my computer or Google Drive. The machine's disk is wiped when it stops.\n\nWhen it is done: delete the runtime. Then show me the units left, and show me that no session is still running."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "05. Limits"
+    },
+    {
+      "type": "table",
+      "head": [
+        "Limit",
+        "What it means",
+        "Who says so"
+      ],
+      "rows": [
+        [
+          "<b>No promise of a GPU</b>",
+          "“Compute units do not guarantee availability.” Our G4 did not start in 3 tries",
+          "Google's plan page, our test"
+        ],
+        [
+          "<b>Units run out</b>",
+          "On Pro, 200 units is about 20 G4 hours or about 73 L4 hours a month. After that you “revert to the free-of-charge tier policies and restrictions until the balance is increased”",
+          "Colab's FAQ. Rates as in part 02"
+        ],
+        [
+          "<b>12 hours at most</b>",
+          "“In general, notebooks can run for at most 12 hours”",
+          "Colab's FAQ"
+        ],
+        [
+          "<b>Idle machines are removed</b>",
+          "“Runtimes will time out if you are idle.” Google does not give the time",
+          "Colab's FAQ"
+        ],
+        [
+          "<b>The disk is wiped</b>",
+          "“Virtual machines are deleted when idle for a while”, and your files on them go too. Save results to your computer or Google Drive first",
+          "Colab's FAQ"
+        ],
+        [
+          "<b>One GPU machine at a time</b>",
+          "On Pro, Colab said “Too many sessions” when we asked for a second GPU machine",
+          "Our test, 27 December 2026"
+        ],
+        [
+          "<b>Units may expire</b>",
+          "Aliteq writes that unused units expire after 90 days. We did not find this on a Google page",
+          "Aliteq"
+        ]
+      ]
+    },
+    {
+      "type": "prose",
+      "html": "<b>The sum for Pro:</b> ₹1,950 a month pays for much more than Colab. If the G4 starts for you, about 20 hours a month on a ₹25 lakh card is a very good deal. If it does not, the same units give about 73 hours of an L4."
+    },
+    {
+      "type": "prose",
+      "html": "<b>It is a known problem.</b> A report on Colab's GitHub page, open since 9 June 2026, has the title “Can never connect to H100, G4 or A100 GPUs”. A Google team member answered there on 15 June 2026: “We have been seeing usage spikes (some organic, some abusive) that are eating up our spare capacity.” In December 2026 a user there reports the same error 503 that we got."
+    },
+    {
+      "type": "heading",
+      "text": "The reel"
+    },
+    {
+      "type": "video",
+      "src": "/blog/gpu/reel.mp4",
+      "poster": "/blog/gpu/poster.jpg"
+    },
+    {
+      "type": "note",
+      "title": "What we did not test",
+      "html": "<b>The G4 itself.</b> It did not start for us. Each G4 number on this page is from Google Cloud, NVIDIA or two users' tests.<br><b>Colab MCP to the end.</b> Our test stopped at Chrome's permission box. We did not see Claude run code through it.<br><b>The hosted MCP endpoint.</b> Not set up.<br><b>A big AI model or a 3D render.</b> Not run.<br><b>Prices and plans.</b> Read one time, on 28 December 2026. They change."
+    }
+  ],
+  "sources": [
+    {
+      "label": "The GPU reel, build.unfiltered",
+      "date": "2026-12-28"
+    },
+    {
+      "label": "Google, Google AI plans: Colab compute units for each plan (50, 200, 1,000, 2,000 a month). Read 28 December 2026.",
+      "url": "https://one.google.com/about/google-ai-plans/"
+    },
+    {
+      "label": "Google, Gemini subscriptions in India: ₹399, ₹1,950, ₹6,500 and ₹19,500 a month; “Compute units do not guarantee availability.” Read 28 December 2026.",
+      "url": "https://gemini.google/in/subscriptions/?hl=en-IN"
+    },
+    {
+      "label": "Google Developers Blog, “Colab is now part of your Google AI plan”, 22 September 2026. Read 28 December 2026.",
+      "url": "https://developers.googleblog.com/en/colab-is-now-part-of-your-google-ai-plan/"
+    },
+    {
+      "label": "Google Colab, Frequently Asked Questions: 12 hours, idle timeouts, no guaranteed resources, what happens when units end. Read 28 December 2026.",
+      "url": "https://research.google.com/colaboratory/faq.html"
+    },
+    {
+      "label": "Google One Help, benefit limits: Colab is for users 18 or older and not for trial memberships. Read 28 December 2026.",
+      "url": "https://support.google.com/googleone/answer/16105039"
+    },
+    {
+      "label": "Google Cloud Blog, G4 VMs with NVIDIA RTX PRO 6000 Blackwell are generally available: “up to 96 GB per GPU”. Read 28 December 2026.",
+      "url": "https://cloud.google.com/blog/products/compute/g4-vms-powered-by-nvidia-rtx-6000-blackwell-gpus-are-ga"
+    },
+    {
+      "label": "NVIDIA, RTX PRO 6000 Blackwell Server Edition: 96 GB of GDDR7 memory. Read 28 December 2026.",
+      "url": "https://www.nvidia.com/en-us/data-center/rtx-pro-6000-blackwell-server-edition/"
+    },
+    {
+      "label": "NVIDIA, GeForce RTX 5090: 32 GB of GDDR7 memory. Read 28 December 2026.",
+      "url": "https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/"
+    },
+    {
+      "label": "Moglix, Nvidia RTX PRO 6000 96GB Blackwell Server Edition: ₹24,99,999 with tax. Read 28 December 2026.",
+      "url": "https://www.moglix.com/nvidia-rtx-pro-6000-96gb-gddr7-blackwell-server-edition-gpu/mp/msn19znmvrg893"
+    },
+    {
+      "label": "PC Studio, NVIDIA RTX Pro 6000 Blackwell Server 96GB: ₹24,50,000 with tax. Read 28 December 2026.",
+      "url": "https://www.pcstudio.in/product/nvidia-rtx-pro-6000-blackwell-server-96gb-gddr7-graphics-card/"
+    },
+    {
+      "label": "Flavio Copes, “Google Colab”, 24 November 2026: a G4 measured at 97,887 MiB, 48 cores, 176 GiB of RAM, 10.05 units an hour. Read 28 December 2026.",
+      "url": "https://flaviocopes.com/google-colab/"
+    },
+    {
+      "label": "Aliteq, Google AI plans as Colab GPU hours, 28 December 2026: quotes ai-muninn's G4 test on a Google AI Pro account (9 November 2026); the 90-day expiry. Read 28 December 2026.",
+      "url": "https://aliteq.com/google-ai-ultra-colab-gpu-hours"
+    },
+    {
+      "label": "GitHub, googlecolab/colabtools, report 6014: “Can never connect to H100, G4 or A100 GPUs”, open since 9 June 2026. Read 28 December 2026.",
+      "url": "https://github.com/googlecolab/colabtools/issues/6014"
+    },
+    {
+      "label": "Google Developers Blog, “Announcing the Colab MCP Server”, 17 March 2026. Read 28 December 2026.",
+      "url": "https://developers.googleblog.com/announcing-the-colab-mcp-server-connect-any-ai-agent-to-google-colab/"
+    },
+    {
+      "label": "GitHub, googlecolab/colab-mcp: README (supported agents, setup) and open reports 71, 75, 108, 121 and 122. Read 28 December 2026.",
+      "url": "https://github.com/googlecolab/colab-mcp"
+    },
+    {
+      "label": "Claude Code docs, “Connect Claude Code to tools via MCP”: the claude mcp add command. Read 28 December 2026.",
+      "url": "https://code.claude.com/docs/en/mcp"
+    },
+    {
+      "label": "Chrome for Developers, Local Network Access: a public page needs the user's permission to reach a program on the same computer. Read 28 December 2026.",
+      "url": "https://developer.chrome.com/docs/modern-web-guidance/guides/security/local-network-access.md.txt"
+    },
+    {
+      "label": "Okta Help, “Chrome device permissions”: the words of Chrome's box and the “Apps on device” switch. Read 28 December 2026.",
+      "url": "https://help.okta.com/eu/en-us/Content/Topics/end-user/ov-device-lna-prompt.htm"
+    },
+    {
+      "label": "Google, Colab API MCP reference: the hosted endpoint and its 10 tools. Read 28 December 2026.",
+      "url": "https://developers.google.com/colab/api/reference/mcp"
+    },
+    {
+      "label": "Our own tests on a Google AI Pro account, 27 and 28 December 2026: units and rates (CPU, T4, L4), one reel edit on a MacBook and on an L4, the colab tool, Colab MCP up to the Connect box, 3 G4 tries and 1 A100 try.",
+      "date": "2026-12-28"
+    }
+  ]
+}

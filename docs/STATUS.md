@@ -1,5 +1,32 @@
 # Status
 
+## 2026-12-28 — blog: "gpu" post (the 96 GB Colab G4 GPU in a Google AI plan, Colab MCP with Claude Code)
+
+**Published at the owner's word, reel already posted:** `/blog/gpu/`, the page behind the Colab GPU
+reel ("comment GPU"). Order follows the reel: 01 Memory, 02 Access (plan units + the Colab steps),
+03 Setup (Colab MCP, with the reel's line word for word in a copy box), 04 Use cases, 05 Limits,
+then the reel (final cut, 720x1280).
+
+**Checked on 2026-12-28 at the vendor pages:** units per plan (Plus 50, Pro 200, Ultra 1,000 / 2,000)
+and India prices (Google); "Compute units do not guarantee availability" (Google); Colab FAQ wording
+(12 hours, idle, units end); G4 = RTX PRO 6000 Blackwell Server Edition, 96 GB (Google Cloud, NVIDIA);
+RTX 5090 = 32 GB (NVIDIA); card price ₹24,99,999 (Moglix) and ₹24,50,000 (PC Studio), both with tax;
+Colab MCP post and README; `claude mcp add` syntax (run once in an empty folder: it wrote the README's
+config). Own tests, 27-28 Dec, Google AI Pro account: units and rates for CPU, T4, L4; the `colab`
+tool end to end on a CPU machine; Colab MCP up to the Connect box.
+
+**Different from the reel, on purpose:**
+- The G4 did NOT start for us: 3 tries + 1 A100 try, all error 503 (a known capacity problem, colabtools
+  report 6014). The page says so at the top and gives L4 as the fallback.
+- The reel's price (₹19,50,000, "ServerBazaar", GST extra) could not be found again. The page uses the
+  two prices we could read (about ₹20.8 to ₹21.2 lakh before GST).
+- The G4 rate (10.05 units an hour, so about 20 hours on Pro) is from two users' tests, not ours.
+- Colab MCP: our test stopped at Chrome's permission box ("Apps on device"), so the page does not say
+  we saw Claude run code through it. It adds the route that worked for us (the `colab` tool) and names
+  the hosted MCP endpoint (not tested).
+
+**Not tested:** a G4 itself, Colab MCP to the end, the hosted MCP endpoint, a big model or a 3D render.
+
 ## 2026-12-26 — blog: "safe" post (3 ways to do Instagram research with AI without your real login)
 
 **Published at the owner's word, before the reel was posted:** `/blog/safe/`, the page behind the
