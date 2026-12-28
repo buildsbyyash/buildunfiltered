@@ -28,6 +28,10 @@ tool end to end on a CPU machine; Colab MCP up to the Connect box.
 
 **Not tested:** a G4 itself, Colab MCP to the end, the hosted MCP endpoint, a big model or a 3D render.
 
+**Done later on 2026-12-28:** the Reply Karo automation was launched on the GPU reel (any word, public
+reply on, follow first, final line + Open Link to this page) and `instagram` was set. Old comments were
+not caught up; that is the owner's call.
+
 ## 2026-12-26 — blog: "safe" post (3 ways to do Instagram research with AI without your real login)
 
 **Published at the owner's word, before the reel was posted:** `/blog/safe/`, the page behind the

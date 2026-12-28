@@ -4,7 +4,7 @@
   "title": "GPU: the 96 GB GPU inside your Google AI plan, and how to let Claude Code use it",
   "dek": "If you pay for Google AI Plus, Pro or Ultra, your plan now includes Google Colab compute units. With them you can ask Colab for a G4: an NVIDIA card with 96 GB of memory that sells for about ₹25 lakh in India. Here are the steps from the reel, what we measured on our own Google AI Pro account, and the catch: the G4 is not always there. It did not start for us.",
   "published": "2026-12-28",
-  "instagram": null,
+  "instagram": "https://www.instagram.com/reel/DheiN2dxExZ/",
   "blocks": [
     {
       "type": "table",
