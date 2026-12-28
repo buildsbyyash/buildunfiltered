@@ -16,8 +16,9 @@ config). Own tests, 27-28 Dec, Google AI Pro account: units and rates for CPU, T
 tool end to end on a CPU machine; Colab MCP up to the Connect box.
 
 **Different from the reel, on purpose:**
-- The G4 did NOT start for us: 3 tries + 1 A100 try, all error 503 (a known capacity problem, colabtools
-  report 6014). The page says so at the top and gives L4 as the fallback.
+- The G4 did NOT start for us: 3 tries + 1 A100 try + 1 L4 try with the `colab` tool, all error 503 (a
+  known capacity problem, colabtools report 6014). A T4 started in 5 seconds the same morning. The page
+  says so at the top and gives L4, then T4, as the fallback.
 - The reel's price (₹19,50,000, "ServerBazaar", GST extra) could not be found again. The page uses the
   two prices we could read (about ₹20.8 to ₹21.2 lakh before GST).
 - The G4 rate (10.05 units an hour, so about 20 hours on Pro) is from two users' tests, not ours.

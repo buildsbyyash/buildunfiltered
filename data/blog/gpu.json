@@ -43,7 +43,7 @@
     {
       "type": "note",
       "title": "Read this before you plan a project on it",
-      "html": "<b>The G4 did not start for us.</b> We tried 3 times on the morning of 28 December 2026 (India time), on a Google AI Pro account. Each time Colab gave error 503 after about 3 minutes. One try for an A100 GPU failed the same way. An L4 GPU (22.5 GB) started on the same account the day before.<br>Google's small print says: “Compute units do not guarantee availability.”<br>The reel says “if G4 is available” for this reason. Try G4 first. If it does not start, use L4 and try G4 again later."
+      "html": "<b>The G4 did not start for us.</b> We tried 3 times on the morning of 28 December 2026 (India time), on a Google AI Pro account, with Google's colab tool. Each time Colab gave error 503 after about 3 minutes. One try for an A100 GPU failed the same way. One L4 try failed the same way. A T4 GPU (15 GB) started in 5 seconds. The day before, an L4 (22.5 GB) had started on the same account in the browser.<br>Google's small print says: “Compute units do not guarantee availability.”<br>The reel says “if G4 is available” for this reason. Try G4 first. If it does not start, try L4, then T4, and try G4 again later."
     },
     {
       "type": "heading",
@@ -292,7 +292,7 @@
       "items": [
         {
           "label": "Set up the colab tool",
-          "text": "Install Google's Colab command-line tool (the package google-colab-cli) with uv.\nThen help me sign in with the Google account that has my Google AI plan. I will do the sign-in myself in the browser.\n\nThen test it:\n1. Show my compute units with \"colab usage\".\n2. Start an L4 GPU machine.\n3. Run nvidia-smi on it and show me the GPU's name and memory.\n4. Stop the machine.\n5. Show \"colab sessions\" and \"colab usage\" again, so I can see that nothing is still running."
+          "text": "Install Google's Colab command-line tool (the package google-colab-cli) with uv.\nThen help me sign in with the Google account that has my Google AI plan. I will do the sign-in myself in the browser.\n\nThen test it:\n1. Show my compute units with \"colab usage\".\n2. Start a T4 GPU machine.\n3. Run nvidia-smi on it and show me the GPU's name and memory.\n4. Stop the machine.\n5. Show \"colab sessions\" and \"colab usage\" again, so I can see that nothing is still running."
         }
       ]
     },
@@ -329,7 +329,7 @@
     {
       "type": "note",
       "title": "What we measured with it (28 December 2026, version 0.8.1)",
-      "html": "A CPU machine was ready in 5 seconds. A 57.5 MB file went up in 27 seconds and arrived complete. Stop worked. The units were the same before and after (198.97).<br>G4: 3 tries, 3 times error 503. A100: 1 try, error 503. An L4 GPU (22.5 GB) started on the same account the day before.<br>The sign-in is one time. The tool opens a Google page. You approve, and you paste a code back. It asks for your name and email, Colab, Google Cloud, and the Drive files it makes."
+      "html": "A CPU machine was ready in 5 seconds. A 57.5 MB file went up in 27 seconds and arrived complete. Stop worked. The units were the same before and after (198.97).<br>G4: 3 tries, 3 times error 503. A100: 1 try, error 503. One L4 try failed the same way. A T4 GPU (15 GB) started in 5 seconds. The day before, an L4 (22.5 GB) had started on the same account in the browser.<br>The sign-in is one time. The tool opens a Google page. You approve, and you paste a code back. It asks for your name and email, Colab, Google Cloud, and the Drive files it makes."
     },
     {
       "type": "prose",
@@ -408,7 +408,7 @@
     },
     {
       "type": "prose",
-      "html": "<b>The sum for Pro:</b> ₹1,950 a month pays for much more than Colab. If the G4 starts for you, about 20 hours a month on a ₹25 lakh card is a very good deal. If it does not, the same units give about 73 hours of an L4."
+      "html": "<b>The sum for Pro:</b> ₹1,950 a month pays for much more than Colab. If the G4 starts for you, about 20 hours a month on a ₹25 lakh card is a very good deal. If it does not, the same units give about 73 hours of an L4 or about 150 hours of a T4."
     },
     {
       "type": "prose",
@@ -511,7 +511,7 @@
       "url": "https://developers.google.com/colab/api/reference/mcp"
     },
     {
-      "label": "Our own tests on a Google AI Pro account, 27 and 28 December 2026: units and rates (CPU, T4, L4), one reel edit on a MacBook and on an L4, the colab tool, Colab MCP up to the Connect box, 3 G4 tries and 1 A100 try.",
+      "label": "Our own tests on a Google AI Pro account, 27 and 28 December 2026: units and rates (CPU, T4, L4), one reel edit on a MacBook and on an L4, the colab tool, Colab MCP up to the Connect box, 3 G4 tries, 1 A100 try, 1 L4 try and 1 T4 start.",
       "date": "2026-12-28"
     }
   ]
