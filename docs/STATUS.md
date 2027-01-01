@@ -1,5 +1,25 @@
 # Status
 
+## 2027-01-02 — blog: "fde" post (10 free courses to become a Forward Deployed Engineer)
+
+**Published at the owner's word, before the reel was posted:** `/blog/fde/`, the page behind the FDE
+reel ("comment FDE"). Ten cards (what you get, why do it, who made it, is it free, link) in three
+parts: the job, the build, the client. 01 and 04 are the two shown in the reel.
+
+**Checked on 2 January 2027 at each course's own page:** price, content, maker, and that every link
+opens. Not done: nobody here completed the ten courses, and the page says so.
+
+**Catches the page states:** DeepLearning.AI gives only the videos free (labs, quizzes, certificate =
+Pro); Microsoft's cloud examples need Azure; the Claude API and LangGraph courses are free but API
+calls cost money; edX's verified CS50P certificate is paid, Harvard's own is free.
+
+**Different from the reel:** the reel says job posts grew about 19 times in a year. That number is
+India only (Indeed, June 2025 to June 2026), so the page says "In India". Anthropic's own FDE path is
+left out of the ten: it is open to Claude Partner Network members only.
+
+**Still to do when the reel is live:** add the reel video + poster, set `instagram`, launch the Reply
+Karo automation (comment word FDE) to this page.
+
 ## 2026-12-28 — blog: "gpu" post (the 96 GB Colab G4 GPU in a Google AI plan, Colab MCP with Claude Code)
 
 **Published at the owner's word, reel already posted:** `/blog/gpu/`, the page behind the Colab GPU

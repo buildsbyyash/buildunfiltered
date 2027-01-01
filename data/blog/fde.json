@@ -1,0 +1,418 @@
+{
+  "slug": "fde",
+  "kicker": "From the reel",
+  "title": "10 free courses to become a Forward Deployed Engineer",
+  "dek": "An FDE sits with a client's team, finds where AI can save time, and builds it into their software. These 10 free resources teach both halves of the job: the AI and the client.",
+  "published": "2027-01-02",
+  "instagram": null,
+  "blocks": [
+    {
+      "type": "prose",
+      "html": "In India, job posts for this role grew <b>nearly 19 times</b> in one year, from June 2025 to June 2026 (Indeed data). Growth slowed after that, but posts in August were still more than 6 times the year before."
+    },
+    {
+      "type": "table",
+      "title": "Where to start",
+      "head": [
+        "You are",
+        "Do these first"
+      ],
+      "rows": [
+        [
+          "New to coding",
+          "<b>03</b> Python, then <b>04</b> Hugging Face, then <b>10</b> How to Talk to Users"
+        ],
+        [
+          "Already a developer",
+          "<b>01</b> OpenAI, <b>06</b> Claude API, <b>08</b> Agentic AI, <b>10</b> How to Talk to Users"
+        ],
+        [
+          "Free for one evening",
+          "<b>02</b> and <b>10</b>. About 70 minutes in total."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "First, understand the job"
+    },
+    {
+      "type": "projects",
+      "items": [
+        {
+          "n": "01",
+          "name": "What FDE means at OpenAI",
+          "tag": "10 min read",
+          "what": "An article by the person who started the FDE team at OpenAI.",
+          "rows": [
+            [
+              "What you get",
+              "Real projects, with numbers: a chip company, John Deere, and a tax tool that handled 7,000 returns in its pilot."
+            ],
+            [
+              "Why do it",
+              "It shows what the work looks like on real projects. Read it before you spend weeks on a course."
+            ],
+            [
+              "Who made it",
+              "Colin Jarvis, Head of Forward Deployed Engineering at OpenAI. This is the article in the reel."
+            ],
+            [
+              "Free?",
+              "Yes. No sign-up."
+            ]
+          ],
+          "links": [
+            {
+              "label": "Read the article",
+              "url": "https://openai.com/index/forward-deployed-engineering-means/"
+            }
+          ]
+        },
+        {
+          "n": "02",
+          "name": "The FDE Playbook for AI Startups",
+          "tag": "51 min video",
+          "what": "An interview about where the FDE role came from, and why AI companies want it now.",
+          "rows": [
+            [
+              "What you get",
+              "What an FDE does, how Palantir first used the role, and how it differs from normal consulting."
+            ],
+            [
+              "Why do it",
+              "You will be able to explain the role in an interview, in your own words."
+            ],
+            [
+              "Who made it",
+              "Bob McGrew, on Y Combinator's channel. He was an early executive at Palantir, then Chief Research Officer at OpenAI."
+            ],
+            [
+              "Free?",
+              "Yes, on YouTube."
+            ]
+          ],
+          "links": [
+            {
+              "label": "Watch the video",
+              "url": "https://www.youtube.com/watch?v=Zyw-YA0k3xo"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Then, learn to build"
+    },
+    {
+      "type": "projects",
+      "items": [
+        {
+          "n": "03",
+          "name": "CS50's Introduction to Programming with Python",
+          "tag": "10 weeks",
+          "what": "Python from zero. You need no coding experience.",
+          "rows": [
+            [
+              "What you get",
+              "Lectures, practice problems and a final project. You also learn to test your code and work with files and libraries."
+            ],
+            [
+              "Why do it",
+              "Most of the agent courses below use Python. If you are a fresher, start here."
+            ],
+            [
+              "Who made it",
+              "Harvard University, taught by David J. Malan. More than 1.9 million people have enrolled through edX."
+            ],
+            [
+              "Free?",
+              "Yes, and so is the CS50 certificate if you score 70% on every problem and the project. Use the Harvard link. The <em>verified</em> certificate on edX costs money."
+            ]
+          ],
+          "links": [
+            {
+              "label": "Start the course",
+              "url": "https://cs50.harvard.edu/python/"
+            },
+            {
+              "label": "Free certificate rules",
+              "url": "https://cs50.harvard.edu/python/certificate/"
+            }
+          ]
+        },
+        {
+          "n": "04",
+          "name": "Hugging Face AI Agents Course",
+          "tag": "3 to 4 hours a week",
+          "what": "You build your own AI agent, then test it against other students' agents.",
+          "rows": [
+            [
+              "What you get",
+              "How agents use tools, three popular frameworks (smolagents, LlamaIndex, LangGraph), and a final project with a leaderboard."
+            ],
+            [
+              "Why do it",
+              "You finish with an agent you made, not only notes. That is what you show a company."
+            ],
+            [
+              "Who made it",
+              "Hugging Face, the site where people share open AI models. This is the course in the reel."
+            ],
+            [
+              "Free?",
+              "Yes, the certificates too. You need basic Python and a free account."
+            ]
+          ],
+          "links": [
+            {
+              "label": "Start the course",
+              "url": "https://huggingface.co/learn/agents-course/unit0/introduction"
+            }
+          ]
+        },
+        {
+          "n": "05",
+          "name": "5-Day AI Agents Intensive",
+          "tag": "5 days of material",
+          "what": "A short, full tour of agents: one topic a day, with reading, a podcast and code.",
+          "rows": [
+            [
+              "What you get",
+              "Day 1 agents, day 2 tools and MCP, day 3 memory, day 4 quality checks, day 5 putting it live."
+            ],
+            [
+              "Why do it",
+              "Days 4 and 5 are the FDE part: does it work, and can a real team use it?"
+            ],
+            [
+              "Who made it",
+              "Google's own machine learning researchers and engineers, on Kaggle."
+            ],
+            [
+              "Free?",
+              "Yes. It ran live in November 2025 and is now self-paced. You need a phone-verified Kaggle account and a Google AI Studio account."
+            ]
+          ],
+          "links": [
+            {
+              "label": "Open the guide",
+              "url": "https://www.kaggle.com/learn-guide/5-day-agents"
+            }
+          ]
+        },
+        {
+          "n": "06",
+          "name": "Building with the Claude API",
+          "tag": "Video course",
+          "what": "How to put an AI model inside real software.",
+          "rows": [
+            [
+              "What you get",
+              "API calls, tool use, search over your own documents, evals, and MCP (a standard way to connect AI to other tools)."
+            ],
+            [
+              "Why do it",
+              "The reel said the big problem is connecting AI to the systems a company already has. This course teaches that part."
+            ],
+            [
+              "Who made it",
+              "Anthropic, the company that makes Claude. It had FDE jobs open on 2 January 2027."
+            ],
+            [
+              "Free?",
+              "The course is free, with a free account. You need Python. Calls to the API itself cost money."
+            ]
+          ],
+          "links": [
+            {
+              "label": "Start the course",
+              "url": "https://anthropic.skilljar.com/claude-with-the-anthropic-api"
+            },
+            {
+              "label": "Next: their MCP course",
+              "url": "https://anthropic.skilljar.com/introduction-to-model-context-protocol"
+            }
+          ]
+        },
+        {
+          "n": "07",
+          "name": "AI Agents for Beginners",
+          "tag": "18 lessons",
+          "what": "Short written lessons with code. The first 13 also have a video.",
+          "rows": [
+            [
+              "What you get",
+              "Tool use, planning, teams of agents, security, and running agents in production."
+            ],
+            [
+              "Why do it",
+              "You can do one lesson at a time, in any order. There is a Hindi translation of the text."
+            ],
+            [
+              "Who made it",
+              "Microsoft. The course has more than 84,000 stars on GitHub."
+            ],
+            [
+              "Free?",
+              "The lessons are free. The cloud examples need an Azure subscription."
+            ]
+          ],
+          "links": [
+            {
+              "label": "Start the course",
+              "url": "https://github.com/microsoft/ai-agents-for-beginners"
+            },
+            {
+              "label": "Hindi version",
+              "url": "https://github.com/microsoft/ai-agents-for-beginners/blob/main/translations/hi/README.md"
+            }
+          ]
+        },
+        {
+          "n": "08",
+          "name": "Agentic AI",
+          "tag": "About 10 hours",
+          "what": "How to split a business process into steps that an agent can do.",
+          "rows": [
+            [
+              "What you get",
+              "Four ways to design an agent, then a full module on evals: how to test an agent and find what to fix first."
+            ],
+            [
+              "Why do it",
+              "Evals are in the Anthropic job post from the reel. Many beginners skip them."
+            ],
+            [
+              "Who made it",
+              "Andrew Ng, founder of DeepLearning.AI and co-founder of Coursera."
+            ],
+            [
+              "Free?",
+              "The videos are free. Quizzes, labs and the certificate need the Pro plan ($25 to $30 a month). The videos are enough to start."
+            ]
+          ],
+          "links": [
+            {
+              "label": "Start the course",
+              "url": "https://www.deeplearning.ai/courses/agentic-ai/"
+            },
+            {
+              "label": "Free read: Anthropic on evals",
+              "url": "https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents"
+            }
+          ]
+        },
+        {
+          "n": "09",
+          "name": "Introduction to LangGraph",
+          "tag": "6 hours of video",
+          "what": "Build an agent that can stop, ask a person, and then continue.",
+          "rows": [
+            [
+              "What you get",
+              "55 lessons: memory, human approval, and putting the agent live."
+            ],
+            [
+              "Why do it",
+              "A company will not let an agent act alone on day one. Learn to add the approval step."
+            ],
+            [
+              "Who made it",
+              "LangChain, the company that makes LangGraph."
+            ],
+            [
+              "Free?",
+              "The course is free. The code uses an OpenAI API key, and those calls cost money."
+            ]
+          ],
+          "links": [
+            {
+              "label": "Start the course",
+              "url": "https://academy.langchain.com/courses/intro-to-langgraph"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "And learn to understand the client"
+    },
+    {
+      "type": "projects",
+      "items": [
+        {
+          "n": "10",
+          "name": "How to Talk to Users",
+          "tag": "17 min video",
+          "what": "How to ask people about their work so that you find the real problem.",
+          "rows": [
+            [
+              "What you get",
+              "Who to talk to, what to ask, which questions to avoid, and how to show a first version."
+            ],
+            [
+              "Why do it",
+              "This is the second skill in the reel: understand the client. It is made for startup founders, but an FDE asks the same questions."
+            ],
+            [
+              "Who made it",
+              "Gustaf Alströmer, partner at Y Combinator. He worked at Airbnb before that."
+            ],
+            [
+              "Free?",
+              "Yes. No sign-up."
+            ]
+          ],
+          "links": [
+            {
+              "label": "Watch the video",
+              "url": "https://www.ycombinator.com/library/Iq-how-to-talk-to-users"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Then build one small thing"
+    },
+    {
+      "type": "prose",
+      "html": "Take the example from the reel. A sales team forgets its follow-ups. Build an agent that reads a call note, finds the date, and sets the reminder. Test it on four notes: a clear time, no time, \"email me\", and \"don't call\". Show that in your interview."
+    },
+    {
+      "type": "note",
+      "title": "Before you apply",
+      "html": "This is not always a fresher job. On 2 January 2027, Anthropic's FDE posts asked for <a href=\"https://job-boards.greenhouse.io/anthropic/jobs/5423029008\">4+ years of experience in London</a> and <a href=\"https://job-boards.greenhouse.io/anthropic/jobs/5391021008\">8+ years in Paris</a>. Use these courses to build the skills and a project. They do not promise you the job."
+    },
+    {
+      "type": "note",
+      "title": "How we picked",
+      "html": "We opened every link on 2 January 2027 and checked the price, the content and who made it. We did not complete all ten courses, so \"Why do it\" is our view from what each one teaches. Nobody paid to be here. We left out <a href=\"https://anthropic-partners.skilljar.com/path/claude-fde\">Anthropic's own FDE path</a> because it is only open to its partner companies, but you can read its course list for free."
+    }
+  ],
+  "sources": [
+    {
+      "label": "FDE job posts in India grew nearly 19 times, June 2025 to June 2026 (Indeed data, reported by Analytics India Magazine)",
+      "date": "2026-10-14",
+      "url": "https://analyticsindiamag.com/ai-news/forward-deployed-engineer-job-postings-in-india-grew-nearly-19x-in-a-year-report"
+    },
+    {
+      "label": "CS50P on edX: number of people enrolled",
+      "date": "2027-01-02",
+      "url": "https://www.edx.org/learn/python/harvard-university-cs50-s-introduction-to-programming-with-python"
+    },
+    {
+      "label": "LangChain Academy code: the keys you need",
+      "date": "2027-01-02",
+      "url": "https://github.com/langchain-ai/langchain-academy"
+    },
+    {
+      "label": "All other facts are from each course's own page, linked on its card",
+      "date": "2027-01-02"
+    }
+  ]
+}
